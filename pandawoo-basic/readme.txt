@@ -1,0 +1,16 @@
+=== PandaWoo Basic ===
+Stable tag: 0.5.2
+
+== Changelog ==
+
+= 0.5.2 – 2026-12-16 =
+* PandaWoo controls navigation in its Avada checkout and provides shared rich text controls for Flow and Pro.
+
+= 0.5.1 – 2026-12-14 =
+* German Market renders its own invoice layout when the provider template is selected.
+
+= 0.5.0 – 2026-12-10 =
+* WordPress now checks the public PandaWoo Basic release feed and verifies the update package before installation.
+
+= 0.4.1 =
+* Find entries in product search settings using several words in any order.

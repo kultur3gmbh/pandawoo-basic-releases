@@ -1,0 +1,55 @@
+/* Shared on/off switch. The label and thumb position both report the state. */
+.panda-switch {
+	--panda-switch-width: 74px;
+	--panda-switch-height: 29px;
+	--panda-switch-thumb: 16px;
+	--panda-switch-padding: 8px;
+	box-sizing: border-box;
+	display: inline-flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 4px;
+	width: var(--panda-switch-width);
+	min-height: var(--panda-switch-height);
+	padding: 3px var(--panda-switch-padding);
+	border: 1px solid #c3c4c7;
+	border-radius: 999px;
+	color: #3c434a;
+	background: #e4e6e8;
+	font: inherit;
+	font-size: 12px;
+	line-height: 1.1;
+	cursor: pointer;
+}
+.panda-switch.panda-switch-large {
+	--panda-switch-height: 34px;
+	--panda-switch-width: 86px;
+	--panda-switch-thumb: 19px;
+}
+.panda-switch.panda-switch-small {
+	--panda-switch-height: 24px;
+	--panda-switch-width: 60px;
+	--panda-switch-thumb: 13px;
+	--panda-switch-padding: 6px;
+}
+.panda-switch::before {
+	content: "";
+	flex: 0 0 var(--panda-switch-thumb);
+	height: var(--panda-switch-thumb);
+	background: currentColor;
+	border-radius: 50%;
+}
+.panda-switch[aria-checked="true"] {
+	flex-direction: row-reverse;
+	border-color: #18763c;
+	background: #18763c;
+	color: #fff;
+}
+.panda-switch:disabled { opacity: .72; cursor: not-allowed; }
+.panda-switch:hover:not(:disabled) { filter: brightness(.92); }
+.panda-switch:focus-visible { outline: 2px solid #264db5; outline-offset: 2px; }
+.panda-switch [hidden] { display: none !important; }
+@media (pointer: coarse) {
+	.panda-switch { min-height: max(44px, var(--panda-switch-height)); }
+	:root body .button.panda-button-small { --panda-context-height: 44px; }
+}

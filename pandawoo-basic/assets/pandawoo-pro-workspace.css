@@ -1,0 +1,165 @@
+.pandawoo-pro-admin {
+	box-sizing: border-box;
+	width: auto;
+	max-width: none;
+	margin-right: 20px;
+}
+
+.pandawoo-pro-admin .contactpanda-card,
+.pandawoo-pro-admin .pandawoo-freefinance,
+.pandawoo-pro-admin .pandawoo-table-scroll {
+	box-sizing: border-box;
+	max-width: none;
+}
+
+.contactpanda-settings-color-field,
+.contactpanda-color-field {
+	position: relative !important;
+	display: block !important;
+	min-width: 0;
+}
+
+.contactpanda-unified-color {
+	position: relative;
+	display: block;
+	box-sizing: border-box;
+	width: 100%;
+	min-width: 0;
+	max-width: none;
+	margin-top: 5px;
+	font-weight: 400;
+}
+
+.contactpanda-unified-color-summary {
+	display: grid;
+	grid-template-columns: 38px minmax(105px, 1fr) 38px;
+	min-height: 38px;
+	border: 1px solid #aeb7c1;
+	border-radius: 5px;
+	background: #fff;
+}
+
+.contactpanda-unified-color-preview,
+.contactpanda-unified-color-theme {
+	display: grid !important;
+	place-items: center !important;
+	box-sizing: border-box !important;
+	width: 38px !important;
+	min-width: 38px !important;
+	height: 38px !important;
+	min-height: 38px !important;
+	margin: 0 !important;
+	padding: 5px !important;
+	border: 0 !important;
+	border-radius: 0 !important;
+	background: #f4f6f8 !important;
+	box-shadow: none !important;
+}
+
+.contactpanda-unified-color-preview {
+	border-right: 1px solid #d7dde3 !important;
+	background-image: linear-gradient(45deg, #e4e7ea 25%, transparent 25%), linear-gradient(-45deg, #e4e7ea 25%, transparent 25%), linear-gradient(45deg, transparent 75%, #e4e7ea 75%), linear-gradient(-45deg, transparent 75%, #e4e7ea 75%) !important;
+	background-position: 0 0, 0 5px, 5px -5px, -5px 0 !important;
+	background-size: 10px 10px !important;
+}
+
+.contactpanda-unified-color-preview > span {
+	display: block;
+	width: 26px;
+	height: 26px;
+	border: 1px solid rgb(20 30 40 / 16%);
+	border-radius: 50%;
+}
+
+.contactpanda-unified-color-theme {
+	border-left: 1px solid #d7dde3 !important;
+	color: #48596a !important;
+}
+
+.contactpanda-unified-color-text {
+	box-sizing: border-box !important;
+	width: 100% !important;
+	min-width: 0 !important;
+	min-height: 38px !important;
+	margin: 0 !important;
+	padding: 6px 9px !important;
+	border: 0 !important;
+	border-radius: 0 !important;
+	font: 13px/1.2 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace !important;
+}
+
+.contactpanda-unified-color-palette {
+	position: absolute;
+	z-index: 10050;
+	top: calc(100% + 7px);
+	left: 0;
+	display: grid;
+	grid-template-columns: repeat(5, 34px);
+	gap: 7px;
+	box-sizing: border-box;
+	width: 230px;
+	padding: 12px;
+	border: 1px solid #ccd4dc;
+	border-radius: 8px;
+	background: #fff;
+	box-shadow: 0 12px 34px rgb(25 40 55 / 20%);
+}
+
+.contactpanda-unified-color-palette[hidden] { display: none !important; }
+.contactpanda-unified-color-swatch { width: 34px !important; height: 34px !important; min-width: 34px !important; min-height: 34px !important; margin: 0 !important; padding: 0 !important; border: 3px solid #fff !important; border-radius: 7px !important; box-shadow: 0 0 0 1px #b9c2cb !important; }
+
+/* Compact family-wide color control: the open palette never exceeds its field. */
+.contactpanda-unified-color { width: 100%; max-width: 100%; }
+.contactpanda-unified-color-summary { grid-template-columns: 34px minmax(0,1fr) 34px; min-width: 0; min-height: 34px; }
+.contactpanda-unified-color-preview,
+.contactpanda-unified-color-theme { width: 34px !important; min-width: 34px !important; height: 34px !important; min-height: 34px !important; padding: 4px !important; }
+.contactpanda-unified-color-preview > span { width: 23px; height: 23px; }
+.contactpanda-unified-color-text { min-height: 34px !important; }
+.contactpanda-unified-color-palette { grid-template-columns:repeat(auto-fit,minmax(24px,1fr)); gap:6px; width:100%; max-width:100%; min-width:0; padding:9px; overflow:hidden; }
+.contactpanda-unified-color-swatch { width:24px!important; min-width:24px!important; height:24px!important; min-height:24px!important; border-width:2px!important; border-radius:50%!important; }
+
+/* The full picker and palette always use exactly the invoking field width. */
+.contactpanda-unified-color-popover,.contactpanda-unified-color-palette{position:absolute;z-index:100500;top:calc(100% + 7px);left:0;box-sizing:border-box;width:100%!important;max-width:100%!important;min-width:0!important;padding:12px;border:1px solid #ccd4dc;border-radius:8px;background:#fff;box-shadow:0 12px 34px rgb(25 40 55 / 20%);overflow:hidden}.contactpanda-unified-color-popover{display:grid;grid-template-columns:minmax(0,1fr) 30px 30px;gap:7px}.contactpanda-unified-color-popover[hidden],.contactpanda-unified-color-palette[hidden]{display:none!important}.contactpanda-unified-color-square{position:relative;display:block;width:100%;height:auto;min-height:160px;aspect-ratio:1;border-radius:5px;background-image:linear-gradient(to top,#000,transparent),linear-gradient(to right,#fff,transparent);cursor:crosshair;touch-action:none}.contactpanda-unified-color-slider{position:relative;display:block;box-sizing:border-box;width:30px;height:100%;min-height:160px;border:1px solid #aeb7c1;border-radius:5px;cursor:ns-resize;touch-action:none}.contactpanda-unified-color-slider.is-hue{background:linear-gradient(to bottom,#f00,#f0f,#00f,#0ff,#0f0,#ff0,#f00)}.contactpanda-unified-color-slider.is-alpha{background-color:#fff;background-image:linear-gradient(to bottom,var(--contactpanda-alpha-color),transparent),linear-gradient(45deg,#d8dce0 25%,transparent 25%),linear-gradient(-45deg,#d8dce0 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#d8dce0 75%),linear-gradient(-45deg,transparent 75%,#d8dce0 75%);background-position:0 0,0 0,0 5px,5px -5px,-5px 0;background-size:auto,10px 10px,10px 10px,10px 10px,10px 10px}.contactpanda-unified-color-palette{display:block}.contactpanda-unified-color-palette-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(30px,1fr));gap:7px;width:100%}
+.contactpanda-unified-color-square-handle{position:absolute;box-sizing:border-box;width:18px;height:18px;border:3px solid #fff;border-radius:50%;box-shadow:0 0 0 1px rgb(15 25 35 / 65%);transform:translate(-50%,-50%);pointer-events:none}.contactpanda-unified-color-slider>span{position:absolute;left:-4px;right:-4px;display:block;height:7px;border:2px solid #fff;border-radius:5px;box-shadow:0 0 0 1px #77838e;transform:translateY(-50%);pointer-events:none}
+
+/* Canonical compact Panda color field: square area plus two half-width sliders. */
+.contactpanda-unified-color-popover{grid-template-columns:minmax(0,1fr) 18px 18px!important;gap:6px!important}.contactpanda-unified-color-square{min-height:112px!important}.contactpanda-unified-color-slider{width:18px!important;min-height:112px!important}
+
+.pandawoo-checkbox-picker {
+	display: grid;
+	gap: 8px;
+	max-width: 980px;
+	padding: 12px;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	background: #f8fafb;
+}
+
+.pandawoo-checkbox-picker__toolbar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.pandawoo-checkbox-picker__toolbar input[type="search"] { flex: 1 1 260px; min-width: 0; }
+.pandawoo-checkbox-picker__list { max-height: 330px; overflow: auto; border: 1px solid #dcdcde; border-radius: 6px; background: #fff; }
+.pandawoo-checkbox-picker__row { display: flex !important; align-items: flex-start; gap: 9px; box-sizing: border-box; margin: 0 !important; padding: 9px 11px; border-bottom: 1px solid #edf0f2; cursor: pointer; font-weight: 400 !important; }
+.pandawoo-checkbox-picker__row:last-child { border-bottom: 0; }
+.pandawoo-checkbox-picker__row:hover { background: #f0f3f6; }
+.pandawoo-checkbox-picker__row input { flex: 0 0 auto; margin-top: 2px; }
+.pandawoo-checkbox-picker__count { color: #646970; }
+
+@media (max-width: 782px) {
+	.pandawoo-pro-admin { margin-right: 10px; }
+}
+
+/* Shared responsive Panda image picker. */
+.contactpanda-image-picker{position:relative;container-type:inline-size;display:block;box-sizing:border-box;width:100%;min-width:0;margin:6px 0 12px}
+.contactpanda-image-picker>[hidden]{display:none!important}
+.contactpanda-image-picker-drop{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:7px;box-sizing:border-box;width:100%;min-width:0;min-height:128px;padding:14px;border:2px dashed #9ba9b8;border-radius:9px;background:#f8fafc;color:#526274;cursor:pointer;text-align:left}
+.contactpanda-image-picker-drop-copy{display:grid;gap:3px;min-width:0}
+.contactpanda-image-picker-preview{grid-column:1/-1;display:grid}.contactpanda-image-picker-preview:empty{display:none}.contactpanda-image-picker-status{grid-column:1/-1}
+.contactpanda-image-picker-empty-actions{display:flex;align-items:center;justify-content:flex-end;margin-left:auto}.contactpanda-image-picker-drop>.contactpanda-image-picker-empty-actions{grid-column:3}.contactpanda-image-picker-empty-actions .contactpanda-image-picker-action{width:36px!important;min-width:36px!important;height:36px!important;min-height:36px!important;padding:0!important}
+.contactpanda-image-picker-drop-copy>strong{font-size:13px;color:#253342}.contactpanda-image-picker-drop-copy>small,.contactpanda-image-picker-meta{color:#647386;font-weight:400}
+.contactpanda-image-picker-selected{display:grid;grid-template-columns:150px minmax(150px,1fr);align-items:center;gap:16px;box-sizing:border-box;width:100%;min-height:128px;padding:12px;border:1px solid #bcc5cf;border-radius:10px;background:#fff}
+.contactpanda-image-picker-thumb{display:block;box-sizing:border-box;width:150px;height:104px;margin:0;padding:0;overflow:hidden;border:0;border-radius:7px;background:#f3f5f7;cursor:pointer}.contactpanda-image-picker-thumb img{display:block;width:100%;height:100%;object-fit:contain}
+.contactpanda-image-picker-details{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:5px 16px;min-width:0}.contactpanda-image-picker-name{display:block;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#29313b;line-height:1.15}.contactpanda-image-picker-meta{display:block;grid-column:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;line-height:1.15}
+.contactpanda-image-picker-actions{display:flex;grid-column:2;grid-row:1/3;align-items:center;justify-content:flex-end;gap:8px}.contactpanda-image-picker-action{display:inline-flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important;min-height:42px!important;margin:0!important;padding:0 13px!important;gap:8px;border:1px solid #bcc5cf!important;border-radius:7px!important;background:#f3f5f7!important;box-shadow:none!important;color:#29313b!important;font-weight:500!important;line-height:1!important;cursor:pointer}.contactpanda-image-picker-action:hover,.contactpanda-image-picker-action:focus{background:#e7eaee!important;color:#1d2327!important}.contactpanda-image-picker-action.is-danger{width:42px!important;min-width:42px!important;padding:0!important;color:#b42318!important}.contactpanda-image-picker-action .dashicons{display:grid!important;place-items:center!important;width:17px!important;height:17px!important;margin:0!important;font-size:17px!important;line-height:1!important}.contactpanda-image-picker.is-dragging .contactpanda-image-picker-drop,.contactpanda-image-picker.is-dragging .contactpanda-image-picker-selected{border-color:#5c5c5c;background:#f0f1f1}
+@container (max-width:620px){.contactpanda-image-picker-selected{grid-template-columns:112px minmax(0,1fr);gap:12px;min-height:104px;padding:11px}.contactpanda-image-picker-thumb{width:112px;height:82px}.contactpanda-image-picker-details{grid-template-columns:minmax(0,1fr);height:82px;align-content:start;gap:2px}.contactpanda-image-picker-actions{grid-column:1;grid-row:auto;align-self:end;margin-top:auto;gap:6px}.contactpanda-image-picker-action{width:34px!important;min-width:34px!important;height:34px!important;min-height:34px!important;padding:0!important}.contactpanda-image-picker-action.is-danger{width:34px!important;min-width:34px!important}.contactpanda-image-picker-action-label{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}}
+@container (max-width:380px){.contactpanda-image-picker-selected{grid-template-columns:76px minmax(0,1fr);gap:11px;min-height:102px;padding:12px}.contactpanda-image-picker-thumb{width:76px;height:76px}.contactpanda-image-picker-details{height:76px}.contactpanda-image-picker-name{line-height:1.1}.contactpanda-image-picker-meta{margin-top:1px;line-height:1.05}.contactpanda-image-picker-actions{justify-content:flex-end}.contactpanda-image-picker-drop{grid-template-columns:76px minmax(0,1fr);align-items:start;min-height:102px;padding:12px;border-style:solid}.contactpanda-image-picker-drop:has(.contactpanda-image-picker-empty-actions:not(:empty)){grid-template-columns:76px minmax(0,1fr) auto}.contactpanda-image-picker-drop>.dashicons{display:grid;width:76px;height:76px;place-items:center;box-sizing:border-box;border:2px dashed #bcc5cf;border-radius:7px;background:#f3f5f7;font-size:26px}.contactpanda-image-picker-drop-copy{height:76px;align-content:start}.contactpanda-image-picker-drop-copy>strong{line-height:1.1}.contactpanda-image-picker-drop-copy>small{margin-top:1px;line-height:1.05}}
+@container (max-width:330px){.contactpanda-image-picker-selected,.contactpanda-image-picker-drop{grid-template-columns:64px minmax(0,1fr);gap:9px;padding:10px}.contactpanda-image-picker-thumb,.contactpanda-image-picker-drop>.dashicons{width:64px;height:64px}.contactpanda-image-picker-details,.contactpanda-image-picker-drop-copy{height:64px}.contactpanda-image-picker-action{width:30px!important;min-width:30px!important;height:30px!important;min-height:30px!important}.contactpanda-image-picker-action.is-danger{width:30px!important;min-width:30px!important}}

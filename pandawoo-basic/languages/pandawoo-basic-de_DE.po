@@ -1,0 +1,406 @@
+msgid ""
+msgstr ""
+"Language: de_DE\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Overview"
+msgstr "Übersicht"
+
+msgid "Mobile connection"
+msgstr "Mobile Anbindung"
+
+msgid "Generate pairing code"
+msgstr "Kopplungscode erstellen"
+
+msgid "Pairing code to copy"
+msgstr "Kopplungscode zum Kopieren"
+
+msgid "Choose the app you want to connect. Each code can be used once within ten minutes."
+msgstr "Die gewünschte App auswählen. Jeder Code ist zehn Minuten gültig und kann einmal verwendet werden."
+
+msgid "Open this WordPress page over HTTPS to pair a device."
+msgstr "Zum Koppeln eines Geräts diese WordPress-Seite über HTTPS öffnen."
+
+msgid "The existing PandaWoo Quick plugin still manages this connection on this shop."
+msgstr "Auf diesem Shop verwaltet das bisherige PandaWoo-Quick-Plugin diese Verbindung."
+
+msgid "Open a pairing link or scan a QR code from PandaWoo in WordPress."
+msgstr "Einen Kopplungslink öffnen oder einen QR-Code aus dem PandaWoo-Menü in WordPress scannen."
+
+msgid "Connect to this shop"
+msgstr "Mit diesem Shop verbinden"
+
+msgid "Move to trash"
+msgstr "In den Papierkorb verschieben"
+
+msgid "Move the product “%s” to the trash?"
+msgstr "Das Produkt „%s“ in den Papierkorb verschieben?"
+
+msgid "This pairing code has expired or has already been used."
+msgstr "Dieser Kopplungscode ist abgelaufen oder wurde bereits verwendet."
+
+msgid "The session has expired. Pair your device again."
+msgstr "Die Sitzung ist abgelaufen. Das Gerät bitte erneut koppeln."
+
+msgid "The product has been saved."
+msgstr "Das Produkt wurde gespeichert."
+
+msgid "The product was moved to the trash."
+msgstr "Das Produkt wurde in den Papierkorb verschoben."
+
+msgid "The shop has been disconnected."
+msgstr "Die Verbindung zum Shop wurde getrennt."
+
+msgid "Checkout"
+msgstr "Kasse"
+
+msgid "Use compact checkout layout"
+msgstr "Kompakte Kasse verwenden"
+
+msgid "Aligns address fields and improves link contrast on the WooCommerce checkout page. The checkout block and the classic checkout are supported."
+msgstr "Richtet die Adressfelder aus und erhöht den Linkkontrast in der WooCommerce-Kasse. Die Einstellung gilt für den Checkout-Block und die klassische Kasse."
+
+msgid "You need permission to manage WooCommerce."
+msgstr "Der Zugriff erfordert WooCommerce-Verwaltungsrechte."
+
+msgid "Save settings"
+msgstr "Einstellungen speichern"
+
+msgid "On"
+msgstr "Ein"
+
+msgid "Off"
+msgstr "Aus"
+
+msgid "Search products…"
+msgstr "Produkte suchen …"
+
+msgid "Search products"
+msgstr "Produkte suchen"
+
+msgid "Search"
+msgstr "Suchen"
+
+msgid "Product search"
+msgstr "Produktsuche"
+
+msgid "Enable PandaWoo product search"
+msgstr "PandaWoo-Produktsuche aktivieren"
+
+msgid "Replace classic WooCommerce product search forms"
+msgstr "Klassische WooCommerce-Produktsuchfelder ersetzen"
+
+msgid "Show suggestions as you type"
+msgstr "Treffer während der Eingabe vorschlagen"
+
+msgid "Setup"
+msgstr "Einrichtung"
+
+msgid "Placeholder"
+msgstr "Platzhalter"
+
+msgid "Minimum characters for suggestions"
+msgstr "Mindestanzahl Zeichen für Vorschläge"
+
+msgid "Maximum suggestions"
+msgstr "Maximale Anzahl Vorschläge"
+
+msgid "Insert the shortcode in a page, the Shortcode block, or a page builder."
+msgstr "Der Shortcode kann in Seiten, im Shortcode-Block und in Pagebuildern eingefügt werden."
+
+msgid "Horizontal"
+msgstr "Horizontal"
+
+msgid "Vertical"
+msgstr "Vertikal"
+
+msgid "Visible filter controls"
+msgstr "Filter direkt sichtbar"
+
+msgid "Filter buttons with dropdowns"
+msgstr "Filterbuttons mit Dropdowns"
+
+msgid "Filter drawer"
+msgstr "Aufklappbare Filterseitenleiste"
+
+msgid "Fixed filter column"
+msgstr "Feste Filterspalte"
+
+msgid "Left"
+msgstr "Links"
+
+msgid "Right"
+msgstr "Rechts"
+
+msgid "Grid"
+msgstr "Raster"
+
+msgid "List"
+msgstr "Liste"
+
+msgid "Numbered pages"
+msgstr "Seitennavigation"
+
+msgid "Load more"
+msgstr "Mehr laden"
+
+msgid "Load while scrolling"
+msgstr "Beim Scrollen nachladen"
+
+msgid "Layout and results"
+msgstr "Layout und Ergebnisse"
+
+msgid "Orientation"
+msgstr "Ausrichtung"
+
+msgid "Filter display"
+msgstr "Filterdarstellung"
+
+msgid "Sidebar position"
+msgstr "Position der Seitenleiste"
+
+msgid "Sidebar width (px, %, em, or rem)"
+msgstr "Breite der Seitenleiste (px, %, em oder rem)"
+
+msgid "Result layout"
+msgstr "Ergebnislayout"
+
+msgid "Result navigation"
+msgstr "Ergebnisnavigation"
+
+msgid "Results per page"
+msgstr "Treffer pro Seite"
+
+msgid "Display options"
+msgstr "Darstellungsoptionen"
+
+msgid "Keep the filter column visible while scrolling"
+msgstr "Filterspalte beim Scrollen sichtbar halten"
+
+msgid "Inherit theme styles"
+msgstr "Theme-Stile übernehmen"
+
+msgid "Customize search buttons"
+msgstr "Suchbuttons individuell gestalten"
+
+msgid "Button style"
+msgstr "Button-Gestaltung"
+
+msgid "Background"
+msgstr "Hintergrund"
+
+msgid "Text"
+msgstr "Text"
+
+msgid "Border color"
+msgstr "Rahmenfarbe"
+
+msgid "Hover background"
+msgstr "Hintergrund beim Darüberfahren"
+
+msgid "Hover text"
+msgstr "Text beim Darüberfahren"
+
+msgid "Corner radius (px, %, em, or rem)"
+msgstr "Eckenrundung (px, %, em oder rem)"
+
+msgid "Information in results"
+msgstr "Angaben in den Treffern"
+
+msgid "Image"
+msgstr "Bild"
+
+msgid "Price"
+msgstr "Preis"
+
+msgid "SKU"
+msgstr "Artikelnummer"
+
+msgid "Categories"
+msgstr "Kategorien"
+
+msgid "Filters and preset"
+msgstr "Filter und Vorauswahl"
+
+msgid "Price range"
+msgstr "Preisbereich"
+
+msgid "Availability"
+msgstr "Verfügbarkeit"
+
+msgid "Apply filters immediately"
+msgstr "Filter sofort anwenden"
+
+msgid "Restrict search to category"
+msgstr "Suche auf Kategorie beschränken"
+
+msgid "Preselected category"
+msgstr "Vorausgewählte Kategorie"
+
+msgid "A category restriction includes its subcategories. Set it for an individual search using the category slug."
+msgstr "Eine feste Kategorie schließt ihre Unterkategorien ein. Für einzelne Suchformulare lässt sich die Kategorie über ihre Titelform im Shortcode festlegen."
+
+msgid "No category selected"
+msgstr "Keine Kategorie ausgewählt"
+
+msgid "Category no longer exists"
+msgstr "Kategorie existiert nicht mehr"
+
+msgid "Find category"
+msgstr "Kategorie suchen"
+
+msgid "Product search is disabled."
+msgstr "Die Produktsuche ist deaktiviert."
+
+msgid "Invalid search configuration."
+msgstr "Die Suchkonfiguration ist ungültig."
+
+msgid "Search suggestions are available."
+msgstr "Suchvorschläge sind verfügbar."
+
+msgid "Filters"
+msgstr "Filter"
+
+msgid "Close filters"
+msgstr "Filter schließen"
+
+msgid "Category"
+msgstr "Kategorie"
+
+msgid "Minimum price"
+msgstr "Mindestpreis"
+
+msgid "Maximum price"
+msgstr "Höchstpreis"
+
+msgid "In stock only"
+msgstr "Nur vorrätige Produkte"
+
+msgid "Apply filters"
+msgstr "Filter anwenden"
+
+msgid "Any"
+msgstr "Alle"
+
+msgid "No matching products found."
+msgstr "Keine passenden Produkte gefunden."
+
+msgid "Search result pages"
+msgstr "Suchergebnisseiten"
+
+msgid "Previous"
+msgstr "Zurück"
+
+msgid "Next"
+msgstr "Weiter"
+
+msgid "Load more products"
+msgstr "Mehr Produkte laden"
+
+msgid "%s result"
+msgid_plural "%s results"
+msgstr[0] "%s Treffer"
+msgstr[1] "%s Treffer"
+
+msgid "Product search & filters"
+msgstr "Produktsuche & Filter"
+
+msgid "Standard search"
+msgstr "Standardsuche"
+
+msgid "Filter sets"
+msgstr "Filtersets"
+
+msgid "Add elements"
+msgstr "Elemente hinzufügen"
+
+msgid "Edit element"
+msgstr "Element bearbeiten"
+
+msgid "General settings"
+msgstr "Grundeinstellungen"
+
+msgid "Preview"
+msgstr "Vorschau"
+
+msgid "Sample product %d"
+msgstr "Beispielprodukt %d"
+
+msgid "Move earlier"
+msgstr "Nach vorne verschieben"
+
+msgid "Move later"
+msgstr "Nach hinten verschieben"
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "Shop features"
+msgstr "Shopfunktionen"
+
+msgid "Shop-wide catalogue mode"
+msgstr "Katalogmodus für den gesamten Shop"
+
+msgid "Show products and prices while pausing new orders."
+msgstr "Produkte und Preise anzeigen und neue Bestellungen pausieren."
+
+msgid "This shop is currently a catalogue. Ordering is unavailable."
+msgstr "Dieser Shop ist derzeit ein Katalog. Bestellungen sind momentan pausiert."
+
+msgid "Customer wishlists"
+msgstr "Wunschlisten für Kundinnen und Kunden"
+
+msgid "Customers manage their wishlist in My Account and can share a read-only link."
+msgstr "Kundinnen und Kunden verwalten ihre Wunschliste unter „Mein Konto“ und können einen Link zum Ansehen teilen."
+
+msgid "Sign in to save a wishlist"
+msgstr "Anmelden, um eine Wunschliste zu speichern"
+
+msgid "View wishlist"
+msgstr "Wunschliste ansehen"
+
+msgid "Add to wishlist"
+msgstr "Zur Wunschliste hinzufügen"
+
+msgid "This wishlist is empty."
+msgstr "Diese Wunschliste ist leer."
+
+msgid "My wishlist"
+msgstr "Meine Wunschliste"
+
+msgid "Share this read-only link"
+msgstr "Link zum Ansehen und Weitergeben"
+
+msgid "Disable shared link"
+msgstr "Freigabe aufheben"
+
+msgid "Create shared link"
+msgstr "Link zum Teilen erstellen"
+
+msgid "This wishlist link is unavailable."
+msgstr "Dieser Wunschlisten-Link ist nicht verfügbar."
+
+msgid "Shared wishlist"
+msgstr "Geteilte Wunschliste"
+
+msgid "Product tables"
+msgstr "Produkttabellen"
+
+msgid "Optional attributes: category (slug) and per_page (1–100)."
+msgstr "Optionale Angaben sind category (Kategorie in URL-Schreibweise) und per_page (1–100 Produkte pro Seite)."
+
+msgid "Invalidate the existing link for all recipients"
+msgstr "Den bisherigen Link für alle Empfängerinnen und Empfänger ungültig machen"
+
+msgid "Find entries in product search settings using several words in any order."
+msgstr "Die Auswahllisten der Produktsuche finden Einträge mit mehreren Wörtern in beliebiger Reihenfolge."
+
+msgid "New in this version"
+msgstr "Neu in dieser Version"
+
+msgid "View changelog"
+msgstr "Zum Changelog"
+
+msgid "WordPress now checks the public PandaWoo Basic release feed and verifies the update package before installation."
+msgstr "WordPress prüft neue Basic-Versionen über den öffentlichen PandaWoo-Basic-Kanal und kontrolliert vor der Installation die Prüfsumme des Pakets."

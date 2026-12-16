@@ -1,0 +1,111 @@
+/* Shared address fields, text links and keyboard focus. */
+:is(.pandawoo-basic-checkout, .pandawoo-pro-active) {
+	--pwb-checkout-link: #254760;
+}
+
+:is(.pandawoo-basic-checkout, .pandawoo-pro-active) .woocommerce-checkout :is(.woocommerce-billing-fields__field-wrapper, .woocommerce-shipping-fields__field-wrapper),
+:is(.pandawoo-basic-checkout, .pandawoo-pro-active) .wc-block-checkout .wc-block-components-address-form {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	align-items: start;
+	column-gap: clamp(.5rem, 3vw, 1rem);
+}
+
+:is(.pandawoo-basic-checkout, .pandawoo-pro-active) .woocommerce-checkout :is(.woocommerce-billing-fields__field-wrapper, .woocommerce-shipping-fields__field-wrapper) > *,
+:is(.pandawoo-basic-checkout, .pandawoo-pro-active) .wc-block-checkout .wc-block-components-address-form > * {
+	grid-column: 1 / -1;
+	min-width: 0;
+	width: 100%;
+	max-width: none;
+	margin-inline: 0;
+}
+
+:is(.pandawoo-basic-checkout, .pandawoo-pro-active) .woocommerce-checkout :is(
+	#billing_first_name_field, #billing_last_name_field, #billing_postcode_field, #billing_city_field,
+	#shipping_first_name_field, #shipping_last_name_field, #shipping_postcode_field, #shipping_city_field
+),
+:is(.pandawoo-basic-checkout, .pandawoo-pro-active) .wc-block-checkout .wc-block-components-address-form > :is(
+	.wc-block-components-address-form__first_name, .wc-block-components-address-form__last_name,
+	.wc-block-components-address-form__postcode, .wc-block-components-address-form__city
+) {
+	grid-column: auto / span 1;
+}
+
+:is(.pandawoo-basic-checkout, .pandawoo-pro-active) .wc-block-checkout .wc-block-components-address-form > :is(
+	.wc-block-components-address-form__first_name, .wc-block-components-address-form__last_name,
+	.wc-block-components-address-form__postcode, .wc-block-components-address-form__city
+) {
+	margin-block-start: .75rem;
+}
+
+:is(.pandawoo-basic-checkout, .pandawoo-pro-active) :is(
+	.woocommerce-checkout a:not(.button),
+	.wc-block-checkout a:not(.wp-element-button),
+	.wc-block-checkout .wc-block-components-address-form__address_2-toggle,
+	.wc-block-checkout .wc-block-components-address-card__edit,
+	.wc-block-checkout .wc-block-components-checkout-step__heading button,
+	.contactpanda-optional-toggle,
+	.contactpanda-section-edit
+) {
+	color: var(--pwb-checkout-link);
+	text-decoration: underline;
+	text-underline-offset: .15em;
+}
+
+:is(.pandawoo-basic-checkout, .pandawoo-pro-active) :is(.woocommerce-checkout, .wc-block-checkout) :is(a, button, input, select):focus-visible {
+	outline: 2px solid currentColor;
+	outline-offset: 3px;
+}
+
+@media (prefers-color-scheme: dark) {
+	:is(.pandawoo-basic-checkout, .pandawoo-pro-active) { --pwb-checkout-link: light-dark(#254760, #a9d8fa); }
+}
+
+@media (min-width: 960px) {
+	.pandawoo-basic-checkout form.woocommerce-checkout:has(> #customer_details + #order_review_heading + #order_review) {
+		display: grid;
+		grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+		column-gap: clamp(1.25rem, 4vw, 3rem);
+		align-items: start;
+		align-content: start;
+	}
+
+	.pandawoo-basic-checkout form.woocommerce-checkout:has(> #customer_details + #order_review_heading + #order_review) > * {
+		grid-column: 1 / -1;
+	}
+
+	.pandawoo-basic-checkout form.woocommerce-checkout:has(> #customer_details + #order_review_heading + #order_review) > #customer_details {
+		grid-column: 1;
+		grid-row: span 2;
+	}
+
+	.pandawoo-basic-checkout form.woocommerce-checkout:has(> #customer_details + #order_review_heading + #order_review) > :is(#order_review_heading, #order_review) {
+		grid-column: 2;
+	}
+
+	.pandawoo-basic-checkout form.woocommerce-checkout:has(> #customer_details + #order_review_heading + #order_review) > :is(#customer_details, #order_review_heading, #order_review) {
+		width: 100%;
+		float: none;
+		clear: none;
+	}
+
+	.pandawoo-basic-checkout form.woocommerce-checkout #customer_details > :is(.col-1, .col-2) {
+		float: none;
+		width: 100%;
+	}
+}
+
+.pandawoo-pro-shell #customer_details :is(.woocommerce-billing-fields__field-wrapper, .woocommerce-shipping-fields__field-wrapper) > .form-row {
+	box-sizing: border-box;
+	float: none;
+	width: 100% !important;
+	max-width: none;
+	margin-inline: 0;
+}
+.pandawoo-pro-shell #customer_details .form-row .woocommerce-input-wrapper,
+.pandawoo-pro-shell #customer_details .form-row .input-text {
+	display: block;
+	box-sizing: border-box;
+	width: 100%;
+	max-width: none;
+}

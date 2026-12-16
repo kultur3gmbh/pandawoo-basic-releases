@@ -1,0 +1,4645 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: PandaWoo Pro 0.8.38\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: de_DE_formal\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%1$d positions · %2$s total"
+msgstr "%1$d Positionen · %2$s gesamt"
+
+msgid "%1$d valid rows, %2$d invalid rows."
+msgstr "%1$d valid rows, %2$d invalid rows."
+
+msgid "%1$s – %2$s"
+msgstr "%1$s – %2$s"
+
+msgid "%d products imported."
+msgstr "%d Produkte importiert."
+
+msgid "%d products selected for FreeFinance transfer"
+msgstr "%d Produkte für die FreeFinance-Übertragung ausgewählt"
+
+msgid "%d tabs"
+msgstr "%d Tabs"
+
+msgid "%d websites"
+msgstr "%d Websites"
+
+msgid "%d-day free trial"
+msgstr "%d-tägige kostenlose Testphase"
+
+msgid "%s is active. PandaWoo therefore does not provide a second VAT import or change these WooCommerce tax rates."
+msgstr "%s ist aktiv. PandaWoo stellt deshalb keinen zweiten MwSt.-Import bereit und verändert diese WooCommerce-Steuersätze nicht."
+
+msgid "%s manages customer-selected prices. PandaWoo stays inactive here so that products never receive two competing price rules."
+msgstr "%s verwaltet die frei wählbaren Preise. PandaWoo bleibt hier inaktiv, damit Produkte niemals zwei konkurrierende Preisregeln erhalten."
+
+msgid "%s shop layout draft changed"
+msgstr "%s-Shop-Layout-Entwurf geändert"
+
+msgid "%s shop layout published"
+msgstr "%s-Shop-Layout veröffentlicht"
+
+msgid "%s theme layout"
+msgstr "%s-Theme-Layout"
+
+msgid "%s theme style"
+msgstr "%s-Theme-Stil"
+
+msgid "A FreeFinance invoice was created."
+msgstr "Eine FreeFinance-Rechnung wurde erstellt."
+
+msgid "A free trial must be ordered separately with a quantity of one."
+msgstr "Eine kostenlose Testphase muss separat und mit der Menge eins bestellt werden."
+
+msgid "A gift for you"
+msgstr "Ein Geschenk für dich"
+
+msgid "A prior payment transfer must be checked before sending again."
+msgstr "Eine vorherige Zahlungsübertragung muss vor einem erneuten Versuch geprüft werden."
+
+msgid "A product row overrides only the tab with the same stable ID. Use Disabled to hide an inherited tab."
+msgstr "Eine Produktzeile überschreibt nur den Tab mit derselben stabilen ID. Mit Deaktiviert kann ein geerbter Tab ausgeblendet werden."
+
+msgid "A redeemed voucher cannot be cancelled or assigned a new code."
+msgstr "Ein bereits eingelöster Gutschein kann nicht storniert oder mit einem neuen Code versehen werden."
+
+msgid "A rule changes only the selected category. Lower priority numbers are applied first."
+msgstr "Eine Regel ändert nur die ausgewählte Kategorie. Kleinere Prioritätszahlen werden zuerst angewendet."
+
+msgid "A self-hosted live search for WooCommerce products and categories. No search data is sent to external services."
+msgstr "Eine selbst gehostete Live-Suche für WooCommerce-Produkte und Produktkategorien. Es werden keine Suchdaten an externe Dienste gesendet."
+
+msgid "A short product description appears here."
+msgstr "Hier erscheint eine kurze Produktbeschreibung."
+
+msgid "A template name is required."
+msgstr "Ein Vorlagenname ist erforderlich."
+
+msgid "A trial requires a virtual subscription product with a regular positive price."
+msgstr "Eine Testphase erfordert ein virtuelles Abonnementprodukt mit einem regulären positiven Preis."
+
+msgid "A valid coupon code in the URL is applied automatically and then removed from the address."
+msgstr "Ein gültiger Gutscheincode in der URL wird automatisch angewendet und anschließend aus der Adresse entfernt."
+
+msgid "A valid saved PayPal payment method is required."
+msgstr "Eine gültige gespeicherte PayPal-Zahlungsart ist erforderlich."
+
+msgid "A valid saved payment method is required."
+msgstr "Eine gültige gespeicherte Zahlungsart ist erforderlich."
+
+msgid "Ab %s"
+msgstr "Ab %s"
+
+msgid "Accepted: %d"
+msgstr "Angenommen: %d"
+
+msgid "Account registration information"
+msgstr "Information zur Kontoerstellung"
+
+msgid "Accounting"
+msgstr "Buchhaltung"
+
+msgid "Accounting export"
+msgstr "Buchhaltungsexport"
+
+msgid "Accounting export created for %1$s to %2$s"
+msgstr "Buchhaltungsexport für den Zeitraum %1$s bis %2$s erstellt"
+
+msgid "Accounts & cost centers"
+msgstr "Konten & Kostenstellen"
+
+msgid "Accounts and tax information were refreshed."
+msgstr "Konten und Steuerinformationen wurden aktualisiert."
+
+msgid "Action"
+msgstr "Aktion"
+
+msgid "Actions"
+msgstr "Aktionen"
+
+msgid "Active"
+msgstr "Aktiv"
+
+msgid "Active means published, regardless of stock. You can still select another view in the WooCommerce product list at any time."
+msgstr "Aktiv bedeutet veröffentlicht, unabhängig vom Lagerbestand. In der WooCommerce-Produktliste kann jederzeit eine andere Ansicht gewählt werden."
+
+msgid "Active subscriptions"
+msgstr "Aktive Abonnements"
+
+msgid "Active theme"
+msgstr "Aktives Theme"
+
+msgid "Activity log"
+msgstr "Protokoll"
+
+msgid "Actual sale price"
+msgstr "Tatsächlicher Verkaufspreis"
+
+msgid "Adapter required"
+msgstr "Adapter erforderlich"
+
+msgid "Add"
+msgstr "Hinzufügen"
+
+msgid "Add address details"
+msgstr "Adresszusatz hinzufügen"
+
+msgid "Add category rule"
+msgstr "Kategorienregel hinzufügen"
+
+msgid "Add company name"
+msgstr "Firmenname hinzufügen"
+
+msgid "Add coupon code"
+msgstr "Gutscheincode hinzufügen"
+
+msgid "Add elements to the page, arrange them, and edit their contents and appearance."
+msgstr "Fügen Sie der Seite Elemente hinzu, ordnen Sie sie an und bearbeiten Sie Inhalt und Darstellung."
+
+msgid "Add gift voucher"
+msgstr "Geschenkgutschein hinzufügen"
+
+msgid "Add global tab"
+msgstr "Globalen Tab hinzufügen"
+
+msgid "Add order bump"
+msgstr "Zusatzangebot hinzufügen"
+
+msgid "Add order notes"
+msgstr "Bestellhinweis hinzufügen"
+
+msgid "Add product"
+msgstr "Produkt hinzufügen"
+
+msgid "Add product tab"
+msgstr "Produkt-Tab hinzufügen"
+
+msgid "Add tab"
+msgstr "Tab hinzufügen"
+
+msgid "Add the first element to this layout."
+msgstr "Fügen Sie das erste Element zu diesem Layout hinzu."
+
+msgid "Add the first element to this page."
+msgstr "Fügen Sie dieser Seite das erste Element hinzu."
+
+msgid "Add to cart"
+msgstr "In den Warenkorb"
+
+msgid "Additional information"
+msgstr "Zusätzliche Informationen"
+
+msgid "Additional revenue: %s"
+msgstr "Zusätzlicher Umsatz: %s"
+
+msgid "Advanced"
+msgstr "Erweitert"
+
+msgid "Advanced display settings"
+msgstr "Erweiterte Darstellungseinstellungen"
+
+msgid "Alex Beispiel"
+msgstr "Alex Beispiel"
+
+msgid "Alex Example"
+msgstr "Alex Beispiel"
+
+msgid "Alignment"
+msgstr "Ausrichtung"
+
+msgid "All"
+msgstr "Alle"
+
+msgid "All countries"
+msgstr "Alle Länder"
+
+msgid "All except archived"
+msgstr "Alle außer archivierte"
+
+msgid "All except archived products (recommended)"
+msgstr "Alle außer archivierte Produkte (empfohlen)"
+
+msgid "All filters"
+msgstr "Alle Filter"
+
+msgid "All pages"
+msgstr "Allen Seiten"
+
+msgid "All products"
+msgstr "Alle Produkte"
+
+msgid "All published products"
+msgstr "Alle veröffentlichten Produkte"
+
+msgid "All statuses"
+msgstr "Alle Status"
+
+msgid "Allgemein"
+msgstr "Allgemein"
+
+msgid "Allow delivery to recipient"
+msgstr "Versand an beschenkte Person erlauben"
+
+msgid "Allow the order and delay the download"
+msgstr "Bestellung zulassen und Download verzögern"
+
+msgid "Already a customer?"
+msgstr "Bereits Kunde?"
+
+msgid "Alternate row backgrounds"
+msgstr "Abwechselnde Zeilenhintergründe"
+
+msgid "Alternative text"
+msgstr "Alternativtext"
+
+msgid "Always require"
+msgstr "Immer anfordern"
+
+msgid "Amount"
+msgstr "Betrag"
+
+msgid "An account is required for a free trial so the saved payment method and later cancellation remain securely assigned."
+msgstr "Für eine kostenlose Testphase ist ein Kundenkonto erforderlich, damit die gespeicherte Zahlungsart und eine spätere Kündigung sicher zugeordnet bleiben."
+
+msgid "An account is required so the saved PayPal payment method can be assigned securely."
+msgstr "Ein Kundenkonto ist erforderlich, damit die gespeicherte PayPal-Zahlungsart sicher zugeordnet werden kann."
+
+msgid "An empty individual text automatically falls back to the global default."
+msgstr "Ein leerer individueller Text verwendet automatisch die globale Vorgabe."
+
+msgid "Anzahl"
+msgstr "Anzahl"
+
+msgid "Appearance"
+msgstr "Darstellung"
+
+msgid "Appearance & content"
+msgstr "Darstellung & Inhalte"
+
+msgid "Apply"
+msgstr "Anwenden"
+
+msgid "Apply automatically"
+msgstr "Automatisch anwenden"
+
+msgid "Apply coupon"
+msgstr "Gutschein anwenden"
+
+msgid "Archive"
+msgstr "Archivieren"
+
+msgid "Archived"
+msgstr "Archiviert"
+
+msgid "Archived <span class=\"count\">(%s)</span>"
+msgstr "Archiviert <span class=\"count\">(%s)</span>"
+
+msgid "Archived products: %d"
+msgstr "Archivierte Produkte: %d"
+
+msgid "Arrange directly"
+msgstr "Direkt vereinbaren"
+
+msgid "Artikelnummer"
+msgstr "Artikelnummer"
+
+msgid "As separate rows"
+msgstr "Als eigene Zeilen"
+
+msgid "Assigned automatically"
+msgstr "Automatisch zugeordnet"
+
+msgid "Assignment"
+msgstr "Zuordnung"
+
+msgid "Assignment from parent product"
+msgstr "Zuordnung des übergeordneten Produkts"
+
+msgid "Attempts"
+msgstr "Versuche"
+
+msgid "Attribute"
+msgstr "Attribut"
+
+msgid "Aus festgelegten Beträgen wählen"
+msgstr "Aus festgelegten Beträgen wählen"
+
+msgid "Austrian intermediate rate (13%) for all EU countries"
+msgstr "Österreichischer Zwischensteuersatz (13 %) für alle EU-Länder"
+
+msgid "Austrian reduced rate (10%) for all EU countries"
+msgstr "Österreichischer ermäßigter Steuersatz (10 %) für alle EU-Länder"
+
+msgid "Austrian standard rate (20%) for all EU countries"
+msgstr "Österreichischer Standardsteuersatz (20 %) für alle EU-Länder"
+
+msgid "Automatic"
+msgstr "Automatisch"
+
+msgid "Automatic (existing layout)"
+msgstr "Automatisch (bestehendes Layout)"
+
+msgid "Automatic assignments"
+msgstr "Automatische Zuordnungen"
+
+msgid "Automatic requires the declaration for downloadable products. Use an override only when the legal classification differs."
+msgstr "Automatisch verlangt die Erklärung bei herunterladbaren Produkten. Verwenden Sie eine Abweichung nur, wenn die rechtliche Einordnung anders ist."
+
+msgid "Automatic: %s"
+msgstr "Automatisch: %s"
+
+msgid "Automatically applies to downloadable products. Individual products can override the automatic classification."
+msgstr "Gilt automatisch für herunterladbare Produkte. Einzelne Produkte können die automatische Einordnung überschreiben."
+
+msgid "Automatically use the detected invoice provider"
+msgstr "Erkannten Rechnungsanbieter automatisch verwenden"
+
+msgid "Availability"
+msgstr "Verfügbarkeit"
+
+msgid "Available"
+msgstr "Verfügbar"
+
+msgid "Available fields"
+msgstr "Verfügbare Felder"
+
+msgid "Available placeholders"
+msgstr "Verfügbare Platzhalter"
+
+msgid "Available templates"
+msgstr "Verfügbare Vorlagen"
+
+msgid "B2B gross price"
+msgstr "B2B-Bruttopreis"
+
+msgid "B2B net price"
+msgstr "B2B-Nettopreis"
+
+msgid "Back"
+msgstr "Zurück"
+
+msgid "Back to document templates"
+msgstr "Zurück zu den Dokumentvorlagen"
+
+msgid "Back to subscriptions"
+msgstr "Zurück zu den Abonnements"
+
+msgid "Background"
+msgstr "Hintergrund"
+
+msgid "Background and general settings"
+msgstr "Hintergrund- und allgemeine Einstellungen"
+
+msgid "Background image fit"
+msgstr "Einpassung des Hintergrundbildes"
+
+msgid "Badge position"
+msgstr "Position der Kennzeichnung"
+
+msgid "Badge shape"
+msgstr "Form der Kennzeichnung"
+
+msgid "Badge text"
+msgstr "Text der Kennzeichnung"
+
+msgid "Badges with links"
+msgstr "Kennzeichnungen mit Links"
+
+msgid "Beispiel einer Nachricht zur Bestellung."
+msgstr "Beispiel einer Nachricht zur Bestellung."
+
+msgid "Bestellung Nr. %s"
+msgstr "Bestellung Nr. %s"
+
+msgid "Betrag innerhalb eines Preisbereichs"
+msgstr "Betrag innerhalb eines Preisbereichs"
+
+msgid "Betrag je Stück"
+msgstr "Betrag je Stück"
+
+msgid "Betrag je Stück. Steuerbehandlung entsprechend den Shop-Einstellungen. Gutscheincodes gewähren auf diesen Artikel keinen Rabatt."
+msgstr "Betrag je Stück. Steuerbehandlung entsprechend den Shop-Einstellungen. Gutscheincodes gewähren auf diesen Artikel keinen Rabatt."
+
+msgid "Betrag wählen"
+msgstr "Betrag wählen"
+
+msgid "Betrag ändern"
+msgstr "Betrag ändern"
+
+msgid "Betrag übernehmen"
+msgstr "Betrag übernehmen"
+
+msgid "Betragsvorschläge müssen gültige positive Beträge sein."
+msgstr "Betragsvorschläge müssen gültige positive Beträge sein."
+
+msgid "Beträge bitte ohne Tausendertrennzeichen und mit gültigen Nachkommastellen eingeben."
+msgstr "Beträge bitte ohne Tausendertrennzeichen und mit gültigen Nachkommastellen eingeben."
+
+msgid "Billing address"
+msgstr "Rechnungsadresse"
+
+msgid "Billing address is the same as shipping address"
+msgstr "Rechnungsadresse entspricht der Versandadresse"
+
+msgid "Billing interval"
+msgstr "Abrechnungsintervall"
+
+msgid "Billing model"
+msgstr "Abrechnungsmodell"
+
+msgid "Bisherige Auswahl nicht mehr im Katalog – bitte korrigieren"
+msgstr "Bisherige Auswahl nicht mehr im Katalog – bitte korrigieren"
+
+msgid "Bisherige einfache Einstellungen"
+msgstr "Bisherige einfache Einstellungen"
+
+msgid "Bitte diese neue oder geänderte Zuordnung ausdrücklich bestätigen."
+msgstr "Bitte diese neue oder geänderte Zuordnung ausdrücklich bestätigen."
+
+msgid "Bitte dieses Produkt auf der Produktseite öffnen und dort den Wunschbetrag wählen."
+msgstr "Bitte dieses Produkt auf der Produktseite öffnen und dort den Wunschbetrag wählen."
+
+msgid "Bitte einen zulässigen Wunschbetrag ab dem Mindestpreis wählen. Bei Varianten bitte zuerst die Variante auswählen."
+msgstr "Bitte einen zulässigen Wunschbetrag ab dem Mindestpreis wählen. Bei Varianten bitte zuerst die Variante auswählen."
+
+msgid "Bitte zuerst unter Konten & Kostenstellen ein Erlöskonto wählen."
+msgstr "Bitte zuerst unter Konten & Kostenstellen ein Erlöskonto wählen."
+
+msgid "Blocking checks before migration"
+msgstr "Zwingende Prüfungen vor der Migration"
+
+msgid "Bookkeeping client ID"
+msgstr "Buchhaltungs-Mandanten-ID"
+
+msgid "Border color"
+msgstr "Rahmenfarbe"
+
+msgid "Border style"
+msgstr "Rahmenart"
+
+msgid "Border width (px)"
+msgstr "Rahmenstärke (px)"
+
+msgid "Bottom"
+msgstr "Unten"
+
+msgid "Bottom margin (mm)"
+msgstr "Unterer Rand (mm)"
+
+msgid "Brand"
+msgstr "Marke"
+
+msgid "Brand display"
+msgstr "Markendarstellung"
+
+msgid "Brand logo"
+msgstr "Markenlogo"
+
+msgid "Brand logo and name"
+msgstr "Markenlogo und Markenname"
+
+msgid "Brand name"
+msgstr "Markenname"
+
+msgid "Brands"
+msgstr "Marken"
+
+msgid "Build the product presentation from content and WooCommerce elements, following the ContactPanda email composer workflow."
+msgstr "Erstellen Sie die Produktdarstellung aus Inhalts- und WooCommerce-Elementen nach dem Bedienprinzip des ContactPanda E-Mail-Composers."
+
+msgid "Bulk actions"
+msgstr "Mehrfachaktionen"
+
+msgid "Bundle"
+msgstr "Paket"
+
+msgid "Bundle price"
+msgstr "Bundle-Preis"
+
+msgid "Bundle products"
+msgstr "Bundle-Produkte"
+
+msgid "Button"
+msgstr "Button"
+
+msgid "Button alignment"
+msgstr "Button-Ausrichtung"
+
+msgid "Buyer address"
+msgstr "Anschrift der Käuferin oder des Käufers"
+
+msgid "Buyer email"
+msgstr "E-Mail der Käuferin oder des Käufers"
+
+msgid "Buyer name"
+msgstr "Name der Käuferin oder des Käufers"
+
+msgid "Buyer phone"
+msgstr "Telefonnummer der Käuferin oder des Käufers"
+
+msgid "Buyer:"
+msgstr "Käuferin oder Käufer:"
+
+msgid "Calculate from included products"
+msgstr "Aus enthaltenen Produkten berechnen"
+
+msgid "Cancel"
+msgstr "Stornieren"
+
+msgid "Cancel at period end"
+msgstr "Zum Periodenende kündigen"
+
+msgid "Cancellation scheduled"
+msgstr "Kündigung vorgemerkt"
+
+msgid "Cancelled"
+msgstr "Storniert"
+
+msgid "Cancelling or refunding the source order disables unused vouchers without modifying the historic order."
+msgstr "Bei Stornierung oder Erstattung der Ausgangsbestellung werden unbenutzte Gutscheine deaktiviert, ohne die historische Bestellung zu verändern."
+
+msgid "Cart"
+msgstr "Warenkorb"
+
+msgid "Cart layout"
+msgstr "Warenkorb-Darstellung"
+
+msgid "Cart product IDs"
+msgstr "Produkt-IDs im Warenkorb"
+
+msgid "Cart unavailable."
+msgstr "Warenkorb nicht verfügbar."
+
+msgid "Categories"
+msgstr "Kategorien"
+
+msgid "Category priority"
+msgstr "Kategorie-Priorität"
+
+msgid "Category rules"
+msgstr "Kategorienregeln"
+
+msgid "Category slugs"
+msgstr "Kategorie-Kurzformen"
+
+msgid "Category template: %s"
+msgstr "Kategorievorlage: %s"
+
+msgid "Category: %s"
+msgstr "Kategorie: %s"
+
+msgid "Centered"
+msgstr "Zentriert"
+
+msgid "Central gift voucher templates"
+msgstr "Zentrale Gutscheinvorlagen"
+
+msgid "Change image"
+msgstr "Bild ändern"
+
+msgid "Change layout source"
+msgstr "Layout-Quelle ändern"
+
+msgid "Change order using drag and drop"
+msgstr "Reihenfolge per Drag-and-drop ändern"
+
+msgid "Check appearance and license activation"
+msgstr "Darstellung und Lizenzaktivierung prüfen"
+
+msgid "Check mapping and preview"
+msgstr "Zuordnung prüfen und Vorschau anzeigen"
+
+msgid "Checkout"
+msgstr "Kassa"
+
+msgid "Checkout layout"
+msgstr "Kassendarstellung"
+
+msgid "Choose a CSV or XLSX file."
+msgstr "Bitte eine CSV- oder XLSX-Datei auswählen."
+
+msgid "Choose a field and insert it at the current cursor position."
+msgstr "Feld auswählen und an der aktuellen Cursorposition einfügen."
+
+msgid "Choose background image"
+msgstr "Hintergrundbild auswählen"
+
+msgid "Choose exactly one owner for this layout. The selection is changed only here."
+msgstr "Wählen Sie genau ein System für dieses Layout. Die Auswahl wird ausschließlich hier geändert."
+
+msgid "Choose image"
+msgstr "Bild auswählen"
+
+msgid "Choose logo"
+msgstr "Logo auswählen"
+
+msgid "Circle"
+msgstr "Kreis"
+
+msgid "Clear visible"
+msgstr "Sichtbare Auswahl aufheben"
+
+msgid "Click an element to add it."
+msgstr "Klicken Sie auf ein Element, um es hinzuzufügen."
+
+msgid "Click or drag an element into the preview."
+msgstr "Klicken oder ziehen Sie ein Element in die Vorschau."
+
+msgid "Click or drop an image here"
+msgstr "Bild anklicken oder hier ablegen"
+
+msgid "Close"
+msgstr "Schließen"
+
+msgid "Close all"
+msgstr "Alle schließen"
+
+msgid "Close filters"
+msgstr "Filter schließen"
+
+msgid "Code / reference"
+msgstr "Code / Referenz"
+
+msgid "Code:"
+msgstr "Code:"
+
+msgid "Color value"
+msgstr "Farbwert"
+
+msgid "Column gap (px)"
+msgstr "Spaltenabstand (px)"
+
+msgid "Columns"
+msgstr "Spalten"
+
+msgid "Columns can be nested up to two levels."
+msgstr "Spalten können bis zu zwei Ebenen tief verschachtelt werden."
+
+msgid "Combine any number of WooCommerce products. Licensed products retain their own license assignment; a bundle cannot have an additional license assignment."
+msgstr "Beliebig viele WooCommerce-Produkte zusammenfassen. Lizenzierte Produkte behalten ihre eigene Lizenzzuordnung; ein Bundle kann keine zusätzliche Lizenzzuordnung erhalten."
+
+msgid "Combine several fields with normal text. Existing WordPress shortcodes and ACF fields such as {{ acf:field_name }} are supported. The preview shows actual values from the selected product."
+msgstr "Kombinieren Sie mehrere Felder mit normalem Text. Vorhandene WordPress-Shortcodes und ACF-Felder wie {{ acf:field_name }} werden unterstützt. Die Vorschau zeigt die tatsächlichen Werte des ausgewählten Produkts."
+
+msgid "Comma-separated delays after each failed attempt, for example 1,3,7. An empty value disables automatic retries. Existing subscriptions retain their agreed settings."
+msgstr "Wartezeiten nach jedem fehlgeschlagenen Versuch, durch Komma getrennt, zum Beispiel 1,3,7. Ein leeres Feld deaktiviert automatische Wiederholungen. Bestehende Abos behalten ihre vereinbarten Einstellungen."
+
+msgid "Company"
+msgstr "Firma"
+
+msgid "Company country"
+msgstr "Unternehmensland"
+
+msgid "Complete document templates"
+msgstr "Dokumentvorlagen vervollständigen"
+
+msgid "Complete donor line"
+msgstr "Vollständige Spenderzeile"
+
+msgid "Complete person details"
+msgstr "Personendaten ergänzen"
+
+msgid "Complete the FreeFinance account and tax mappings before transmission."
+msgstr "Vervollständigen Sie vor der Übertragung die FreeFinance-Konten- und Steuerzuordnungen."
+
+msgid "Complete the connection and account mapping first."
+msgstr "Vervollständigen Sie zuerst die Verbindung und Kontenzuordnung."
+
+msgid "Completed"
+msgstr "Abgeschlossen"
+
+msgid "Configure coupon links and the WooCommerce email appearance. Product-specific tabs and flexible prices are edited directly on each product."
+msgstr "Konfigurieren Sie Gutscheinlinks und die Darstellung der WooCommerce-E-Mails. Produktspezifische Tabs und flexible Preise bearbeiten Sie direkt beim jeweiligen Produkt."
+
+msgid "Configure the direct FreeFinance API v2 connection by topic. WooCommerce remains authoritative and every transfer is traceable."
+msgstr "Konfigurieren Sie die direkte FreeFinance-API-v2-Verbindung nach Themen. WooCommerce bleibt das führende System und jede Übertragung ist nachvollziehbar."
+
+msgid "Confirm and import tax rates"
+msgstr "Steuersätze bestätigen und importieren"
+
+msgid "Confirm manual exception"
+msgstr "Manuelle Ausnahme bestätigen"
+
+msgid "Confirmed"
+msgstr "Bestätigt"
+
+msgid "Confirmed manual exception"
+msgstr "Bestätigte manuelle Ausnahme"
+
+msgid "Connected"
+msgstr "Verbunden"
+
+msgid "Connection"
+msgstr "Verbindung"
+
+msgid "Connection failed"
+msgstr "Verbindung fehlgeschlagen"
+
+msgid "Connection status"
+msgstr "Verbindungsstatus"
+
+msgid "Connections to accounting, invoicing, and other external systems are managed here."
+msgstr "Verbindungen zu Buchhaltung, Rechnungswesen und anderen externen Systemen werden hier verwaltet."
+
+msgid "Consignment sales and multi-vendor payouts are prepared in the data model but are not active in this first step."
+msgstr "Kommissionsverkäufe und Auszahlungen an mehrere Anbieter sind im Datenmodell vorbereitet, in diesem ersten Schritt aber noch nicht aktiv."
+
+msgid "Contact"
+msgstr "Kontakt"
+
+msgid "ContactPanda cart"
+msgstr "ContactPanda-Warenkorb"
+
+msgid "ContactPanda checkout"
+msgstr "ContactPanda-Kassa"
+
+msgid "ContactPanda checkout flow"
+msgstr "Ablauf der ContactPanda-Kassa"
+
+msgid "ContactPanda could not create the person."
+msgstr "ContactPanda konnte die Person nicht erstellen."
+
+msgid "ContactPanda does not provide the required editing interface."
+msgstr "ContactPanda stellt die erforderliche Bearbeitungsschnittstelle nicht bereit."
+
+msgid "ContactPanda is not available. Enter the donating person’s details here."
+msgstr "ContactPanda ist nicht verfügbar. Gib hier die Angaben zur spendenden Person ein."
+
+msgid "Contain"
+msgstr "Einpassen"
+
+msgid "Content"
+msgstr "Inhalt"
+
+msgid "Content area"
+msgstr "Inhaltsbereich"
+
+msgid "Content background"
+msgstr "Hintergrund des Inhalts"
+
+msgid "Content border"
+msgstr "Rahmen des Inhalts"
+
+msgid "Content padding (px)"
+msgstr "Innenabstand des Inhalts (px)"
+
+msgid "Content supports formatting, registered WordPress shortcodes, PandaWoo dynamic fields, and ACF fields."
+msgstr "Der Inhalt unterstützt Formatierungen, registrierte WordPress-Shortcodes, dynamische PandaWoo-Felder und ACF-Felder."
+
+msgid "Continue"
+msgstr "Weiter"
+
+msgid "Continue as a guest or create an account during checkout."
+msgstr "Als Gast fortfahren oder während des Bestellvorgangs ein Konto erstellen."
+
+msgid "Controlled migration sequence"
+msgstr "Kontrollierter Migrationsablauf"
+
+msgid "Copied"
+msgstr "Kopiert"
+
+msgid "Copy"
+msgstr "Kopieren"
+
+msgid "Copy dynamic field"
+msgstr "Dynamisches Feld kopieren"
+
+msgid "Copy shortcode"
+msgstr "Shortcode kopieren"
+
+msgid "Corner radius (px)"
+msgstr "Eckenradius (px)"
+
+msgid "Corner ribbon"
+msgstr "Eckband"
+
+msgid "Cost center"
+msgstr "Kostenstelle"
+
+msgid "Country"
+msgstr "Land"
+
+msgid "Country codes"
+msgstr "Länderkürzel"
+
+msgid "Country is missing. This wildcard rate cannot be assigned safely; remove it if country-specific rates replace it."
+msgstr "Das Land fehlt. Dieser allgemeine Steuersatz kann nicht sicher zugeordnet werden; entfernen Sie ihn, wenn länderspezifische Sätze ihn ersetzen."
+
+msgid "Country-based recommendation"
+msgstr "Länderbezogene Empfehlung"
+
+msgid "Country-neutral ZIP handover with CSV and UBL 2.1 exchange data."
+msgstr "Länderneutrale ZIP-Übergabe mit CSV- und UBL-2.1-Austauschdaten."
+
+msgid "Coupon links"
+msgstr "Gutscheinlinks"
+
+msgid "Cover"
+msgstr "Ausfüllen"
+
+msgid "Create a FreeFinance staging invoice for this order?"
+msgstr "Für diese Bestellung eine FreeFinance-Entwurfsrechnung erstellen?"
+
+msgid "Create a customer account to manage orders and addresses more easily."
+msgstr "Erstellen Sie ein Kundenkonto, um Bestellungen und Adressen einfacher zu verwalten."
+
+msgid "Create accounting export"
+msgstr "Buchhaltungsexport erstellen"
+
+msgid "Create and manage the layouts for invoices, offers, delivery notes, and other printable documents."
+msgstr "Erstellen und verwalten Sie die Gestaltung von Rechnungen, Angeboten, Lieferscheinen und anderen druckbaren Dokumenten."
+
+msgid "Create and select person"
+msgstr "Person erstellen und auswählen"
+
+msgid "Create customer account"
+msgstr "Kundenkonto erstellen"
+
+msgid "Create document template"
+msgstr "Dokumentvorlage erstellen"
+
+msgid "Create gift voucher template"
+msgstr "Gutscheinvorlage erstellen"
+
+msgid "Create import preview"
+msgstr "Importvorschau erstellen"
+
+msgid "Create missing terms"
+msgstr "Fehlende Begriffe anlegen"
+
+msgid "Create new person"
+msgstr "Neue Person erstellen"
+
+msgid "Create new products in FreeFinance"
+msgstr "Neue Produkte in FreeFinance anlegen"
+
+msgid "Create staging invoice"
+msgstr "Entwurfsrechnung erstellen"
+
+msgid "Create when no link exists"
+msgstr "Anlegen, wenn noch keine Verknüpfung besteht"
+
+msgid "Created on %s"
+msgstr "Erstellt am %s"
+
+msgid "Created on or after"
+msgstr "Angelegt am oder nach dem"
+
+msgid "Creates a draft only. It can be checked and deleted in FreeFinance before finalization."
+msgstr "Erstellt ausschließlich einen Entwurf. Dieser kann vor der Fertigstellung in FreeFinance geprüft und gelöscht werden."
+
+msgid "Credit note"
+msgstr "Gutschrift"
+
+msgid "Crop to fill"
+msgstr "Zum Füllen zuschneiden"
+
+msgid "Current WooCommerce price"
+msgstr "Aktueller WooCommerce-Preis"
+
+msgid "Current period"
+msgstr "Aktuelle Periode"
+
+msgid "Current platform mode"
+msgstr "Aktueller Plattformmodus"
+
+msgid "Current price only"
+msgstr "Nur aktuellen Preis anzeigen"
+
+msgid "Current rate"
+msgstr "Vorhandener Steuersatz"
+
+msgid "Currently active:"
+msgstr "Derzeit aktiv:"
+
+msgid "Currently used"
+msgstr "Derzeit verwendet"
+
+msgid "Custom CSS"
+msgstr "Individuelles CSS"
+
+msgid "Customer"
+msgstr "Kunde"
+
+msgid "Customer / recipient"
+msgstr "Kunde / beschenkte Person"
+
+msgid "Customer account at checkout"
+msgstr "Kundenkonto an der Kassa"
+
+msgid "Customer address"
+msgstr "Kundenadresse"
+
+msgid "Customer chooses the value"
+msgstr "Kunde wählt den Wert"
+
+msgid "Customer email"
+msgstr "Kunden-E-Mail"
+
+msgid "Customer matching"
+msgstr "Kundenzuordnung"
+
+msgid "Customer name"
+msgstr "Kundenname"
+
+msgid "Customer notification"
+msgstr "Kundeninformation"
+
+msgid "Customer type"
+msgstr "Kundentyp"
+
+msgid "Customers can enter their own amount. Activate to display the settings."
+msgstr "Kundinnen und Kunden können einen eigenen Betrag eingeben. Aktivieren, um die Einstellungen anzuzeigen."
+
+msgid "Daily"
+msgstr "Täglich"
+
+msgid "Dashboard"
+msgstr "Dashboard"
+
+msgid "Dashed"
+msgstr "Gestrichelt"
+
+msgid "Data and processing: German Market – Design: PandaWoo"
+msgstr "Daten und Verarbeitung: German Market – Gestaltung: PandaWoo"
+
+msgid "Data import and export"
+msgstr "Datenimport und -export"
+
+msgid "Date"
+msgstr "Datum"
+
+msgid "Decrease quantity"
+msgstr "Menge verringern"
+
+msgid "Default"
+msgstr "Standard"
+
+msgid "Default cost center"
+msgstr "Standard-Kostenstelle"
+
+msgid "Default gift voucher template"
+msgstr "Standard-Gutscheinvorlage"
+
+msgid "Default handover instructions"
+msgstr "Standardtext zur Übergabe"
+
+msgid "Default product list view"
+msgstr "Standardansicht der Produktliste"
+
+msgid "Default revenue account"
+msgstr "Standard-Erlöskonto"
+
+msgid "Delay in days"
+msgstr "Verzögerung in Tagen"
+
+msgid "Delete"
+msgstr "Löschen"
+
+msgid "Delete element"
+msgstr "Element löschen"
+
+msgid "Delete this element?"
+msgstr "Dieses Element löschen?"
+
+msgid "Delivery date"
+msgstr "Versanddatum"
+
+msgid "Delivery date (optional)"
+msgstr "Versanddatum (optional)"
+
+msgid "Delivery note"
+msgstr "Lieferschein"
+
+msgid "Demo and integration environment"
+msgstr "Demo- und Integrationsumgebung"
+
+msgid "Der Katalog gehört nicht zur aktuellen Verbindung. Bitte FreeFinance-Daten neu laden."
+msgstr "Der Katalog gehört nicht zur aktuellen Verbindung. Bitte FreeFinance-Daten neu laden."
+
+msgid "Der Prozentsatz des Steuercodes stimmt nicht mit dem WooCommerce-Steuersatz überein."
+msgstr "Der Prozentsatz des Steuercodes stimmt nicht mit dem WooCommerce-Steuersatz überein."
+
+msgid "Description"
+msgstr "Beschreibung"
+
+msgid "Design"
+msgstr "Gestaltung"
+
+msgid "Desktop"
+msgstr "Desktop"
+
+msgid "Desktop preview"
+msgstr "Desktop-Vorschau"
+
+msgid "Detail view"
+msgstr "Detailansicht"
+
+msgid "Details"
+msgstr "Details"
+
+msgid "Detected records"
+msgstr "Gefundene Datensätze"
+
+msgid "Die Empfehlung liegt über dem Höchstpreis."
+msgstr "Die Empfehlung liegt über dem Höchstpreis."
+
+msgid "Die Gestaltung ist zu groß oder ungültig."
+msgstr "Die Gestaltung ist zu groß oder ungültig."
+
+msgid "Die Gestaltung konnte nicht gelesen werden. Bestehende Daten bleiben erhalten."
+msgstr "Die Gestaltung konnte nicht gelesen werden. Bestehende Daten bleiben erhalten."
+
+msgid "Die Gestaltung wurde inzwischen in einem anderen Fenster geändert. Bitte neu laden, bevor du speicherst."
+msgstr "Die Gestaltung wurde inzwischen in einem anderen Fenster geändert. Bitte neu laden, bevor du speicherst."
+
+msgid "Die Vorschau konnte für diesen E-Mail-Typ nicht aufgebaut werden. Es wurde keine E-Mail versendet."
+msgstr "Die Vorschau konnte für diesen E-Mail-Typ nicht aufgebaut werden. Es wurde keine E-Mail versendet."
+
+msgid "Die Wunschpreis-Einstellung ist derzeit nicht verfügbar. Bitte kontaktiere uns."
+msgstr "Die Wunschpreis-Einstellung ist derzeit nicht verfügbar. Bitte kontaktiere uns."
+
+msgid "Diese Bestellung ist nicht verfügbar."
+msgstr "Diese Bestellung ist nicht verfügbar."
+
+msgid "Dieser Steuercode ist derzeit nicht gültig."
+msgstr "Dieser Steuercode ist derzeit nicht gültig."
+
+msgid "Dieser Steuercode ist für das gewählte Erlöskonto nicht zulässig. Bitte Code oder Erlöskonto prüfen."
+msgstr "Dieser Steuercode ist für das gewählte Erlöskonto nicht zulässig. Bitte Code oder Erlöskonto prüfen."
+
+msgid "Dieser Steuercode ist nicht mehr im geladenen Katalog. Bitte den Katalog aktualisieren und neu zuordnen."
+msgstr "Dieser Steuercode ist nicht mehr im geladenen Katalog. Bitte den Katalog aktualisieren und neu zuordnen."
+
+msgid "Dieser WooCommerce-Steuersatz ist nicht mehr verfügbar."
+msgstr "Dieser WooCommerce-Steuersatz ist nicht mehr verfügbar."
+
+msgid "Digital content and withdrawal right"
+msgstr "Digitale Inhalte und Rücktritts- beziehungsweise Widerrufsrecht"
+
+msgid "Digital content declaration"
+msgstr "Erklärung zu digitalen Inhalten"
+
+msgid "Digital withdrawal declaration"
+msgstr "Erklärung zum Rücktritts- oder Widerrufsrecht"
+
+msgid "Direct sevdesk integration for Austrian and German companies."
+msgstr "Direkte sevdesk-Anbindung für österreichische und deutsche Unternehmen."
+
+msgid "Direct synchronization of invoices, customers, products, and payments for Austrian companies."
+msgstr "Direkte Synchronisierung von Rechnungen, Kunden, Produkten und Zahlungen für österreichische Unternehmen."
+
+msgid "Disabled"
+msgstr "Deaktiviert"
+
+msgid "Disabled / hide inherited tab"
+msgstr "Deaktiviert / geerbten Tab ausblenden"
+
+msgid "Discard draft changes"
+msgstr "Entwurfsänderungen verwerfen"
+
+msgid "Discount"
+msgstr "Rabatt"
+
+msgid "Discount value"
+msgstr "Rabattwert"
+
+msgid "Display rules"
+msgstr "Anzeigeregeln"
+
+msgid "Display terms"
+msgstr "Begriffe anzeigen"
+
+msgid "Divider"
+msgstr "Trennlinie"
+
+msgid "Do not allow the immediate order"
+msgstr "Sofortige Bestellung nicht zulassen"
+
+msgid "Do not link this product to a person."
+msgstr "Dieses Produkt nicht mit einer Person verbinden"
+
+msgid "Do not require"
+msgstr "Nicht anfordern"
+
+msgid "Do not transfer payment automatically"
+msgstr "Zahlung nicht automatisch übertragen"
+
+msgid "Do you really want to delete this element?"
+msgstr "Möchten Sie dieses Element wirklich löschen?"
+
+msgid "Document date"
+msgstr "Dokumentdatum"
+
+msgid "Document details"
+msgstr "Dokumentdaten"
+
+msgid "Document number"
+msgstr "Dokumentnummer"
+
+msgid "Document template"
+msgstr "Dokumentvorlage"
+
+msgid "Document template deleted"
+msgstr "Dokumentvorlage gelöscht"
+
+msgid "Document template deleted."
+msgstr "Dokumentvorlage gelöscht."
+
+msgid "Document template saved"
+msgstr "Dokumentvorlage gespeichert"
+
+msgid "Document template saved."
+msgstr "Dokumentvorlage gespeichert."
+
+msgid "Document templates"
+msgstr "Dokumentvorlagen"
+
+msgid "Document type"
+msgstr "Dokumentart"
+
+msgid "Documents and invoices"
+msgstr "Dokumente und Rechnungen"
+
+msgid "Donated by:"
+msgstr "Gespendet von:"
+
+msgid "Donated product"
+msgstr "Gespendetes Produkt"
+
+msgid "Donated product value"
+msgstr "Wert des gespendeten Produkts"
+
+msgid "Donating person"
+msgstr "Spendende Person"
+
+msgid "Donating person: company"
+msgstr "Spendende Person: Firma"
+
+msgid "Donating person: complete line"
+msgstr "Spender:In: vollständige Zeile"
+
+msgid "Donating person: internal email (protected)"
+msgstr "Spendende Person: interne E-Mail (geschützt)"
+
+msgid "Donating person: name"
+msgstr "Spendende Person: Name"
+
+msgid "Donating person: phone (protected)"
+msgstr "Spendende Person: Telefon (geschützt)"
+
+msgid "Donating person: self-description"
+msgstr "Spendende Person: Selbstbeschreibung"
+
+msgid "Donating person: website"
+msgstr "Spendende Person: Webseite"
+
+msgid "Donation handover"
+msgstr "Übergabe der Spende"
+
+msgid "Donation module"
+msgstr "Spendenmodul"
+
+msgid "Donation platform"
+msgstr "Spendenplattform"
+
+msgid "Donation settings"
+msgstr "Spenden-Einstellungen"
+
+msgid "Donations"
+msgstr "Spenden"
+
+msgid "Dotted"
+msgstr "Gepunktet"
+
+msgid "Double"
+msgstr "Doppelt"
+
+msgid "Download PDF"
+msgstr "PDF herunterladen"
+
+msgid "Download gift voucher as PDF"
+msgstr "Gutschein als PDF herunterladen"
+
+msgid "Drag a field from the pool into the desired position. Clicking a field adds it at the end."
+msgstr "Ein Feld aus dem Vorrat an die gewünschte Position ziehen. Ein Klick fügt es am Ende ein."
+
+msgid "Drag into the text or click to insert"
+msgstr "In den Text ziehen oder zum Einfügen anklicken"
+
+msgid "Drop elements here"
+msgstr "Elemente hier ablegen"
+
+msgid "Dry run with field, status, tariff, and payment-token mapping"
+msgstr "Testlauf mit Feld-, Status-, Tarif- und Zahlungstoken-Zuordnung"
+
+msgid "Dry-run adapter available"
+msgstr "Testlauf-Adapter verfügbar"
+
+msgid "Due today"
+msgstr "Heute fällig"
+
+msgid "Duplicate"
+msgstr "Duplizieren"
+
+msgid "Dynamic field"
+msgstr "Dynamisches Feld"
+
+msgid "Dynamic fields"
+msgstr "Dynamische Felder"
+
+msgid "Dynamic fields and shortcodes"
+msgstr "Dynamische Felder und Shortcodes"
+
+msgid "Dynamische Felder durchsuchen"
+msgstr "Dynamische Felder durchsuchen"
+
+msgid "Dynamische Produktfilter"
+msgstr "Dynamische Produktfilter"
+
+msgid "E-Mail-Designer"
+msgstr "E-Mail-Designer"
+
+msgid "EU VAT monitoring and WooCommerce rate maintenance are available in the separate EU VAT rates module."
+msgstr "Die Überwachung der EU-Mehrwertsteuer und die Pflege der WooCommerce-Steuersätze befinden sich im eigenen Modul EU-MwSt.-Sätze."
+
+msgid "EU VAT rate import"
+msgstr "EU-MwSt.-Sätze importieren"
+
+msgid "EU VAT rates"
+msgstr "EU-MwSt.-Sätze"
+
+msgid "Edit"
+msgstr "Bearbeiten"
+
+msgid "Edit document template"
+msgstr "Dokumentvorlage bearbeiten"
+
+msgid "Edit image"
+msgstr "Bild bearbeiten"
+
+msgid "Edit subscription"
+msgstr "Abonnement bearbeiten"
+
+msgid "Editable sections"
+msgstr "Bearbeitbare Bereiche"
+
+msgid "Effective from"
+msgstr "Wirksam ab"
+
+msgid "Effective inherited tabs"
+msgstr "Wirksam geerbte Tabs"
+
+msgid "Ein Wunschpreis im Warenkorb ist nicht mehr gültig. Bitte den Artikel entfernen und erneut mit einem zulässigen Betrag hinzufügen."
+msgstr "Ein Wunschpreis im Warenkorb ist nicht mehr gültig. Bitte den Artikel entfernen und erneut mit einem zulässigen Betrag hinzufügen."
+
+msgid "Ein positiver Mindestpreis ist erforderlich. Die bisherige Einstellung bleibt erhalten."
+msgstr "Ein positiver Mindestpreis ist erforderlich. Die bisherige Einstellung bleibt erhalten."
+
+msgid "Einzelpreis"
+msgstr "Einzelpreis"
+
+msgid "Element löschen"
+msgstr "Element löschen"
+
+msgid "Element settings"
+msgstr "Elementeinstellungen"
+
+msgid "Elements"
+msgstr "Elemente"
+
+msgid "Email"
+msgstr "E-Mail"
+
+msgid "Emails"
+msgstr "E-Mails"
+
+msgid "Empty values are omitted. The WooCommerce product price remains separate from the customer-selected price. Variations use their own values when the variation is available in the current context."
+msgstr "Leere Werte werden nicht ausgegeben. Der WooCommerce-Produktpreis bleibt vom gewählten Wunschpreis getrennt. Varianten verwenden ihre eigenen Werte, wenn die Variante im aktuellen Kontext verfügbar ist."
+
+msgid "Enable FreeFinance integration"
+msgstr "FreeFinance-Integration aktivieren"
+
+msgid "Enable PandaWoo product search"
+msgstr "PandaWoo-Produktsuche aktivieren"
+
+msgid "Enable document integration"
+msgstr "Dokumentenintegration aktivieren"
+
+msgid "Enable donation assignments"
+msgstr "Spenden-Zuordnungen aktivieren"
+
+msgid "Enabled"
+msgstr "Aktiviert"
+
+msgid "End free trial"
+msgstr "Kostenlose Testphase beenden"
+
+msgid "Ended"
+msgstr "Beendet"
+
+msgid "Enter a name for this search."
+msgstr "Geben Sie einen Namen für diese Suche ein."
+
+msgid "Enter a valid HEX, RGB, or RGBA color."
+msgstr "Geben Sie eine gültige HEX-, RGB- oder RGBA-Farbe ein."
+
+msgid "Enter a valid invoice start date."
+msgstr "Bitte ein gültiges Startdatum für Rechnungen eingeben."
+
+msgid "Enter the external image URL:"
+msgstr "Geben Sie die externe Bild-URL ein:"
+
+msgid "Environment"
+msgstr "Umgebung"
+
+msgid "Even rows"
+msgstr "Gerade Zeilen"
+
+msgid "Event"
+msgstr "Ereignis"
+
+msgid "Every source subscription must map to exactly one WooCommerce product and PandaWoo tariff."
+msgstr "Jedes Quellabonnement muss genau einem WooCommerce-Produkt und einem PandaWoo-Tarif zugeordnet sein."
+
+msgid "Example Street 1, 1010 Vienna"
+msgstr "Beispielstraße 1, 1010 Wien"
+
+msgid "Example product"
+msgstr "Beispielprodukt"
+
+msgid "Exception"
+msgstr "Ausnahme"
+
+msgid "Exceptions to review"
+msgstr "Zu prüfende Ausnahmen"
+
+msgid "Exclude sale products"
+msgstr "Aktionsprodukte ausschließen"
+
+msgid "Existing PandaWoo settings are retained but are neither displayed nor applied while the provider is active."
+msgstr "Vorhandene PandaWoo-Einstellungen bleiben erhalten, werden aber weder angezeigt noch angewendet, solange der Anbieter aktiv ist."
+
+msgid "Existing invoice system"
+msgstr "Vorhandenes Rechnungssystem"
+
+msgid "Existing products"
+msgstr "Vorhandene Produkte"
+
+msgid "Existing provider detected"
+msgstr "Vorhandener Anbieter erkannt"
+
+msgid "Existing rates"
+msgstr "Vorhandene Steuersätze"
+
+msgid "Existing renewal jobs remain untouched until the final scheduled changeover."
+msgstr "Bestehende Verlängerungsaufträge bleiben bis zur endgültigen geplanten Umstellung unverändert."
+
+msgid "Expired"
+msgstr "Abgelaufen"
+
+msgid "Explicit confirmation is required."
+msgstr "Eine ausdrückliche Bestätigung ist erforderlich."
+
+msgid "Export"
+msgstr "Export"
+
+msgid "Export CSV"
+msgstr "CSV exportieren"
+
+msgid "Export Excel"
+msgstr "Excel exportieren"
+
+msgid "Export products"
+msgstr "Produkte exportieren"
+
+msgid "Failed transfers are retried after 5 minutes, 30 minutes, 2 hours, and 12 hours. Permanent errors remain in manual review."
+msgstr "Fehlgeschlagene Übertragungen werden nach 5 Minuten, 30 Minuten, 2 Stunden und 12 Stunden erneut versucht. Dauerhafte Fehler bleiben zur manuellen Prüfung sichtbar."
+
+msgid "Featured products are prioritized in the normal shop ordering."
+msgstr "Featured Products werden in der normalen Shop-Sortierung vorgereiht."
+
+msgid "Feld in den Text ziehen oder anklicken, um es an der Cursorposition einzufügen. WordPress-Shortcodes und ACF-Felder werden ebenfalls unterstützt."
+msgstr "Feld in den Text ziehen oder anklicken, um es an der Cursorposition einzufügen. WordPress-Shortcodes und ACF-Felder werden ebenfalls unterstützt."
+
+msgid "Field mapping"
+msgstr "Feldzuordnung"
+
+msgid "Field name, dynamic field, and WordPress shortcode. Protected values stay empty in public output."
+msgstr "Feldname, dynamisches Feld und WordPress-Shortcode. Geschützte Werte bleiben in öffentlichen Ausgaben leer."
+
+msgid "Filter"
+msgstr "Filtern"
+
+msgid "Filter data could not be read. Existing filtersets were preserved."
+msgstr "Die Filterdaten konnten nicht gelesen werden. Bestehende Filtersets wurden beibehalten."
+
+msgid "Filter immediately after every change"
+msgstr "Nach jeder Änderung sofort filtern"
+
+msgid "Filter set"
+msgstr "Filterset"
+
+msgid "Filtered products"
+msgstr "Gefilterte Produkte"
+
+msgid "Filters"
+msgstr "Filter"
+
+msgid "Filtersets erstellen, gestalten und direkt mit WooCommerce sowie unterstützten Editoren verbinden."
+msgstr "Filtersets erstellen, gestalten und direkt mit WooCommerce sowie unterstützten Editoren verbinden."
+
+msgid "Find existing customer, otherwise create"
+msgstr "Vorhandenen Kunden suchen, sonst neu anlegen"
+
+msgid "Find only"
+msgstr "Nur suchen"
+
+msgid "First available gift voucher template"
+msgstr "Erste verfügbare Gutscheinvorlage"
+
+msgid "First charge"
+msgstr "Erste Abbuchung"
+
+msgid "First name"
+msgstr "Vorname"
+
+msgid "First page only"
+msgstr "Nur der ersten Seite"
+
+msgid "Fit"
+msgstr "Einpassen"
+
+msgid "Fixed amount"
+msgstr "Fester Betrag"
+
+msgid "Fixed cart discount"
+msgstr "Fester Warenkorbrabatt"
+
+msgid "Fixed term in months"
+msgstr "Feste Laufzeit in Monaten"
+
+msgid "Fixed value / minimum value"
+msgstr "Fester Wert / Mindestwert"
+
+msgid "Fixed voucher value"
+msgstr "Fester Gutscheinwert"
+
+msgid "Fixed-term subscription"
+msgstr "Abonnement mit fester Laufzeit"
+
+msgid "Font size (pt)"
+msgstr "Schriftgröße (pt)"
+
+msgid "Font size (px)"
+msgstr "Schriftgröße (px)"
+
+msgid "Footer"
+msgstr "Fußzeile"
+
+msgid "Footer text"
+msgstr "Fußzeilentext"
+
+msgid "For this company country, use the country-neutral accounting export."
+msgstr "Verwenden Sie für dieses Unternehmensland den länderneutralen Buchhaltungsexport."
+
+msgid "For:"
+msgstr "Für:"
+
+msgid "Formatted content"
+msgstr "Formatierter Inhalt"
+
+msgid "Formatted content, shortcode, or dynamic field"
+msgstr "Formatierter Inhalt, Shortcode oder dynamisches Feld"
+
+msgid "Formatted email content"
+msgstr "Formatierter E-Mail-Inhalt"
+
+msgid "Formatted text"
+msgstr "Formatierter Text"
+
+msgid "Free trial"
+msgstr "Kostenlose Testphase"
+
+msgid "FreeFinance"
+msgstr "FreeFinance"
+
+msgid "FreeFinance and sevdesk are relevant direct destinations. EU VAT remains a separate WooCommerce responsibility."
+msgstr "FreeFinance und sevdesk sind die relevanten direkten Ziele. Die EU-Mehrwertsteuer bleibt eine eigenständige WooCommerce-Aufgabe."
+
+msgid "FreeFinance assignment"
+msgstr "FreeFinance-Zuordnung"
+
+msgid "FreeFinance could not be reached or rejected the request. See the activity log for the non-confidential error code."
+msgstr "FreeFinance war nicht erreichbar oder hat die Anfrage abgelehnt. Den nicht vertraulichen Fehlercode finden Sie im Protokoll."
+
+msgid "FreeFinance default setting"
+msgstr "FreeFinance-Standardvorgabe"
+
+msgid "FreeFinance error in %1$s (HTTP %2$d, reference %3$s)"
+msgstr "FreeFinance-Fehler in %1$s (HTTP %2$d, Referenz %3$s)"
+
+msgid "FreeFinance is not offered as a country-specific destination for this company country."
+msgstr "FreeFinance wird für dieses Unternehmensland nicht als länderspezifisches Ziel angeboten."
+
+msgid "FreeFinance payment account"
+msgstr "FreeFinance-Zahlungskonto"
+
+msgid "FreeFinance review queue"
+msgstr "FreeFinance-Prüfwarteschlange"
+
+msgid "FreeFinance settings"
+msgstr "FreeFinance-Einstellungen"
+
+msgid "FreeFinance settings changed"
+msgstr "FreeFinance-Einstellungen geändert"
+
+msgid "FreeFinance settings were saved."
+msgstr "Die FreeFinance-Einstellungen wurden gespeichert."
+
+msgid "FreeFinance tax entry"
+msgstr "FreeFinance-Steuereintrag"
+
+msgid "Freie Betragseingabe"
+msgstr "Freie Betragseingabe"
+
+msgid "Freie Eingabe ab Mindestpreis"
+msgstr "Freie Eingabe ab Mindestpreis"
+
+msgid "From"
+msgstr "Von"
+
+msgid "From %s"
+msgstr "Ab %s"
+
+msgid "From price"
+msgstr "Ab-Preis"
+
+msgid "From second page"
+msgstr "Ab der zweiten Seite"
+
+msgid "From – to"
+msgstr "Von – bis"
+
+msgid "From:"
+msgstr "Von:"
+
+msgid "Full width"
+msgstr "Volle Breite"
+
+msgid "Für diesen Designer sind eine PandaWoo-Pro-Lizenz und WooCommerce-Verwaltungsrechte erforderlich."
+msgstr "Für diesen Designer sind eine PandaWoo-Pro-Lizenz und WooCommerce-Verwaltungsrechte erforderlich."
+
+msgid "Für diesen Erweiterungs-Typ ist keine sichere Inhaltsvorschau verfügbar. Die Gestaltung wird beim Versand übernommen."
+msgstr "Für diesen Erweiterungs-Typ ist keine sichere Inhaltsvorschau verfügbar. Die Gestaltung wird beim Versand übernommen."
+
+msgid "Für eine feste Betragsauswahl bitte mindestens einen Betrag ergänzen."
+msgstr "Für eine feste Betragsauswahl bitte mindestens einen Betrag ergänzen."
+
+msgid "Für einen Preisbereich ist ein positiver Höchstpreis erforderlich."
+msgstr "Für einen Preisbereich ist ein positiver Höchstpreis erforderlich."
+
+msgid "Gemeinsame Gestaltung und individuelle Inhalte für WooCommerce-Nachrichten."
+msgstr "Gemeinsame Gestaltung und individuelle Inhalte für WooCommerce-Nachrichten."
+
+msgid "General"
+msgstr "Allgemein"
+
+msgid "General settings"
+msgstr "Allgemeine Einstellungen"
+
+msgid "Generated automatically from the title"
+msgstr "Wird automatisch aus dem Titel erzeugt"
+
+msgid "German reduced rate (7%) for all EU countries"
+msgstr "Deutscher ermäßigter Steuersatz (7 %) für alle EU-Länder"
+
+msgid "German standard rate (19%) for all EU countries"
+msgstr "Deutscher Standardsteuersatz (19 %) für alle EU-Länder"
+
+msgid "Gestaltung gespeichert. Du bleibst im aktuellen Tab."
+msgstr "Gestaltung gespeichert. Du bleibst im aktuellen Tab."
+
+msgid "Gewählter Betrag je Stück"
+msgstr "Gewählter Betrag je Stück"
+
+msgid "Gift voucher"
+msgstr "Gutschein"
+
+msgid "Gift voucher assignment"
+msgstr "Gutschein-Zuordnung"
+
+msgid "Gift voucher product"
+msgstr "Gutscheinprodukt"
+
+msgid "Gift voucher template"
+msgstr "Gutscheinvorlage"
+
+msgid "Gift vouchers"
+msgstr "Gutscheine"
+
+msgid "Global default"
+msgstr "Globale Vorgabe"
+
+msgid "Global tabs"
+msgstr "Globale Tabs"
+
+msgid "Grand total"
+msgstr "Gesamtsumme"
+
+msgid "Grid size (mm)"
+msgstr "Rastergröße (mm)"
+
+msgid "Guide customers through contact, addresses, and payment with a progress indicator."
+msgstr "Führen Sie Kunden mit einer Fortschrittsanzeige durch Kontakt, Adressen und Zahlung."
+
+msgid "Half width"
+msgstr "Halbe Breite"
+
+msgid "Handover"
+msgstr "Übergabe"
+
+msgid "Handover instructions"
+msgstr "Hinweise zur Übergabe"
+
+msgid "Handover type"
+msgstr "Art der Übergabe"
+
+msgid "Handover:"
+msgstr "Übergabe:"
+
+msgid "Header"
+msgstr "Kopfbereich"
+
+msgid "Heading"
+msgstr "Überschrift"
+
+msgid "Heading level"
+msgstr "Überschriftenebene"
+
+msgid "Height"
+msgstr "Höhe"
+
+msgid "Height (mm)"
+msgstr "Höhe (mm)"
+
+msgid "Hello %1$s, a new product matches your saved search “%2$s”: %3$s"
+msgstr "Hallo %1$s, ein neues Produkt passt zu Ihrer gespeicherten Suche „%2$s“: %3$s"
+
+msgid "Hello {{ provider.name }},"
+msgstr "Hallo {{ provider.name }},"
+
+msgid "Hello,\n\nhere is the current information for your subscription to %1$s. The next renewal is on %2$s. You can manage or cancel it in your customer account:\n%3$s"
+msgstr "Hallo,\n\nhier finden Sie die aktuellen Informationen zu Ihrem Abonnement für %1$s. Die nächste Verlängerung erfolgt am %2$s. Sie können das Abonnement in Ihrem Kundenkonto verwalten oder kündigen:\n%3$s"
+
+msgid "Hello,\n\nthe renewal price for %1$s will change to %2$s from %3$s. You can cancel the subscription at the end of the paid period in your customer account:\n%4$s\n\nYour current access remains unchanged until then."
+msgstr "Hallo,\n\nder Verlängerungspreis für %1$s ändert sich ab %3$s auf %2$s. Sie können das Abonnement zum Ende des bezahlten Zeitraums in Ihrem Kundenkonto kündigen:\n%4$s\n\nIhr aktueller Zugang bleibt bis dahin unverändert."
+
+msgid "Hero content"
+msgstr "Hero-Inhalt"
+
+msgid "Hero image"
+msgstr "Hero-Bild"
+
+msgid "Hero section"
+msgstr "Hero-Bereich"
+
+msgid "Hide coupon code"
+msgstr "Gutscheincode ausblenden"
+
+msgid "Hide free products in the shop"
+msgstr "Gratisprodukte im Shop ausblenden"
+
+msgid "Hide on desktop"
+msgstr "Am Desktop ausblenden"
+
+msgid "Hide on mobile"
+msgstr "Am Mobiltelefon ausblenden"
+
+msgid "Hide on tablet"
+msgstr "Am Tablet ausblenden"
+
+msgid "Hide price"
+msgstr "Preis ausblenden"
+
+msgid "Horizontal"
+msgstr "Horizontal"
+
+msgid "Horizontal focal point (%)"
+msgstr "Horizontaler Bildfokus (%)"
+
+msgid "Hourly"
+msgstr "Stündlich"
+
+msgid "Höchstpreis und Empfehlung dürfen nicht unter dem Mindestpreis liegen."
+msgstr "Höchstpreis und Empfehlung dürfen nicht unter dem Mindestpreis liegen."
+
+msgid "I have checked the preview and explicitly confirm this import."
+msgstr "Ich habe die Vorschau geprüft und bestätige diesen Import ausdrücklich."
+
+msgid "Ignored"
+msgstr "Ignoriert"
+
+msgid "Image"
+msgstr "Bild"
+
+msgid "Image fit"
+msgstr "Bildanpassung"
+
+msgid "Image format"
+msgstr "Bildformat"
+
+msgid "Image height (px)"
+msgstr "Bildhöhe (px)"
+
+msgid "Immediately at order status"
+msgstr "Sofort beim Bestellstatus"
+
+msgid "Import"
+msgstr "Import"
+
+msgid "Import CSV or Excel"
+msgstr "CSV oder Excel importieren"
+
+msgid "Import and export"
+msgstr "Import und Export"
+
+msgid "Import errors"
+msgstr "Importfehler"
+
+msgid "Import preview"
+msgstr "Importvorschau"
+
+msgid "Important configuration changes in PandaWoo Pro are recorded here."
+msgstr "Wichtige Konfigurationsänderungen in PandaWoo Pro werden hier aufgezeichnet."
+
+msgid "Important:"
+msgstr "Wichtig:"
+
+msgid "In stock"
+msgstr "Verfügbar"
+
+msgid "Include UBL 2.1 exchange data"
+msgstr "UBL-2.1-Austauschdaten einbeziehen"
+
+msgid "Include customer data"
+msgstr "Kundendaten einbeziehen"
+
+msgid "Include product lines"
+msgstr "Produktpositionen einbeziehen"
+
+msgid "Included product"
+msgstr "Enthaltenes Produkt"
+
+msgid "Included product or variation"
+msgstr "Enthaltenes Produkt oder Variante"
+
+msgid "Increase quantity"
+msgstr "Menge erhöhen"
+
+msgid "Individual instructions"
+msgstr "Individuelle Hinweise"
+
+msgid "Individual products"
+msgstr "Einzelne Produkte"
+
+msgid "Individual renewal price"
+msgstr "Individueller Verlängerungspreis"
+
+msgid "Individually selected products"
+msgstr "Einzeln ausgewählte Produkte"
+
+msgid "Inform the customer now and include the cancellation option."
+msgstr "Den Kunden jetzt informieren und die Kündigungsmöglichkeit mitsenden."
+
+msgid "Inherit colours and styles from the theme"
+msgstr "Farben und Stile vom Theme übernehmen"
+
+msgid "Inherit compatible typography, colors, fields, buttons, borders, and spacing from the active theme."
+msgstr "Kompatible Typografie, Farben, Felder, Buttons, Rahmen und Abstände aus dem aktiven Theme übernehmen."
+
+msgid "Inherited from category: %s"
+msgstr "Von Kategorie geerbt: %s"
+
+msgid "Insert dynamic field"
+msgstr "Dynamisches Feld einfügen"
+
+msgid "Instead %1$s now only %2$s"
+msgstr "Statt %1$s jetzt nur %2$s"
+
+msgid "Instead … now …"
+msgstr "Statt … jetzt …"
+
+msgid "Integrations"
+msgstr "Integrationen"
+
+msgid "Internal email"
+msgstr "Interne E-Mail"
+
+msgid "Internal email (protected)"
+msgstr "Interne E-Mail (geschützt)"
+
+msgid "Interval count"
+msgstr "Anzahl der Intervalle"
+
+msgid "Invoice"
+msgstr "Rechnung"
+
+msgid "Invoice PDF"
+msgstr "Rechnungs-PDF"
+
+msgid "Invoice PDF source"
+msgstr "Quelle des Rechnungs-PDFs"
+
+msgid "Invoice PDF uploaded and linked in FreeFinance."
+msgstr "Das Rechnungs-PDF wurde in FreeFinance hochgeladen und mit der Rechnung verknüpft."
+
+msgid "Invoice appearance"
+msgstr "Rechnungsdarstellung"
+
+msgid "Invoice number"
+msgstr "Rechnungsnummer"
+
+msgid "Invoice transferred to FreeFinance."
+msgstr "Rechnung an FreeFinance übertragen."
+
+msgid "Invoices"
+msgstr "Rechnungen"
+
+msgid "Issue the voucher only after confirmed payment."
+msgstr "Den Gutschein erst nach bestätigter Zahlung ausstellen."
+
+msgid "Issued vouchers"
+msgstr "Ausgestellte Gutscheine"
+
+msgid "Issuing workflow"
+msgstr "Ablauf der Ausstellung"
+
+msgid "JPG, PNG, WebP or SVG"
+msgstr "JPG, PNG, WebP oder SVG"
+
+msgid "Jetzt bezahlen"
+msgstr "Jetzt bezahlen"
+
+msgid "Keep existing rows and add missing countries only"
+msgstr "Vorhandene Zeilen behalten und nur fehlende Länder ergänzen"
+
+msgid "Keep the WooCommerce product number visible."
+msgstr "Die WooCommerce-Artikelnummer sichtbar lassen."
+
+msgid "Keep the WooCommerce related-products section visible."
+msgstr "Den WooCommerce-Bereich mit ähnlichen Produkten sichtbar lassen."
+
+msgid "Keep the WooCommerce stock information visible."
+msgstr "Die WooCommerce-Lagerinformation sichtbar lassen."
+
+msgid "Keep the agreed price"
+msgstr "Vereinbarten Preis beibehalten"
+
+msgid "Keep the cart page and layout currently configured in WooCommerce."
+msgstr "Die derzeit in WooCommerce eingerichtete Warenkorbseite und Darstellung beibehalten."
+
+msgid "Keep the checkout page and layout currently configured in WooCommerce."
+msgstr "Die derzeit in WooCommerce eingerichtete Kassenseite und Darstellung beibehalten."
+
+msgid "Keep the product content and the right sidebar independently scrollable on large screens."
+msgstr "Produktinhalt und rechte Seitenleiste auf großen Bildschirmen unabhängig voneinander scrollbar halten."
+
+msgid "Kept unchanged"
+msgstr "Bleibt unverändert"
+
+msgid "Kundin/Kunde"
+msgstr "Kundin/Kunde"
+
+msgid "Label"
+msgstr "Beschriftung"
+
+msgid "Landscape"
+msgstr "Querformat"
+
+msgid "Landscape (4:3)"
+msgstr "Querformat (4:3)"
+
+msgid "Last FreeFinance catalog synchronization: %s"
+msgstr "Letzte Synchronisierung des FreeFinance-Katalogs: %s"
+
+msgid "Last change"
+msgstr "Letzte Änderung"
+
+msgid "Last name"
+msgstr "Nachname"
+
+msgid "Last page only"
+msgstr "Nur der letzten Seite"
+
+msgid "Last published: %s"
+msgstr "Zuletzt veröffentlicht: %s"
+
+msgid "Latest inventory"
+msgstr "Letzte Bestandsaufnahme"
+
+msgid "Layout, content, dynamic fields and category assignments are managed in the central document template editor."
+msgstr "Layout, Inhalte, dynamische Felder und Kategoriezuordnungen werden im zentralen Dokumentvorlagen-Editor verwaltet."
+
+msgid "Leave empty to permit all customers."
+msgstr "Leer lassen, um alle Kunden zuzulassen."
+
+msgid "Leave the complete layout to the active theme or its builder."
+msgstr "Das vollständige Layout dem aktiven Theme oder dessen Builder überlassen."
+
+msgid "Left"
+msgstr "Links"
+
+msgid "Left margin (mm)"
+msgstr "Linker Rand (mm)"
+
+msgid "Length"
+msgstr "Länge"
+
+msgid "License"
+msgstr "Lizenz"
+
+msgid "License & download"
+msgstr "Lizenz & Download"
+
+msgid "License and automatic updates"
+msgstr "Lizenz und automatische Updates"
+
+msgid "Licensed product"
+msgstr "Lizenzierbares Produkt"
+
+msgid "Link external image"
+msgstr "Externes Bild verknüpfen"
+
+msgid "Linked"
+msgstr "Verknüpft"
+
+msgid "Linked FreeFinance invoice"
+msgstr "Verknüpfte FreeFinance-Rechnung"
+
+msgid "Load more products"
+msgstr "Weitere Produkte laden"
+
+msgid "Loaded only in product archives and the shop loop."
+msgstr "Wird nur in Produktarchiven und im ShopLoop geladen."
+
+msgid "Loaded only on WooCommerce product pages."
+msgstr "Wird nur auf WooCommerce-Produktseiten geladen."
+
+msgid "Loaded only on the WooCommerce cart page."
+msgstr "Wird nur auf der WooCommerce-Warenkorbseite geladen."
+
+msgid "Loaded only on the WooCommerce checkout page."
+msgstr "Wird nur auf der WooCommerce-Kassenseite geladen."
+
+msgid "Loading person details…"
+msgstr "Personendaten werden geladen…"
+
+msgid "Loading products…"
+msgstr "Produkte werden geladen …"
+
+msgid "Log in"
+msgstr "Anmelden"
+
+msgid "Low stock"
+msgstr "Geringer Bestand"
+
+msgid "Manage global tabs and category overrides in one place. Empty resolved content is never displayed."
+msgstr "Globale Tabs und Kategorieüberschreibungen an einer Stelle verwalten. Leere aufgelöste Inhalte werden nie angezeigt."
+
+msgid "Manage sales incentives without changing historical orders or WooCommerce source data."
+msgstr "Verkaufsförderung verwalten, ohne historische Bestellungen oder WooCommerce-Quelldaten zu verändern."
+
+msgid "Manage subscriptions"
+msgstr "Abonnements verwalten"
+
+msgid "Managed by %s. PandaWoo does not show or save parallel price settings."
+msgstr "Verwaltet durch %s. PandaWoo zeigt und speichert keine parallelen Preiseinstellungen."
+
+msgid "Manual only"
+msgstr "Nur manuell"
+
+msgid "Manual review required"
+msgstr "Manuelle Prüfung erforderlich"
+
+msgid "Margin (px)"
+msgstr "Außenabstand (px)"
+
+msgid "Mark as ignored"
+msgstr "Als ignoriert markieren"
+
+msgid "Marks the shop loop for category-based sections that can be styled by the theme or a later layout module."
+msgstr "Kennzeichnet den ShopLoop für Bereiche mit Kategorie-Zwischenüberschriften, die durch das Theme oder ein späteres Layout-Modul gestaltet werden können."
+
+msgid "Maximum 5 MB, 5000 data rows per worksheet. Formula results are read without executing formulas."
+msgstr "Maximal 5 MB und 5.000 Datenzeilen je Tabellenblatt. Formelergebnisse werden gelesen, ohne Formeln auszuführen."
+
+msgid "Maximum amount"
+msgstr "Höchstbetrag"
+
+msgid "Maximum email width (px)"
+msgstr "Maximale E-Mail-Breite (px)"
+
+msgid "Maximum product results"
+msgstr "Maximale Anzahl Produktergebnisse"
+
+msgid "Mein Konto"
+msgstr "Mein Konto"
+
+msgid "Message"
+msgstr "Nachricht"
+
+msgid "Migration assistant"
+msgstr "Migrationsassistent"
+
+msgid "Migration inventory created (read-only)"
+msgstr "Migrationsbestand erstellt (schreibgeschützt)"
+
+msgid "Migration status"
+msgstr "Migrationsstatus"
+
+msgid "Mini cart"
+msgstr "Mini-Warenkorb"
+
+msgid "Minimum amount"
+msgstr "Mindestbetrag"
+
+msgid "Minimum cart value"
+msgstr "Mindestwarenkorbwert"
+
+msgid "Minimum characters"
+msgstr "Mindestanzahl Zeichen"
+
+msgid "Minimum spend for online voucher"
+msgstr "Mindestbestellwert für Online-Gutschein"
+
+msgid "Mix-and-match bundles (choose X from Y) are intentionally reserved for a later version."
+msgstr "Frei kombinierbare Bundles („X aus Y auswählen“) sind für eine spätere Version vorgemerkt."
+
+msgid "Mobile"
+msgstr "Mobil"
+
+msgid "Mobile preview"
+msgstr "Mobil-Vorschau"
+
+msgid "Monthly"
+msgstr "Monatlich"
+
+msgid "Move down"
+msgstr "Nach unten verschieben"
+
+msgid "Move element"
+msgstr "Element verschieben"
+
+msgid "Move up"
+msgstr "Nach oben verschieben"
+
+msgid "Multi-step checkout"
+msgstr "Mehrstufige Kassa"
+
+msgid "MwSt.-Satz"
+msgstr "MwSt.-Satz"
+
+msgid "My subscriptions"
+msgstr "Meine Abonnements"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Name and email remain the primary ContactPanda fields. The additional details are saved centrally on the person in ContactPanda."
+msgstr "Name und E-Mail bleiben die primären ContactPanda-Felder. Die zusätzlichen Angaben werden zentral bei der Person in ContactPanda gespeichert."
+
+msgid "Name of the saved search"
+msgstr "Name der gespeicherten Suche"
+
+msgid "Natural format"
+msgstr "Natürliches Format"
+
+msgid "New"
+msgstr "Neu"
+
+msgid "New attribute terms"
+msgstr "Neue Eigenschaftswerte"
+
+msgid "New badge"
+msgstr "Kennzeichnung Neu"
+
+msgid "New category rule"
+msgstr "Neue Kategorienregel"
+
+msgid "New filter set"
+msgstr "Neues Filterset"
+
+msgid "New here?"
+msgstr "Neu hier?"
+
+msgid "New order bump"
+msgstr "Neues Zusatzangebot"
+
+msgid "New product matching “%s”"
+msgstr "Neues Produkt passend zu „%s“"
+
+msgid "New renewal price applied"
+msgstr "Neuer Verlängerungspreis angewendet"
+
+msgid "New tab"
+msgstr "Neuer Tab"
+
+msgid "Next configuration steps"
+msgstr "Nächste Einrichtungsschritte"
+
+msgid "Next payment"
+msgstr "Nächste Zahlung"
+
+msgid "Next payment date, current term, cancellation state, taxes, currency, and customer ownership must match."
+msgstr "Nächster Zahlungstermin, aktuelle Laufzeit, Kündigungsstatus, Steuern, Währung und Kundenzuordnung müssen übereinstimmen."
+
+msgid "Next renewal"
+msgstr "Nächste Verlängerung"
+
+msgid "Nicht gespeichert. Bitte die markierten Zuordnungen korrigieren; deine Auswahl bleibt erhalten."
+msgstr "Nicht gespeichert. Bitte die markierten Zuordnungen korrigieren; deine Auswahl bleibt erhalten."
+
+msgid "No"
+msgstr "Nein"
+
+msgid "No FreeFinance payment accounts are available yet."
+msgstr "Es sind noch keine FreeFinance-Zahlungskonten verfügbar."
+
+msgid "No FreeFinance transfers have been recorded yet."
+msgstr "Es wurden noch keine FreeFinance-Übertragungen protokolliert."
+
+msgid "No WooCommerce tax rates were found."
+msgstr "Es wurden keine WooCommerce-Steuersätze gefunden."
+
+msgid "No active products from Panda License are available."
+msgstr "In Panda License sind keine aktiven Produkte verfügbar."
+
+msgid "No activity has been recorded yet."
+msgstr "Es wurden noch keine Aktivitäten aufgezeichnet."
+
+msgid "No automatic assignment"
+msgstr "Keine automatische Zuordnung"
+
+msgid "No category assignment"
+msgstr "Keine Kategoriezuordnung"
+
+msgid "No compatible B2B price is available for this product."
+msgstr "Für dieses Produkt ist kein kompatibler B2B-Preis verfügbar."
+
+msgid "No cost center"
+msgstr "Keine Kostenstelle"
+
+msgid "No country-specific direct connector is enabled. Use the universal CSV/XML/UBL handover."
+msgstr "Es ist keine länderspezifische Direktanbindung aktiviert. Verwenden Sie die universelle CSV/XML/UBL-Übergabe."
+
+msgid "No discount"
+msgstr "Kein Rabatt"
+
+msgid "No gift voucher template available"
+msgstr "Keine Gutscheinvorlage verfügbar"
+
+msgid "No gift voucher template exists yet."
+msgstr "Es ist noch keine Gutscheinvorlage vorhanden."
+
+msgid "No gift vouchers are available."
+msgstr "Es sind keine Gutscheine verfügbar."
+
+msgid "No gift vouchers have been issued yet."
+msgstr "Es wurden noch keine Gutscheine ausgestellt."
+
+msgid "No image selected"
+msgstr "Kein Bild ausgewählt"
+
+msgid "No inherited tabs"
+msgstr "Keine geerbten Tabs"
+
+msgid "No logo selected"
+msgstr "Kein Logo ausgewählt"
+
+msgid "No matching products found."
+msgstr "Keine passenden Produkte gefunden."
+
+msgid "No preview value"
+msgstr "Kein Vorschauwert"
+
+msgid "No products found"
+msgstr "Keine Produkte gefunden"
+
+msgid "No subscriptions are assigned to this account."
+msgstr "Diesem Konto sind keine Abonnements zugeordnet."
+
+msgid "No subscriptions have been created."
+msgstr "Es wurden noch keine Abonnements angelegt."
+
+msgid "No template"
+msgstr "Keine Vorlage"
+
+msgid "No unambiguous match. Select and confirm an exception."
+msgstr "Keine eindeutige Übereinstimmung. Wählen und bestätigen Sie eine Ausnahme."
+
+msgid "No valid upload received."
+msgstr "Keine gültige Datei empfangen."
+
+msgid "None"
+msgstr "Keiner"
+
+msgid "Normal WooCommerce product"
+msgstr "Normales WooCommerce-Produkt"
+
+msgid "Not assigned"
+msgstr "Nicht zugeordnet"
+
+msgid "Not available"
+msgstr "Nicht verfügbar"
+
+msgid "Not confirmed – delayed provision applies"
+msgstr "Nicht bestätigt – die verzögerte Bereitstellung gilt"
+
+msgid "Not connected"
+msgstr "Nicht verbunden"
+
+msgid "Not detected"
+msgstr "Nicht gefunden"
+
+msgid "Not set"
+msgstr "Nicht festgelegt"
+
+msgid "Not specified"
+msgstr "Nicht angegeben"
+
+msgid "Not tested"
+msgstr "Noch nicht geprüft"
+
+msgid "Nothing is changed at this step. PandaWoo first shows every planned row for review."
+msgstr "In diesem Schritt wird noch nichts verändert. PandaWoo zeigt zunächst jede geplante Zeile zur Prüfung an."
+
+msgid "Nothing is sent until the transfer button is used. Create ignores products that are already linked; update ignores products without a FreeFinance link."
+msgstr "Erst durch den Übertragungsbutton werden Daten gesendet. Beim Anlegen werden bereits verknüpfte Produkte übersprungen; beim Aktualisieren werden Produkte ohne FreeFinance-Verknüpfung übersprungen."
+
+msgid "Notification to the donating person"
+msgstr "Benachrichtigung an die spendende Person"
+
+msgid "Notifications require ContactPanda Basic."
+msgstr "Benachrichtigungen benötigen ContactPanda Basic."
+
+msgid "Notify me about new matching products"
+msgstr "Über neue passende Produkte benachrichtigen"
+
+msgid "Odd rows"
+msgstr "Ungerade Zeilen"
+
+msgid "Offer"
+msgstr "Angebot"
+
+msgid "Offer a relevant product at product, cart, mini-cart or checkout surfaces. Unavailable or already contained products are automatically hidden."
+msgstr "Passende Zusatzprodukte auf der Produktseite, im Warenkorb, Mini-Warenkorb oder an der Kasse anbieten. Nicht verfügbare oder bereits enthaltene Produkte werden automatisch ausgeblendet."
+
+msgid "Offer account registration to guests"
+msgstr "Gästen die Kontoerstellung anbieten"
+
+msgid "Offer is no longer available."
+msgstr "Das Angebot ist nicht mehr verfügbar."
+
+msgid "Offer key"
+msgstr "Angebotskennung"
+
+msgid "On tablets, phones, and print views, WordPress continues to use normal page scrolling."
+msgstr "Auf Tablets, Mobilgeräten und in der Druckansicht verwendet WordPress weiterhin das normale Seitenscrolling."
+
+msgid "Once weekly"
+msgstr "Einmal wöchentlich"
+
+msgid "One combined voucher"
+msgstr "Ein zusammengefasster Gutschein"
+
+msgid "One or more products in this bundle are currently unavailable in the required quantity."
+msgstr "Ein oder mehrere Produkte dieses Bundles sind derzeit nicht in der erforderlichen Menge verfügbar."
+
+msgid "One third"
+msgstr "Ein Drittel"
+
+msgid "One voucher per unit"
+msgstr "Ein Gutschein je Stück"
+
+msgid "One-time purchase"
+msgstr "Einmaliger Kauf"
+
+msgid "Online"
+msgstr "Online"
+
+msgid "Online discount type"
+msgstr "Rabattart des Online-Gutscheins"
+
+msgid "Online payment is required for this subscription renewal."
+msgstr "Für diese Abonnementverlängerung ist eine Online-Zahlung erforderlich."
+
+msgid "Online voucher with redeemable code"
+msgstr "Online-Gutschein mit einlösbarem Code"
+
+msgid "Online vouchers and printable presentation vouchers are issued only after confirmed WooCommerce payment."
+msgstr "Online-Gutscheine und druckbare Vorzeigegutscheine werden erst nach bestätigter WooCommerce-Zahlung ausgestellt."
+
+msgid "Online vouchers create a single-use WooCommerce coupon. Presentation vouchers create no shop discount or balance."
+msgstr "Online-Gutscheine erzeugen einen einmal einlösbaren WooCommerce-Gutschein. Vorzeigegutscheine erzeugen weder Shop-Rabatt noch Guthaben."
+
+msgid "Only active / published products"
+msgstr "Nur aktive / veröffentlichte Produkte"
+
+msgid "Only active tariffs for the selected licensed product are shown."
+msgstr "Es werden nur aktive Tarife des gewählten lizenzierbaren Produkts angezeigt."
+
+msgid "Only add new products"
+msgstr "Nur neue Produkte hinzufügen"
+
+msgid "Only archived products"
+msgstr "Nur archivierte Produkte"
+
+msgid "Only drafts"
+msgstr "Nur Entwürfe"
+
+msgid "Only gift voucher templates from the central document template editor are available."
+msgstr "Es stehen ausschließlich Gutscheinvorlagen aus dem zentralen Dokumentvorlagen-Editor zur Verfügung."
+
+msgid "Only selected details are shown on the product page. The internal email address is never shown publicly."
+msgstr "Auf der Produktseite werden nur die ausgewählten Angaben gezeigt. Die interne E-Mail-Adresse wird niemals öffentlich angezeigt."
+
+msgid "Only the visual content template can be supplied by PandaWoo. Existing invoices and the provider archive remain unchanged."
+msgstr "Nur die visuelle Inhaltsvorlage kann von PandaWoo bereitgestellt werden. Bestehende Rechnungen und das Archiv des Anbieters bleiben unverändert."
+
+msgid "Only use existing terms"
+msgstr "Nur vorhandene Begriffe übernehmen"
+
+msgid "Open FreeFinance"
+msgstr "FreeFinance öffnen"
+
+msgid "Open Panda Licensing"
+msgstr "Panda Licensing öffnen"
+
+msgid "Open Shop builder"
+msgstr "Shop-Builder öffnen"
+
+msgid "Open accounting export"
+msgstr "Buchhaltungsexport öffnen"
+
+msgid "Open all"
+msgstr "Alle öffnen"
+
+msgid "Open appearance settings"
+msgstr "Darstellungseinstellungen öffnen"
+
+msgid "Open products"
+msgstr "Produkte öffnen"
+
+msgid "Open subscriptions"
+msgstr "Abonnements öffnen"
+
+msgid "Opening this link applies the coupon automatically."
+msgstr "Beim Öffnen dieses Links wird der Gutschein automatisch angewendet."
+
+msgid "Optional RRP/UVP for B2B presentations. Existing B2B price sources remain compatible."
+msgstr "Optionale UVP für B2B-Darstellungen. Vorhandene B2B-Preisquellen bleiben kompatibel."
+
+msgid "Optional comma-separated WooCommerce category IDs."
+msgstr "Optionale, durch Beistriche getrennte WooCommerce-Kategorie-IDs."
+
+msgid "Optional comma-separated WooCommerce product IDs."
+msgstr "Optionale, durch Beistriche getrennte WooCommerce-Produkt-IDs."
+
+msgid "Optional reference value of the donated product. The actual sale price remains the WooCommerce order price."
+msgstr "Optionaler Referenzwert des gespendeten Produkts. Der tatsächliche Verkaufspreis bleibt der WooCommerce-Bestellpreis."
+
+msgid "Optional stable internal identifier for this shop offer."
+msgstr "Optionale stabile interne Kennung dieses Shopangebots."
+
+msgid "Optional. Overrides category and default account."
+msgstr "Optional. Überschreibt Kategorie- und Standardkonto."
+
+msgid "Optional. Overrides category and default cost center."
+msgstr "Optional. Überschreibt Kategorie- und Standard-Kostenstelle."
+
+msgid "Order"
+msgstr "Bestellung"
+
+msgid "Order and subscription information for order #%s"
+msgstr "Bestell- und Abonnementinformation zur Bestellung Nr. %s"
+
+msgid "Order bumps"
+msgstr "Zusatzangebote"
+
+msgid "Order confirmation"
+msgstr "Auftragsbestätigung"
+
+msgid "Order date"
+msgstr "Bestelldatum"
+
+msgid "Order items"
+msgstr "Bestellpositionen"
+
+msgid "Order number"
+msgstr "Bestellnummer"
+
+msgid "Order overview"
+msgstr "Bestellübersicht"
+
+msgid "Order total"
+msgstr "Bestellsumme"
+
+msgid "Order totals"
+msgstr "Bestellsummen"
+
+msgid "Order:"
+msgstr "Bestellung:"
+
+msgid "Orders: %d"
+msgstr "Bestellungen: %d"
+
+msgid "Orientation"
+msgstr "Ausrichtung"
+
+msgid "Original size"
+msgstr "Originalgröße"
+
+msgid "Out of stock"
+msgstr "Nicht vorrätig"
+
+msgid "Overlay color"
+msgstr "Überlagerungsfarbe"
+
+msgid "Overlay opacity (%)"
+msgstr "Deckkraft der Überlagerung (%)"
+
+msgid "Overview"
+msgstr "Übersicht"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "PDF / presentation voucher without redemption function"
+msgstr "PDF-/Vorzeigegutschein ohne Einlösefunktion"
+
+msgid "PDF output is disabled for this voucher."
+msgstr "Die PDF-Ausgabe ist für diesen Gutschein deaktiviert."
+
+msgid "Padding (px)"
+msgstr "Innenabstand (px)"
+
+msgid "Page"
+msgstr "Seite"
+
+msgid "Page area"
+msgstr "Seitenbereich"
+
+msgid "Page background color"
+msgstr "Hintergrundfarbe der Seite"
+
+msgid "Page background image"
+msgstr "Hintergrundbild der Seite"
+
+msgid "Page break"
+msgstr "Seitenumbruch"
+
+msgid "Page number"
+msgstr "Seitenzahl"
+
+msgid "Paid product price"
+msgstr "Bezahlter Produktpreis"
+
+msgid "Panda Licensing is available. License keys, websites, current downloads, and rollback versions are managed centrally."
+msgstr "Panda Licensing ist verfügbar. Lizenzschlüssel, Websites, aktuelle Downloads und Rollback-Versionen werden zentral verwaltet."
+
+msgid "Panda Licensing is not active. Product assignments remain stored and become available when the license module is activated."
+msgstr "Panda Licensing ist nicht aktiv. Produktzuordnungen bleiben gespeichert und werden verfügbar, sobald das Lizenzmodul aktiviert wird."
+
+msgid "PandaWoo"
+msgstr "PandaWoo"
+
+msgid "PandaWoo Pro"
+msgstr "PandaWoo Pro"
+
+msgid "PandaWoo Pro and shop management permissions are required."
+msgstr "PandaWoo Pro und Shop-Verwaltungsrechte sind erforderlich."
+
+msgid "PandaWoo Pro overview"
+msgstr "PandaWoo-Pro-Übersicht"
+
+msgid "PandaWoo Pro product search"
+msgstr "PandaWoo-Pro-Produktsuche"
+
+msgid "PandaWoo Pro requires WooCommerce and a compatible PandaWoo Quick installation. Please install or update PandaWoo Quick first."
+msgstr "PandaWoo Pro benötigt WooCommerce und eine kompatible PandaWoo-Quick-Installation. Bitte installieren oder aktualisieren Sie zuerst PandaWoo Quick."
+
+msgid "PandaWoo Pro und Verwaltungsrechte erforderlich."
+msgstr "PandaWoo Pro und Verwaltungsrechte erforderlich."
+
+msgid "PandaWoo automatically uses an unambiguous FreeFinance entry when country, rate, validity and revenue account match. Only exceptions need a manual assignment."
+msgstr "PandaWoo verwendet automatisch einen eindeutigen FreeFinance-Eintrag, wenn Land, Steuersatz, Gültigkeit und Erlöskonto übereinstimmen. Nur Ausnahmen benötigen eine manuelle Zuordnung."
+
+msgid "PandaWoo can inherit the theme typography, colors, form fields, buttons, borders, corner radii, and spacing. Its functional layout remains intact."
+msgstr "PandaWoo kann Typografie, Farben, Formularfelder, Buttons, Rahmen, Eckenradien und Abstände des Themes übernehmen. Der funktionale Aufbau bleibt erhalten."
+
+msgid "PandaWoo can link donated products to a person from ContactPanda. The person receives the sale and buyer information required for handover or shipping. The buyer receives the permitted contact and handover information."
+msgstr "PandaWoo kann gespendete Produkte mit einer Person aus ContactPanda verknüpfen. Die Person erhält nach dem Verkauf die für Übergabe oder Versand erforderlichen Käuferdaten. Der Käufer erhält die freigegebenen Kontakt- und Übergabeinformationen."
+
+msgid "PandaWoo coupon link"
+msgstr "PandaWoo-Gutscheinlink"
+
+msgid "PandaWoo does not replace the invoice system. The selected system continues to create, number, store, cancel, and send invoices."
+msgstr "PandaWoo ersetzt das Rechnungssystem nicht. Das ausgewählte System erstellt, nummeriert, speichert, storniert und versendet die Rechnungen weiterhin."
+
+msgid "PandaWoo gift voucher from order #%d"
+msgstr "PandaWoo-Gutschein aus Bestellung Nr. %d"
+
+msgid "PandaWoo issues the voucher idempotently only after WooCommerce confirms payment."
+msgstr "PandaWoo stellt den Gutschein wiederholungssicher erst nach der Zahlungsbestätigung durch WooCommerce aus."
+
+msgid "PandaWoo layout"
+msgstr "PandaWoo-Layout"
+
+msgid "PandaWoo product"
+msgstr "PandaWoo-Produkt"
+
+msgid "PandaWoo product tabs"
+msgstr "PandaWoo-Produkt-Tabs"
+
+msgid "PandaWoo saved the affected WooCommerce rows immediately before the last confirmed import."
+msgstr "PandaWoo hat die betroffenen WooCommerce-Zeilen unmittelbar vor dem letzten bestätigten Import gesichert."
+
+msgid "PandaWoo shop builder"
+msgstr "PandaWoo Shop-Builder"
+
+msgid "PandaWoo style"
+msgstr "PandaWoo-Stil"
+
+msgid "PandaWoo: WooCommerce product price"
+msgstr "PandaWoo: WooCommerce-Produktpreis"
+
+msgid "PandaWoo: donated product value"
+msgstr "PandaWoo: Wert des gespendeten Produkts"
+
+msgid "PandaWoo: donating company"
+msgstr "PandaWoo: spendendes Unternehmen"
+
+msgid "PandaWoo: donating person"
+msgstr "PandaWoo: spendende Person"
+
+msgid "PandaWoo: donating person self-description"
+msgstr "PandaWoo: Selbstbeschreibung der spendenden Person"
+
+msgid "PandaWoo: donating person website"
+msgstr "PandaWoo: Webseite der spendenden Person"
+
+msgid "PandaWoo: handover instructions"
+msgstr "PandaWoo: Hinweise zur Übergabe"
+
+msgid "PandaWoo: maximum amount"
+msgstr "PandaWoo: Höchstbetrag"
+
+msgid "PandaWoo: minimum amount"
+msgstr "PandaWoo: Mindestbetrag"
+
+msgid "PandaWoo: suggested customer amount"
+msgstr "PandaWoo: empfohlener Kundenbetrag"
+
+msgid "Paper size"
+msgstr "Papierformat"
+
+msgid "Parallel verification without customer-visible changes"
+msgstr "Parallele Prüfung ohne für Kunden sichtbare Änderungen"
+
+msgid "Passendes Land und Steuersatz – bitte prüfen"
+msgstr "Passendes Land und Steuersatz – bitte prüfen"
+
+msgid "Passwort festlegen"
+msgstr "Passwort festlegen"
+
+msgid "Passwort zurücksetzen"
+msgstr "Passwort zurücksetzen"
+
+msgid "Pause animation"
+msgstr "Animation anhalten"
+
+msgid "Payment QR code"
+msgstr "Zahlungs-QR-Code"
+
+msgid "Payment account mapping"
+msgstr "Zuordnung der Zahlungskonten"
+
+msgid "Payment accounts could not be loaded. Check permissions and refresh the FreeFinance data."
+msgstr "Zahlungskonten konnten nicht geladen werden. Berechtigungen prüfen und FreeFinance-Daten aktualisieren."
+
+msgid "Payment attention required"
+msgstr "Zahlung muss geprüft werden"
+
+msgid "Payment confirmation is pending at the payment provider."
+msgstr "Die Zahlungsbestätigung des Zahlungsanbieters steht noch aus."
+
+msgid "Payment confirmed / Processing"
+msgstr "Zahlung bestätigt / In Bearbeitung"
+
+msgid "Payment date"
+msgstr "Zahlungsdatum"
+
+msgid "Payment details"
+msgstr "Zahlungsdaten"
+
+msgid "Payment due"
+msgstr "Zahlung fällig"
+
+msgid "Payment information"
+msgstr "Zahlungsinformationen"
+
+msgid "Payment method"
+msgstr "Zahlungsmethode"
+
+msgid "Payment receipt"
+msgstr "Zahlungsbestätigung"
+
+msgid "Payment reminder"
+msgstr "Zahlungserinnerung"
+
+msgid "Payment retry delays in days"
+msgstr "Wartezeiten für Zahlungswiederholungen in Tagen"
+
+msgid "Payments"
+msgstr "Zahlungen"
+
+msgid "Payments are assigned to payment or clearing accounts, never to revenue accounts."
+msgstr "Zahlungen werden Zahlungs- oder Verrechnungskonten zugeordnet, niemals Erlöskonten."
+
+msgid "Pending"
+msgstr "Ausstehend"
+
+msgid "Percent"
+msgstr "Prozent"
+
+msgid "Percentage discount"
+msgstr "Prozentualer Rabatt"
+
+msgid "Permitted category IDs"
+msgstr "Zulässige Kategorie-IDs"
+
+msgid "Permitted customer roles"
+msgstr "Zulässige Kundenrollen"
+
+msgid "Permitted product IDs"
+msgstr "Zulässige Produkt-IDs"
+
+msgid "Person data and shortcodes"
+msgstr "Personendaten und Shortcodes"
+
+msgid "Person details saved in ContactPanda."
+msgstr "Personendaten wurden in ContactPanda gespeichert."
+
+msgid "Personal handover"
+msgstr "Persönliche Übergabe"
+
+msgid "Personal message"
+msgstr "Persönliche Nachricht"
+
+msgid "Personalise gift voucher"
+msgstr "Gutschein personalisieren"
+
+msgid "Phone"
+msgstr "Telefon"
+
+msgid "Phone (protected)"
+msgstr "Telefon (geschützt)"
+
+msgid "Pickup"
+msgstr "Abholung"
+
+msgid "Pill"
+msgstr "Pill-Form"
+
+msgid "Placeholder"
+msgstr "Platzhalter"
+
+msgid "Placement"
+msgstr "Platzierung"
+
+msgid "Plain text"
+msgstr "Text ohne Link"
+
+msgid "Planned rate"
+msgstr "Geplanter Steuersatz"
+
+msgid "Platform mode"
+msgstr "Plattformmodus"
+
+msgid "Please arrange an appointment directly."
+msgstr "Bitte vereinbart direkt einen Termin."
+
+msgid "Please check before importing:"
+msgstr "Bitte vor dem Import prüfen:"
+
+msgid "Please choose a valid future delivery date."
+msgstr "Bitte wähle ein gültiges zukünftiges Versanddatum."
+
+msgid "Please complete the required fields in this section."
+msgstr "Bitte füllen Sie die Pflichtfelder in diesem Bereich aus."
+
+msgid "Please confirm the immediate provision of the digital content and the loss of the withdrawal right."
+msgstr "Bitte bestätigen Sie die sofortige Bereitstellung der digitalen Inhalte und den Verlust des Rücktritts- beziehungsweise Widerrufsrechts."
+
+msgid "Please contact each other after purchase to arrange pickup, handover, or shipping."
+msgstr "Bitte nehmt nach dem Kauf miteinander Kontakt auf, um Abholung, Übergabe oder Versand zu vereinbaren."
+
+msgid "Please enter a name and a valid email address."
+msgstr "Bitte gib einen Namen und eine gültige E-Mail-Adresse ein."
+
+msgid "Please enter a valid amount."
+msgstr "Bitte gib einen gültigen Betrag ein."
+
+msgid "Please enter a valid recipient email address."
+msgstr "Bitte gib eine gültige E-Mail-Adresse der beschenkten Person ein."
+
+msgid "Please enter a voucher value of at least %s."
+msgstr "Bitte gib einen Gutscheinwert von mindestens %s ein."
+
+msgid "Please enter an amount of at least %s."
+msgstr "Bitte gib einen Betrag von mindestens %s ein."
+
+msgid "Please enter an amount of no more than %s."
+msgstr "Bitte gib einen Betrag von höchstens %s ein."
+
+msgid "Please enter an amount."
+msgstr "Bitte gib einen Betrag ein."
+
+msgid "Please follow the handover instructions shown for this product."
+msgstr "Bitte beachte die für dieses Produkt angezeigten Hinweise zur Übergabe."
+
+msgid "Please sign in first."
+msgstr "Bitte melden Sie sich zuerst an."
+
+msgid "Please use the classic checkout for this free trial."
+msgstr "Bitte verwenden Sie für diese kostenlose Testphase die klassische Kasse."
+
+msgid "Portrait"
+msgstr "Hochformat"
+
+msgid "Portrait (4:5)"
+msgstr "Hochformat (4:5)"
+
+msgid "Position"
+msgstr "Position"
+
+msgid "Position X (mm)"
+msgstr "Position X (mm)"
+
+msgid "Position Y (mm)"
+msgstr "Position Y (mm)"
+
+msgid "Preisart"
+msgstr "Preisart"
+
+msgid "Prepare category headings"
+msgstr "Kategorie-Zwischenüberschriften vorbereiten"
+
+msgid "Prepare import"
+msgstr "Import vorbereiten"
+
+msgid "Presentation"
+msgstr "Darstellung"
+
+msgid "Presentation PDF"
+msgstr "Vorzeige-PDF"
+
+msgid "Preview"
+msgstr "Vorschau"
+
+msgid "Preview product"
+msgstr "Vorschauprodukt"
+
+msgid "Preview width"
+msgstr "Vorschaubreite"
+
+msgid "Price"
+msgstr "Preis"
+
+msgid "Price change announced"
+msgstr "Preisänderung angekündigt"
+
+msgid "Price display"
+msgstr "Preisdarstellung"
+
+msgid "Price freely selectable"
+msgstr "Preis frei wählbar"
+
+msgid "Price source"
+msgstr "Preisquelle"
+
+msgid "Prices"
+msgstr "Preise"
+
+msgid "Primary color"
+msgstr "Primärfarbe"
+
+msgid "Primary reduced rates of EU countries (review required)"
+msgstr "Primäre ermäßigte Sätze der EU-Länder (Prüfung erforderlich)"
+
+msgid "Print / save as PDF"
+msgstr "Drucken / als PDF speichern"
+
+msgid "Print this voucher or show it on your phone."
+msgstr "Drucke diesen Gutschein aus oder zeige ihn am Mobiltelefon vor."
+
+msgid "Priority"
+msgstr "Priorität"
+
+msgid "Priority: product or variation, then category, then the defaults above."
+msgstr "Priorität: Produkt oder Variante, danach Kategorie und anschließend die oben festgelegten Standardwerte."
+
+msgid "Product"
+msgstr "Produkt"
+
+msgid "Product / Service"
+msgstr "Produkt / Leistung"
+
+msgid "Product SKU"
+msgstr "Artikelnummer"
+
+msgid "Product URL"
+msgstr "Produkt-URL"
+
+msgid "Product added."
+msgstr "Produkt hinzugefügt."
+
+msgid "Product and handover data"
+msgstr "Produkt- und Übergabedaten"
+
+msgid "Product and service table"
+msgstr "Produkt- und Leistungstabelle"
+
+msgid "Product attributes"
+msgstr "Produktattribute"
+
+msgid "Product brand"
+msgstr "Produktmarke"
+
+msgid "Product bundles 2.0"
+msgstr "Produkt-Bundles 2.0"
+
+msgid "Product categories"
+msgstr "Produktkategorien"
+
+msgid "Product category"
+msgstr "Produktkategorie"
+
+msgid "Product could not be added."
+msgstr "Das Produkt konnte nicht hinzugefügt werden."
+
+msgid "Product data"
+msgstr "Produktdaten"
+
+msgid "Product description"
+msgstr "Produktbeschreibung"
+
+msgid "Product field"
+msgstr "Produktfeld"
+
+msgid "Product filters"
+msgstr "Produktfilter"
+
+msgid "Product gallery"
+msgstr "Produktgalerie"
+
+msgid "Product image"
+msgstr "Produktbild"
+
+msgid "Product is unavailable."
+msgstr "Das Produkt ist nicht verfügbar."
+
+msgid "Product name"
+msgstr "Produktname"
+
+msgid "Product news ticker"
+msgstr "Produkt-Neuigkeiten-Ticker"
+
+msgid "Product page"
+msgstr "Produktseite"
+
+msgid "Product price"
+msgstr "Produktpreis"
+
+msgid "Product search"
+msgstr "Produktsuche"
+
+msgid "Product search is disabled."
+msgstr "Die Produktsuche ist deaktiviert."
+
+msgid "Product search is unavailable."
+msgstr "Die Produktsuche ist nicht verfügbar."
+
+msgid "Product selection"
+msgstr "Produktauswahl"
+
+msgid "Product selection and cart"
+msgstr "Produktauswahl und Warenkorb"
+
+msgid "Product stock"
+msgstr "Produktbestand"
+
+msgid "Product tab title"
+msgstr "Titel des Produkt-Tabs"
+
+msgid "Product tabs"
+msgstr "Produkt-Tabs"
+
+msgid "Product title"
+msgstr "Produkttitel"
+
+msgid "Product use"
+msgstr "Produktverwendung"
+
+msgid "Product value"
+msgstr "Produktwert"
+
+msgid "Product value:"
+msgstr "Produktwert:"
+
+msgid "Product-specific assignment"
+msgstr "Produktspezifische Zuordnung"
+
+msgid "Product-specific template"
+msgstr "Produktspezifische Vorlage"
+
+msgid "Production"
+msgstr "Produktion"
+
+msgid "Products"
+msgstr "Produkte"
+
+msgid "Products could not be loaded. Please try again."
+msgstr "Die Produkte konnten nicht geladen werden. Bitte versuchen Sie es erneut."
+
+msgid "Products created after a date"
+msgstr "Produkte, die nach einem Datum angelegt wurden"
+
+msgid "Products from selected brands"
+msgstr "Produkte ausgewählter Marken"
+
+msgid "Products from selected categories"
+msgstr "Produkte aus ausgewählten Kategorien"
+
+msgid "Products to include"
+msgstr "Einzubeziehende Produkte"
+
+msgid "Products with a price of zero are excluded from the normal shop loop and category archives."
+msgstr "Produkte mit einem Preis von null werden aus dem normalen ShopLoop und den Kategoriearchiven ausgeschlossen."
+
+msgid "Produkt"
+msgstr "Produkt"
+
+msgid "Produktfilter speichern"
+msgstr "Produktfilter speichern"
+
+msgid "Project or contract document"
+msgstr "Projekt- oder Vertragsdokument"
+
+msgid "Protected contact data"
+msgstr "Geschützte Kontaktdaten"
+
+msgid "Provide PDF"
+msgstr "PDF bereitstellen"
+
+msgid "Public attribution"
+msgstr "Öffentliche Angabe"
+
+msgid "Public person data"
+msgstr "Öffentliche Personendaten"
+
+msgid "Publish layout"
+msgstr "Layout veröffentlichen"
+
+msgid "Quantity"
+msgstr "Menge"
+
+msgid "Quick Connect"
+msgstr "Quick Connect"
+
+msgid "RRP %1$s · Your price %2$s"
+msgstr "UVP %1$s · Ihr Preis %2$s"
+
+msgid "RRP/UVP and current price"
+msgstr "UVP und aktueller Preis"
+
+msgid "Rating"
+msgstr "Bewertung"
+
+msgid "Reactivate"
+msgstr "Reaktivieren"
+
+msgid "Reactivated products: %d"
+msgstr "Reaktivierte Produkte: %d"
+
+msgid "Read file"
+msgstr "Datei einlesen"
+
+msgid "Read-only inventory and compatibility report"
+msgstr "Schreibgeschützte Bestandsaufnahme und Kompatibilitätsbericht"
+
+msgid "Receivables or clearing account when no payment is transferred"
+msgstr "Forderungs- oder Verrechnungskonto, wenn keine Zahlung übertragen wird"
+
+msgid "Recipient"
+msgstr "Beschenkte Person"
+
+msgid "Recipient details"
+msgstr "Empfängerdaten"
+
+msgid "Recipient email"
+msgstr "E-Mail der beschenkten Person"
+
+msgid "Recipient email (optional)"
+msgstr "E-Mail der beschenkten Person (optional)"
+
+msgid "Recipient name"
+msgstr "Name der beschenkten Person"
+
+msgid "Recommended amount"
+msgstr "Empfohlener Betrag"
+
+msgid "Recommended handover: %s"
+msgstr "Empfohlene Übergabe: %s"
+
+msgid "Recommended retail price"
+msgstr "Unverbindliche Preisempfehlung"
+
+msgid "Rectangle"
+msgstr "Rechteck"
+
+msgid "Recurring subscription"
+msgstr "Wiederkehrendes Abonnement"
+
+msgid "Redeemed"
+msgstr "Eingelöst"
+
+msgid "Reduced rates depend on the product and country. The reference package is an aid only; WooCommerce settings and your legal assessment determine the calculation."
+msgstr "Ermäßigte Sätze hängen vom Produkt und Land ab. Das Referenzpaket ist nur eine Hilfestellung; die WooCommerce-Einstellungen und Ihre rechtliche Beurteilung bestimmen die Berechnung."
+
+msgid "Reference"
+msgstr "Referenz"
+
+msgid "Reference:"
+msgstr "Referenz:"
+
+msgid "Refresh FreeFinance data"
+msgstr "FreeFinance-Daten aktualisieren"
+
+msgid "Refresh the FreeFinance data after the connection is active."
+msgstr "Aktualisieren Sie die FreeFinance-Daten, nachdem die Verbindung aktiviert wurde."
+
+msgid "Regenerate code"
+msgstr "Code neu erzeugen"
+
+msgid "Regular price"
+msgstr "Regulärer Preis"
+
+msgid "Regular price crossed out above"
+msgstr "Regulärer Preis oben durchgestrichen"
+
+msgid "Regular price crossed out below"
+msgstr "Regulärer Preis unten durchgestrichen"
+
+msgid "Regular price crossed out beside sale price"
+msgstr "Regulärer Preis neben dem Aktionspreis durchgestrichen"
+
+msgid "Regular product price"
+msgstr "Regulärer Produktpreis"
+
+msgid "Related products"
+msgstr "Ähnliche Produkte"
+
+msgid "Remove"
+msgstr "Entfernen"
+
+msgid "Remove category rule"
+msgstr "Kategorienregel entfernen"
+
+msgid "Remove image"
+msgstr "Bild entfernen"
+
+msgid "Remove product"
+msgstr "Produkt entfernen"
+
+msgid "Remove tab"
+msgstr "Tab entfernen"
+
+msgid "Renewal failed"
+msgstr "Verlängerung fehlgeschlagen"
+
+msgid "Renewal order created"
+msgstr "Verlängerungsbestellung erstellt"
+
+msgid "Renewal paid"
+msgstr "Verlängerung bezahlt"
+
+msgid "Renewal price"
+msgstr "Verlängerungspreis"
+
+msgid "Renewal price change for %s"
+msgstr "Änderung des Verlängerungspreises für %s"
+
+msgid "Renewal retry scheduled"
+msgstr "Neuer Verlängerungsversuch geplant"
+
+msgid "Renewal retry started"
+msgstr "Neuer Verlängerungsversuch gestartet"
+
+msgid "Renewals in the next 30 days"
+msgstr "Verlängerungen in den nächsten 30 Tagen"
+
+msgid "Replace WooCommerce product search forms automatically"
+msgstr "WooCommerce-Produktsuchfelder automatisch ersetzen"
+
+msgid "Replace country rows in the selected tax class"
+msgstr "Länderzeilen in der ausgewählten Steuerklasse ersetzen"
+
+msgid "Replace image"
+msgstr "Bild ersetzen"
+
+msgid "Replaced by tariff change"
+msgstr "Durch Tarifwechsel ersetzt"
+
+msgid "Request the express consent for immediate digital provision"
+msgstr "Ausdrückliche Zustimmung zur sofortigen digitalen Bereitstellung anfordern"
+
+msgid "Resend"
+msgstr "Erneut senden"
+
+msgid "Reset all filters"
+msgstr "Alle Filter zurücksetzen"
+
+msgid "Restore default"
+msgstr "Standard wiederherstellen"
+
+msgid "Restore last import"
+msgstr "Letzten Import zurücksetzen"
+
+msgid "Restore previous tax rates"
+msgstr "Vorherige Steuersätze wiederherstellen"
+
+msgid "Restore the canonical WooCommerce template hooks."
+msgstr "Die Standardvorlagen von WooCommerce wiederherstellen."
+
+msgid "Result"
+msgstr "Ergebnis"
+
+msgid "Result contents"
+msgstr "Inhalte der Ergebnisse"
+
+msgid "Retry now"
+msgstr "Jetzt erneut versuchen"
+
+msgid "Retry renewal now"
+msgstr "Verlängerung jetzt erneut versuchen"
+
+msgid "Retry scheduled"
+msgstr "Erneuter Versuch geplant"
+
+msgid "Return slip"
+msgstr "Retourenschein"
+
+msgid "Revenue account"
+msgstr "Erlöskonto"
+
+msgid "Revenue accounts and cost centers by category"
+msgstr "Erlöskonten und Kostenstellen nach Kategorie"
+
+msgid "Review assignments and exceptions"
+msgstr "Zuordnungen und Ausnahmen prüfen"
+
+msgid "Review import"
+msgstr "Import prüfen"
+
+msgid "Review payments"
+msgstr "Zahlungen prüfen"
+
+msgid "Right"
+msgstr "Rechts"
+
+msgid "Right margin (mm)"
+msgstr "Rechter Rand (mm)"
+
+msgid "Rounded"
+msgstr "Abgerundet"
+
+msgid "Row %d: a product name is required for new products."
+msgstr "Zeile %d: Neue Produkte benötigen einen Produktnamen."
+
+msgid "Run import"
+msgstr "Import ausführen"
+
+msgid "SKU"
+msgstr "Artikelnummer"
+
+msgid "Safe inventory and dry run"
+msgstr "Sichere Bestandsaufnahme und Testlauf"
+
+msgid "Sale"
+msgstr "Aktion"
+
+msgid "Sale badge"
+msgstr "Kennzeichnung Aktion"
+
+msgid "Sale price"
+msgstr "Aktionspreis"
+
+msgid "Sale price:"
+msgstr "Verkaufspreis:"
+
+msgid "Sales promotion"
+msgstr "Verkaufsförderung"
+
+msgid "Sales tools"
+msgstr "Verkaufswerkzeuge"
+
+msgid "Sam Buyer"
+msgstr "Sam Käufer"
+
+msgid "Save FreeFinance settings"
+msgstr "FreeFinance-Einstellungen speichern"
+
+msgid "Save draft"
+msgstr "Entwurf speichern"
+
+msgid "Save person details"
+msgstr "Personendaten speichern"
+
+msgid "Save product search"
+msgstr "Produktsuche speichern"
+
+msgid "Save sales promotion"
+msgstr "Verkaufsförderung speichern"
+
+msgid "Save search"
+msgstr "Suche speichern"
+
+msgid "Save settings"
+msgstr "Einstellungen speichern"
+
+msgid "Save subscription"
+msgstr "Abonnement speichern"
+
+msgid "Save template"
+msgstr "Vorlage speichern"
+
+msgid "Scan installed systems"
+msgstr "Installierte Systeme prüfen"
+
+msgid "Scheduled changeover with rollback snapshot"
+msgstr "Geplante Umstellung mit Rücksicherungspunkt"
+
+msgid "Scroll product columns independently"
+msgstr "Spalten der Produkteingabe unabhängig scrollen"
+
+msgid "Search"
+msgstr "Suchen"
+
+msgid "Search code, reference or order"
+msgstr "Code, Referenz oder Bestellung suchen"
+
+msgid "Search dynamic fields"
+msgstr "Dynamische Felder durchsuchen"
+
+msgid "Search fields"
+msgstr "Suchfelder"
+
+msgid "Search fields…"
+msgstr "Felder suchen…"
+
+msgid "Search products…"
+msgstr "Produkte suchen …"
+
+msgid "Search saved."
+msgstr "Suche gespeichert."
+
+msgid "Search subscriptions"
+msgstr "Abonnements durchsuchen"
+
+msgid "Searching…"
+msgstr "Suche läuft …"
+
+msgid "Search…"
+msgstr "Suchen …"
+
+msgid "Select FreeFinance tax entry"
+msgstr "FreeFinance-Steuereintrag auswählen"
+
+msgid "Select a ContactPanda person"
+msgstr "ContactPanda-Person auswählen"
+
+msgid "Select a WooCommerce tax class, preview a rate package, and confirm it. PandaWoo is not a separate tax engine and does not classify products."
+msgstr "Wählen Sie eine WooCommerce-Steuerklasse, prüfen Sie ein Satzpaket in der Vorschau und bestätigen Sie es. PandaWoo ist keine eigene Steuerlogik und klassifiziert keine Produkte."
+
+msgid "Select after refreshing FreeFinance data"
+msgstr "Nach Aktualisierung der FreeFinance-Daten auswählen"
+
+msgid "Select an available FreeFinance payment account. Revenue accounts cannot be used for payments."
+msgstr "Bitte ein verfügbares FreeFinance-Zahlungskonto auswählen. Erlöskonten können nicht für Zahlungen verwendet werden."
+
+msgid "Select an element in the preview."
+msgstr "Wählen Sie ein Element in der Vorschau aus."
+
+msgid "Select an element on the page."
+msgstr "Wählen Sie ein Element auf der Seite aus."
+
+msgid "Select at least one field."
+msgstr "Bitte mindestens ein Feld auswählen."
+
+msgid "Select category"
+msgstr "Kategorie auswählen"
+
+msgid "Select color"
+msgstr "Farbe auswählen"
+
+msgid "Select image"
+msgstr "Bild auswählen"
+
+msgid "Select license"
+msgstr "Lizenz auswählen"
+
+msgid "Select licensed product"
+msgstr "Lizenzierbares Produkt auswählen"
+
+msgid "Select product"
+msgstr "Produkt auswählen"
+
+msgid "Select product or variation"
+msgstr "Produkt oder Variante auswählen"
+
+msgid "Select tariff"
+msgstr "Tarif auswählen"
+
+msgid "Select visible"
+msgstr "Sichtbare auswählen"
+
+msgid "Select worksheet"
+msgstr "Tabellenblatt auswählen"
+
+msgid "Selected element"
+msgstr "Ausgewähltes Element"
+
+msgid "Selected image"
+msgstr "Ausgewähltes Bild"
+
+msgid "Selected person"
+msgstr "Ausgewählte Person"
+
+msgid "Selected products"
+msgstr "Ausgewählte Produkte"
+
+msgid "Selecting a person links the product automatically. The person data remains centrally stored in ContactPanda Basic."
+msgstr "Die Auswahl einer Person verknüpft das Produkt automatisch. Die Personendaten bleiben zentral in ContactPanda Basic gespeichert."
+
+msgid "Self-description"
+msgstr "Selbstbeschreibung"
+
+msgid "Self-description tab"
+msgstr "Tab Selbstbeschreibung"
+
+msgid "Send renewal information"
+msgstr "Verlängerungsinformation senden"
+
+msgid "Send the donating person’s email address to the buyer already with the order confirmation. By default it is not shared; the donating person receives the buyer data and makes contact."
+msgstr "Die E-Mail-Adresse der spendenden Person bereits mit der Bestellbestätigung an den Käufer senden. Standardmäßig wird sie nicht weitergegeben; die spendende Person erhält die Käuferdaten und nimmt Kontakt auf."
+
+msgid "Send to FreeFinance"
+msgstr "An FreeFinance übertragen"
+
+msgid "Sender details"
+msgstr "Absenderdaten"
+
+msgid "Sender name"
+msgstr "Name der schenkenden Person"
+
+msgid "Separator color"
+msgstr "Trennlinienfarbe"
+
+msgid "Separator line"
+msgstr "Trennlinie"
+
+msgid "Separator style"
+msgstr "Trennlinienart"
+
+msgid "Separator width (px)"
+msgstr "Trennlinienbreite (px)"
+
+msgid "Service"
+msgstr "Dienstleistung"
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "Settings changed"
+msgstr "Einstellungen geändert"
+
+msgid "Settings saved."
+msgstr "Einstellungen gespeichert."
+
+msgid "Several attribute values are separated by |. Unknown terms are reported before confirmation. Empty cells preserve existing values."
+msgstr "Mehrere Eigenschaftswerte mit | trennen. Unbekannte Begriffe werden vor der Bestätigung angezeigt. Leere Zellen behalten vorhandene Werte bei."
+
+msgid "Several units"
+msgstr "Mehrere Stück"
+
+msgid "Share email early"
+msgstr "E-Mail frühzeitig teilen"
+
+msgid "Shipping"
+msgstr "Versand"
+
+msgid "Shipping address and shipping method"
+msgstr "Versandadresse und Versandart"
+
+msgid "Shipping class"
+msgstr "Versandklasse"
+
+msgid "Shipping method"
+msgstr "Versandart"
+
+msgid "Shipping revenue account"
+msgstr "Erlöskonto für Versand"
+
+msgid "Shop URL"
+msgstr "Shop-URL"
+
+msgid "Shop address"
+msgstr "Shop-Adresse"
+
+msgid "Shop builder"
+msgstr "Shop-Builder"
+
+msgid "Shop email"
+msgstr "Shop-E-Mail"
+
+msgid "Shop loop"
+msgstr "ShopLoop"
+
+msgid "Shop name"
+msgstr "Shop-Name"
+
+msgid "ShopLoop"
+msgstr "ShopLoop"
+
+msgid "Short description"
+msgstr "Kurzbeschreibung"
+
+msgid "Shortcode ID"
+msgstr "Shortcode-ID"
+
+msgid "Show %d products"
+msgstr "%d Produkte anzeigen"
+
+msgid "Show 1 product"
+msgstr "1 Produkt anzeigen"
+
+msgid "Show Apple Pay, Google Pay, PayPal Express, and similar buttons when an installed payment provider supplies them. Disable this option to hide only the express buttons; regular checkout payment methods remain available."
+msgstr "Apple Pay, Google Pay, PayPal Express und ähnliche Schaltflächen anzeigen, wenn ein installierter Zahlungsanbieter sie bereitstellt. Beim Deaktivieren werden nur Schnellzahlungen ausgeblendet; die regulären Zahlungsarten bleiben verfügbar."
+
+msgid "Show SKU"
+msgstr "Artikelnummer anzeigen"
+
+msgid "Show all results"
+msgstr "Alle Ergebnisse anzeigen"
+
+msgid "Show complete image"
+msgstr "Ganzes Bild anzeigen"
+
+msgid "Show express payment buttons"
+msgstr "Schnellzahlungen anzeigen"
+
+msgid "Show featured products first"
+msgstr "Featured Products zuerst anzeigen"
+
+msgid "Show on"
+msgstr "Anzeigen auf"
+
+msgid "Show only the lowest variation price prefixed with “From”."
+msgstr "Nur den niedrigsten Variantenpreis mit vorangestelltem „Ab“ anzeigen."
+
+msgid "Show or hide order summary"
+msgstr "Bestellübersicht ein- oder ausblenden"
+
+msgid "Show preview with example data"
+msgstr "Vorschau mit Beispieldaten anzeigen"
+
+msgid "Show product badges"
+msgstr "Produktkennzeichnungen anzeigen"
+
+msgid "Show products"
+msgstr "Produkte anzeigen"
+
+msgid "Show quantity selector on the product page"
+msgstr "Mengenauswahl auf der Produktseite anzeigen"
+
+msgid "Show related products"
+msgstr "Ähnliche Produkte anzeigen"
+
+msgid "Show saving as amount and percentage"
+msgstr "Ersparnis als Betrag und Prozentwert anzeigen"
+
+msgid "Show stock status"
+msgstr "Lagerstatus anzeigen"
+
+msgid "Show the checkout in expandable sections. Completed sections can be opened again at any time."
+msgstr "Die Kassa in aufklappbaren Bereichen anzeigen. Abgeschlossene Bereiche können jederzeit erneut geöffnet werden."
+
+msgid "Show the lowest and highest variation price in the shop loop."
+msgstr "Den niedrigsten und höchsten Variantenpreis im ShopLoop anzeigen."
+
+msgid "Single-site license"
+msgstr "Einzellizenz"
+
+msgid "Skipped (before start date)"
+msgstr "Übersprungen (vor Startdatum)"
+
+msgid "Small administrator-approved pilot batch"
+msgstr "Kleine, vom Administrator freigegebene Pilotgruppe"
+
+msgid "Snap to grid"
+msgstr "Am Raster ausrichten"
+
+msgid "Software and licenses"
+msgstr "Software und Lizenzen"
+
+msgid "Solid"
+msgstr "Durchgezogen"
+
+msgid "Source"
+msgstr "Quelle"
+
+msgid "Spacer"
+msgstr "Abstand"
+
+msgid "Spender:In"
+msgstr "Spender:In"
+
+msgid "Spender:In:"
+msgstr "Spender:In:"
+
+msgid "Square (1:1)"
+msgstr "Quadratisch (1:1)"
+
+msgid "Squircle"
+msgstr "Squircle"
+
+msgid "Stable ID"
+msgstr "Stabile ID"
+
+msgid "Standard"
+msgstr "Standard"
+
+msgid "Standard filter"
+msgstr "Standardfilter"
+
+msgid "Standard invoice"
+msgstr "Standardrechnung"
+
+msgid "Standard rate"
+msgstr "Standardsatz"
+
+msgid "Standard rates of EU countries"
+msgstr "Standardsätze der EU-Länder"
+
+msgid "Starburst"
+msgstr "Sternform"
+
+msgid "Start"
+msgstr "Beginn"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Step"
+msgstr "Schritt"
+
+msgid "Stock badge"
+msgstr "Kennzeichnung Bestand"
+
+msgid "Stored securely – leave empty to keep"
+msgstr "Sicher gespeichert – zum Beibehalten leer lassen"
+
+msgid "Structure"
+msgstr "Struktur"
+
+msgid "Subject"
+msgstr "Betreff"
+
+msgid "Subscription"
+msgstr "Abonnement"
+
+msgid "Subscription created"
+msgstr "Abonnement erstellt"
+
+msgid "Subscription ended"
+msgstr "Abonnement beendet"
+
+msgid "Subscription history"
+msgstr "Abonnementverlauf"
+
+msgid "Subscription information for %s"
+msgstr "Abonnementinformation für %s"
+
+msgid "Subscription not found."
+msgstr "Abonnement nicht gefunden."
+
+msgid "Subscription settings"
+msgstr "Abonnement-Einstellungen"
+
+msgid "Subscriptions"
+msgstr "Abonnements"
+
+msgid "Subscriptions, software sales, licenses, downloads, documents, and accounting remain connected without duplicating their authoritative data."
+msgstr "Abonnements, Softwareverkäufe, Lizenzen, Downloads, Dokumente und Buchhaltung bleiben verbunden, ohne ihre maßgeblichen Daten doppelt zu speichern."
+
+msgid "Subtotal"
+msgstr "Zwischensumme"
+
+msgid "Suggested amount"
+msgstr "Empfehlung"
+
+msgid "Suggested customer amount"
+msgstr "Empfohlener Kundenbetrag"
+
+msgid "Sum"
+msgstr "Summe"
+
+msgid "Summe"
+msgstr "Summe"
+
+msgid "Synchronization action"
+msgstr "Synchronisierungsaktion"
+
+msgid "Synchronize now"
+msgstr "Jetzt abgleichen"
+
+msgid "System"
+msgstr "System"
+
+msgid "Tab title"
+msgstr "Tab-Titel"
+
+msgid "Tablet"
+msgstr "Tablet"
+
+msgid "Tablet preview"
+msgstr "Tablet-Vorschau"
+
+msgid "Tags"
+msgstr "Tags"
+
+msgid "Target URL"
+msgstr "Ziel-URL"
+
+msgid "Target product or variation"
+msgstr "Zielprodukt oder Variante"
+
+msgid "Tariff"
+msgstr "Tarif"
+
+msgid "Tariff changed"
+msgstr "Tarif geändert"
+
+msgid "Tax"
+msgstr "Steuer"
+
+msgid "Tax and accounting"
+msgstr "Steuer und Buchhaltung"
+
+msgid "Tax rate"
+msgstr "Steuersatz"
+
+msgid "Tax rates are managed by another plugin"
+msgstr "Steuersätze werden von einem anderen Plugin verwaltet"
+
+msgid "Tax rates to import"
+msgstr "Zu importierende Steuersätze"
+
+msgid "Tax treatment"
+msgstr "Steuerbehandlung"
+
+msgid "Taxes"
+msgstr "Steuern"
+
+msgid "Technical user client ID"
+msgstr "Client-ID des technischen Benutzers"
+
+msgid "Technical user client secret"
+msgstr "Client-Secret des technischen Benutzers"
+
+msgid "Teilweise erstattete Bestellung"
+msgstr "Teilweise erstattete Bestellung"
+
+msgid "Template"
+msgstr "Vorlage"
+
+msgid "Template name"
+msgstr "Vorlagenname"
+
+msgid "Templates"
+msgstr "Vorlagen"
+
+msgid "Term"
+msgstr "Laufzeit"
+
+msgid "Test FreeFinance mappings"
+msgstr "FreeFinance-Zuordnungen testen"
+
+msgid "Test connection"
+msgstr "Verbindung testen"
+
+msgid "Testing connection…"
+msgstr "Verbindung wird geprüft …"
+
+msgid "Text"
+msgstr "Text"
+
+msgid "Text color"
+msgstr "Textfarbe"
+
+msgid "Text for Austria"
+msgstr "Text für Österreich"
+
+msgid "Text for Germany"
+msgstr "Text für Deutschland"
+
+msgid "Text for other countries"
+msgstr "Text für andere Länder"
+
+msgid "Thank you for your order #%1$s.\n\nSubscriptions in this order: %2$s\n\n%3$s\n\nThe payment method was stored securely for the first automatic charge. Cancelling during the trial prevents that charge. All displayed prices are gross prices including VAT."
+msgstr "Vielen Dank für deine Bestellung Nr. %1$s.\n\nAbonnements in dieser Bestellung: %2$s\n\n%3$s\n\nDie Zahlungsart wurde für die erste automatische Abbuchung sicher gespeichert. Eine Kündigung während der Testphase verhindert diese Abbuchung. Alle angezeigten Preise sind Bruttopreise inklusive Mehrwertsteuer."
+
+msgid "Thank you for your order #%1$s.\n\nSubscriptions in this order: %2$s\n\nYour subscription starts after the first payment is confirmed. If the order contains licensed software, your license key will be sent in a separate email after payment."
+msgstr "Vielen Dank für Ihre Bestellung Nr. %1$s.\n\nAbonnements in dieser Bestellung: %2$s\n\nIhr Abonnement beginnt, sobald die erste Zahlung bestätigt wurde. Falls die Bestellung lizenzierte Software enthält, erhalten Sie den Lizenzschlüssel nach der Zahlung in einer separaten E-Mail."
+
+msgid "The FreeFinance demo connection works."
+msgstr "Die FreeFinance-Demoverbindung funktioniert."
+
+msgid "The FreeFinance queue was processed."
+msgstr "Die FreeFinance-Warteschlange wurde verarbeitet."
+
+msgid "The FreeFinance transfer was added to the queue."
+msgstr "Die FreeFinance-Übertragung wurde zur Warteschlange hinzugefügt."
+
+msgid "The Hero always uses the product featured image."
+msgstr "Der Hero-Bereich verwendet immer das Beitragsbild des Produkts."
+
+msgid "The PandaWoo Pro license client is unavailable."
+msgstr "Der PandaWoo-Pro-Lizenzdienst ist nicht verfügbar."
+
+msgid "The PandaWoo Pro update could not be downloaded: %s"
+msgstr "Das PandaWoo-Pro-Update konnte nicht heruntergeladen werden: %s"
+
+msgid "The PandaWoo Pro update package could not be verified."
+msgstr "Das PandaWoo-Pro-Updatepaket konnte nicht verifiziert werden."
+
+msgid "The PayPal customer does not match the purchasing account."
+msgstr "Der PayPal-Kunde stimmt nicht mit dem kaufenden Kundenkonto überein."
+
+msgid "The PayPal payment authorization could not be created."
+msgstr "Die PayPal-Zahlungsautorisierung konnte nicht erstellt werden."
+
+msgid "The PayPal payment authorization could not be saved."
+msgstr "Die PayPal-Zahlungsautorisierung konnte nicht gespeichert werden."
+
+msgid "The PayPal payment authorization could not be verified."
+msgstr "Die PayPal-Zahlungsautorisierung konnte nicht geprüft werden."
+
+msgid "The PayPal renewal could not be charged automatically. The customer can complete the renewal online."
+msgstr "Die PayPal-Verlängerung konnte nicht automatisch abgebucht werden. Der Kunde kann die Verlängerung online abschließen."
+
+msgid "The ZIP contains orders, payments, refunds, tax totals and optional customer/product data as UTF-8 CSV. Existing invoice PDFs are included when the active invoice provider exposes them."
+msgstr "Die ZIP-Datei enthält Bestellungen, Zahlungen, Erstattungen, Steuersummen und optional Kunden- und Produktdaten als UTF-8-CSV. Vorhandene Rechnungs-PDFs werden einbezogen, wenn das aktive Rechnungssystem sie bereitstellt."
+
+msgid "The buyer receives the PDF in the order email and customer account. An optional recipient email can be sent immediately or on a chosen date."
+msgstr "Der Käufer erhält das PDF in der Bestell-E-Mail und im Kundenkonto. Eine optionale E-Mail an die beschenkte Person kann sofort oder zu einem gewählten Datum versendet werden."
+
+msgid "The catalog is too large to load completely. No partial assignment list was saved."
+msgstr "Der Katalog konnte wegen seiner Größe nicht vollständig geladen werden. Es wurde keine unvollständige Zuordnungsliste gespeichert."
+
+msgid "The central design and theme color selection is inherited from ContactPanda Basic. PandaWoo uses the same controls and palette."
+msgstr "Die zentrale Gestaltung und Theme-Farbauswahl wird von ContactPanda Basic übernommen. PandaWoo verwendet dieselben Bedienelemente und dieselbe Palette."
+
+msgid "The configured payment account is unavailable. Refresh the payment accounts and review the assignment."
+msgstr "Das eingestellte Zahlungskonto ist nicht verfügbar. Bitte die Zahlungskonten aktualisieren und die Zuordnung prüfen."
+
+msgid "The customer buys and personalises a voucher product through the normal WooCommerce checkout."
+msgstr "Der Kunde kauft und personalisiert ein Gutscheinprodukt über die normale WooCommerce-Kasse."
+
+msgid "The customer must be informed before a renewal price is changed."
+msgstr "Der Kunde muss vor einer Änderung des Verlängerungspreises informiert werden."
+
+msgid "The donating person receives your order contact details and will contact you."
+msgstr "Die spendende Person erhält deine Bestell-Kontaktdaten und wird mit dir Kontakt aufnehmen."
+
+msgid "The duration is configured individually for this product or variation. Trials require the classic checkout and a supported saved Stripe or PayPal payment method for the later automatic charge."
+msgstr "Die Dauer wird für dieses Produkt oder diese Variante individuell festgelegt. Testphasen erfordern die klassische Kasse und eine unterstützte gespeicherte Stripe- oder PayPal-Zahlungsart für die spätere automatische Abbuchung."
+
+msgid "The existing fixed bundle engine remains active for prices, quantities, variations, stock, taxes, subscriptions and licenses. Bundle contents are edited on the WooCommerce product."
+msgstr "Die bestehende Bundle-Funktion bleibt für Preise, Mengen, Varianten, Lagerbestand, Steuern, Abonnements und Lizenzen aktiv. Die Bestandteile werden beim WooCommerce-Produkt bearbeitet."
+
+msgid "The existing invoice link could not be verified in the selected destination."
+msgstr "Die bestehende Rechnungszuordnung konnte im gewählten Ziel nicht geprüft werden."
+
+msgid "The export archive could not be created."
+msgstr "Das Exportarchiv konnte nicht erstellt werden."
+
+msgid "The formatted product description appears here."
+msgstr "Hier erscheint die formatierte Produktbeschreibung."
+
+msgid "The free trial has already been used for this licensee and product. Please choose the regular annual license."
+msgstr "Die kostenlose Testphase wurde für diesen Lizenznehmer und dieses Produkt bereits genutzt. Bitte wählen Sie die reguläre Jahreslizenz."
+
+msgid "The image could not be uploaded."
+msgstr "Das Bild konnte nicht hochgeladen werden."
+
+msgid "The import preview has expired. Please create it again."
+msgstr "Die Importvorschau ist abgelaufen. Bitte erstellen Sie sie erneut."
+
+msgid "The initial subscription order is unavailable."
+msgstr "Die ursprüngliche Abonnementbestellung ist nicht verfügbar."
+
+msgid "The installed PayPal plugin does not provide the required vault interface."
+msgstr "Das installierte PayPal-Plugin stellt die erforderliche Schnittstelle zum sicheren Speichern der Zahlungsart nicht bereit."
+
+msgid "The invoice is before the selected start date and was not transferred."
+msgstr "Die Rechnung liegt vor dem gewählten Startdatum und wurde nicht übertragen."
+
+msgid "The invoice provider has not supplied a verifiable invoice date. Review the document before transfer."
+msgstr "Der Rechnungsanbieter liefert kein verlässlich prüfbares Rechnungsdatum. Bitte das Dokument vor der Übertragung prüfen."
+
+msgid "The invoice provider is selected centrally under PandaWoo settings. Existing documents remain with their original provider."
+msgstr "Der Rechnungsanbieter wird zentral in den PandaWoo-Einstellungen ausgewählt. Bestehende Dokumente bleiben bei ihrem ursprünglichen Anbieter."
+
+msgid "The live layout source is changed only under Settings → Appearance."
+msgstr "Die aktive Layout-Quelle wird nur unter Einstellungen → Darstellung geändert."
+
+msgid "The live migration button is intentionally unavailable until the dry run reports no blocking differences."
+msgstr "Die Live-Migration bleibt bewusst gesperrt, bis der Testlauf keine blockierenden Unterschiede mehr meldet."
+
+msgid "The new amount is used from this date, for example after two years."
+msgstr "Der neue Betrag wird ab diesem Datum verwendet, zum Beispiel nach zwei Jahren."
+
+msgid "The new person was created and selected."
+msgstr "Die neue Person wurde erstellt und ausgewählt."
+
+msgid "The page background applies to the complete document canvas."
+msgstr "Der Seitenhintergrund gilt für die gesamte Dokumentfläche."
+
+msgid "The payment gateway and reusable token must remain valid after changeover."
+msgstr "Zahlungsanbieter und wiederverwendbares Zahlungstoken müssen nach der Umstellung gültig bleiben."
+
+msgid "The payment method is stored securely for the first automatic charge. Cancelling during the trial prevents that charge."
+msgstr "Die Zahlungsart wird für die erste automatische Abbuchung sicher gespeichert. Eine Kündigung während der Testphase verhindert diese Abbuchung."
+
+msgid "The payment requires customer action. The renewal can be paid from the customer account."
+msgstr "Die Zahlung erfordert eine Aktion des Kunden. Die Verlängerung kann im Kundenkonto bezahlt werden."
+
+msgid "The person could not be created."
+msgstr "Die Person konnte nicht erstellt werden."
+
+msgid "The person details could not be saved."
+msgstr "Die Personendaten konnten nicht gespeichert werden."
+
+msgid "The person is created centrally in ContactPanda without marketing consent and selected for this product immediately."
+msgstr "Die Person wird zentral und ohne Marketing-Einwilligung in ContactPanda erstellt und sofort für dieses Produkt ausgewählt."
+
+msgid "The preview content is too long."
+msgstr "Der Vorschauinhalt ist zu lang."
+
+msgid "The preview expired."
+msgstr "Die Vorschau ist abgelaufen."
+
+msgid "The preview inherits the active theme by default. Global shop colors, typography and layout source are managed under Appearance."
+msgstr "Die Vorschau übernimmt standardmäßig das aktive Theme. Globale Shopfarben, Typografie und Layout-Quelle werden unter Darstellung verwaltet."
+
+msgid "The previous WooCommerce tax-rate state was restored."
+msgstr "Der vorherige Stand der WooCommerce-Steuersätze wurde wiederhergestellt."
+
+msgid "The previous transfer has no unambiguous result. Check the FreeFinance transfer log. Automatic retransmission is blocked until this is clarified."
+msgstr "Das Ergebnis der vorherigen Übertragung ist unklar. Bitte das FreeFinance-Protokoll prüfen. Bis zur Klärung bleibt eine automatische erneute Übertragung gesperrt."
+
+msgid "The product status could not be changed."
+msgstr "Der Produktstatus konnte nicht geändert werden."
+
+msgid "The product was transferred to FreeFinance."
+msgstr "Das Produkt wurde an FreeFinance übertragen."
+
+msgid "The protected PandaWoo Pro update is not available for this installation."
+msgstr "Das geschützte PandaWoo-Pro-Update ist für diese Installation nicht verfügbar."
+
+msgid "The renewal item could not be created."
+msgstr "Die Verlängerungsposition konnte nicht erstellt werden."
+
+msgid "The saved payment customer is unavailable."
+msgstr "Der gespeicherte Zahlungskunde ist nicht verfügbar."
+
+msgid "The saved payment method could not be charged. The customer can complete the renewal online."
+msgstr "Die gespeicherte Zahlungsart konnte nicht belastet werden. Der Kunde kann die Verlängerung online abschließen."
+
+msgid "The scan reads existing memberships and subscriptions without changing customer data, renewal dates, payment tokens, orders, or scheduled payments."
+msgstr "Die Prüfung liest bestehende Mitgliedschaften und Abonnements, ohne Kundendaten, Verlängerungstermine, Zahlungstoken, Bestellungen oder geplante Zahlungen zu ändern."
+
+msgid "The selected invoice system remains responsible for invoice numbers, creation, taxes, cancellations, storage, and email attachments."
+msgstr "Das ausgewählte Rechnungssystem bleibt für Rechnungsnummern, Erstellung, Steuern, Stornierungen, Speicherung und E-Mail-Anhänge verantwortlich."
+
+msgid "The selected person could not be loaded."
+msgstr "Die ausgewählte Person konnte nicht geladen werden."
+
+msgid "The selected queue entry was updated."
+msgstr "Der ausgewählte Warteschlangeneintrag wurde aktualisiert."
+
+msgid "The selected tax rates were imported into WooCommerce."
+msgstr "Die ausgewählten Steuersätze wurden in WooCommerce importiert."
+
+msgid "The server requires the ZIP extension for this export."
+msgstr "Für diesen Export benötigt der Server die ZIP-Erweiterung."
+
+msgid "The sevdesk connector is intended for Austrian and German companies. Until the direct module is installed, use the universal accounting export."
+msgstr "Die sevdesk-Anbindung ist für österreichische und deutsche Unternehmen vorgesehen. Bis das Direktmodul installiert ist, verwenden Sie den universellen Buchhaltungsexport."
+
+msgid "The shop layout was published."
+msgstr "Das Shop-Layout wurde veröffentlicht."
+
+msgid "The shop loop always uses one AJAX button without a quantity field. A small counter appears when the product is already in the cart."
+msgstr "Im ShopLoop wird immer ein AJAX-Button ohne Mengenfeld verwendet. Eine kleine Mengenanzeige erscheint, sobald sich das Produkt im Warenkorb befindet."
+
+msgid "The shop-builder draft was saved."
+msgstr "Der Entwurf des Shop-Builders wurde gespeichert."
+
+msgid "The start date must not be after the end date."
+msgstr "Das Startdatum darf nicht nach dem Enddatum liegen."
+
+msgid "The subscription product is no longer available."
+msgstr "Das Abonnementprodukt ist nicht mehr verfügbar."
+
+msgid "The tab is added through the central PandaWoo tab system only when the selected person has visible content."
+msgstr "Der Tab wird über das zentrale PandaWoo-Tab-System nur hinzugefügt, wenn die ausgewählte Person sichtbare Inhalte besitzt."
+
+msgid "The tax-rate import could not be completed."
+msgstr "Der Steuersatzimport konnte nicht abgeschlossen werden."
+
+msgid "The trial duration must be shorter than the billing period."
+msgstr "Die Testdauer muss kürzer als der Abrechnungszeitraum sein."
+
+msgid "The voucher action was completed."
+msgstr "Die Gutscheinaktion wurde abgeschlossen."
+
+msgid "The wording and its version are stored with the order."
+msgstr "Der Wortlaut und seine Version werden mit der Bestellung gespeichert."
+
+msgid "Theme and template colors"
+msgstr "Theme- und Vorlagenfarben"
+
+msgid "Theme layout"
+msgstr "Theme-Layout"
+
+msgid "Thereafter"
+msgstr "Danach"
+
+msgid "These details are used without creating or linking a ContactPanda person."
+msgstr "Diese Angaben werden verwendet, ohne eine ContactPanda-Person anzulegen oder zu verknüpfen."
+
+msgid "These settings are used only for gift voucher templates. Product-specific selection takes priority; otherwise the matching category rule with the smallest priority number is used."
+msgstr "Diese Einstellungen werden nur für Gutscheinvorlagen verwendet. Die produktspezifische Auswahl hat Vorrang; andernfalls gilt die passende Kategorienregel mit der kleinsten Prioritätszahl."
+
+msgid "These tabs are available to every product unless a category or product overrides them."
+msgstr "Diese Tabs gelten für alle Produkte, sofern sie nicht durch eine Kategorie oder ein Produkt überschrieben werden."
+
+msgid "These terms are skipped. Existing assignments are retained if no valid terms remain."
+msgstr "Diese Begriffe werden übersprungen. Vorhandene Zuordnungen bleiben erhalten, wenn keine gültigen Begriffe übrig bleiben."
+
+msgid "These terms will be created after confirmation."
+msgstr "Diese Begriffe werden nach der Bestätigung angelegt."
+
+msgid "This bundle does not contain any products."
+msgstr "Dieses Bundle enthält keine Produkte."
+
+msgid "This email is sent once after payment. Click a placeholder to insert it at the cursor position, or drag it into the formatted text."
+msgstr "Diese E-Mail wird nach der Zahlung einmal versendet. Klicke auf einen Platzhalter, um ihn an der Cursorposition einzufügen, oder ziehe ihn in den formatierten Text."
+
+msgid "This invoice belongs to a different FreeFinance destination. Review the existing link."
+msgstr "Diese Rechnung gehört zu einem anderen FreeFinance-Mandanten oder einer anderen Umgebung. Bitte die bestehende Zuordnung prüfen."
+
+msgid "This invoice is already being transferred."
+msgstr "Diese Rechnung wird bereits übertragen."
+
+msgid "This order is already linked to a FreeFinance invoice."
+msgstr "Diese Bestellung ist bereits mit einer FreeFinance-Rechnung verknüpft."
+
+msgid "This subscription is not available for your account."
+msgstr "Dieses Abonnement ist für Ihr Konto nicht verfügbar."
+
+msgid "This subscription is not waiting for payment."
+msgstr "Dieses Abonnement wartet nicht auf eine Zahlung."
+
+msgid "This text is used automatically unless a product defines its own handover instructions."
+msgstr "Dieser Text wird automatisch verwendet, sofern beim Produkt keine eigenen Übergabehinweise festgelegt sind."
+
+msgid "This trial requires a supported Stripe or PayPal payment method that can be saved for the later automatic charge."
+msgstr "Diese Testphase erfordert eine unterstützte Stripe- oder PayPal-Zahlungsart, die für die spätere automatische Abbuchung gespeichert werden kann."
+
+msgid "This voucher download link is invalid."
+msgstr "Dieser Gutschein-Downloadlink ist ungültig."
+
+msgid "Time"
+msgstr "Zeit"
+
+msgid "Title"
+msgstr "Titel"
+
+msgid "To"
+msgstr "Bis"
+
+msgid "Top"
+msgstr "Oben"
+
+msgid "Top left"
+msgstr "Oben links"
+
+msgid "Top margin (mm)"
+msgstr "Oberer Rand (mm)"
+
+msgid "Top right"
+msgstr "Oben rechts"
+
+msgid "Total"
+msgstr "Gesamt"
+
+msgid "Totals"
+msgstr "Summen"
+
+msgid "Transfer confirmed payments"
+msgstr "Bestätigte Zahlungen übertragen"
+
+msgid "Transfer invoices from"
+msgstr "Rechnungen übertragen ab"
+
+msgid "Transfer log"
+msgstr "Übertragungsprotokoll"
+
+msgid "Transfer mode"
+msgstr "Übertragungsmodus"
+
+msgid "Transfer order at status"
+msgstr "Bestellung bei diesem Status übertragen"
+
+msgid "Transfer product data with field mapping and a preview before import."
+msgstr "Produktdaten mit Feldzuordnung und einer Vorschau vor der Übernahme übertragen."
+
+msgid "Transfer sale prices when active"
+msgstr "Aktionspreise übertragen, wenn sie aktiv sind"
+
+msgid "Transfer selected products now"
+msgstr "Ausgewählte Produkte jetzt übertragen"
+
+msgid "Transferred"
+msgstr "Übertragen"
+
+msgid "Transferring"
+msgstr "Wird übertragen"
+
+msgid "Trial duration in days"
+msgstr "Testdauer in Tagen"
+
+msgid "Type"
+msgstr "Typ"
+
+msgid "URL parameter"
+msgstr "URL-Parameter"
+
+msgid "Ungültiger Wunschbetrag."
+msgstr "Ungültiger Wunschbetrag."
+
+msgid "Unit price"
+msgstr "Einzelpreis"
+
+msgid "Universal accounting export"
+msgstr "Universeller Buchhaltungsexport"
+
+msgid "Unknown attribute terms"
+msgstr "Unbekannte Eigenschaftswerte"
+
+msgid "Until"
+msgstr "Bis"
+
+msgid "Up-sells"
+msgstr "Up-Sells"
+
+msgid "Update mapped, non-empty values"
+msgstr "Zugeordnete, nicht leere Werte aktualisieren"
+
+msgid "Update products already linked to FreeFinance"
+msgstr "Bereits mit FreeFinance verknüpfte Produkte aktualisieren"
+
+msgid "Upload a file. Its columns are read before you assign fields. Nothing is saved until the preview is confirmed."
+msgstr "Datei hochladen und die eingelesenen Spalten den Zielfeldern zuordnen. Daten werden erst nach Bestätigung der Vorschau übernommen."
+
+msgid "Upload the final invoice PDF to FreeFinance and link it to the invoice"
+msgstr "Endgültiges Rechnungs-PDF zu FreeFinance hochladen und mit der Rechnung verknüpfen"
+
+msgid "Uploading image…"
+msgstr "Bild wird hochgeladen …"
+
+msgid "Use a PandaWoo document template"
+msgstr "Eine PandaWoo-Dokumentvorlage verwenden"
+
+msgid "Use a clear two-column cart with product controls and an order summary."
+msgstr "Einen übersichtlichen zweispaltigen Warenkorb mit Produktsteuerung und Bestellübersicht verwenden."
+
+msgid "Use a legally reviewed translation for the countries you sell to."
+msgstr "Verwenden Sie für Ihre Verkaufsländer eine rechtlich geprüfte Übersetzung."
+
+msgid "Use an individual renewal price"
+msgstr "Einen individuellen Verlängerungspreis verwenden"
+
+msgid "Use as default for this document type"
+msgstr "Als Standard für diese Dokumentart verwenden"
+
+msgid "Use category or default"
+msgstr "Kategorie oder Standardwert verwenden"
+
+msgid "Use category or default template"
+msgstr "Kategorie- oder Standardvorlage verwenden"
+
+msgid "Use default revenue account"
+msgstr "Standard-Erlöskonto verwenden"
+
+msgid "Use image"
+msgstr "Bild verwenden"
+
+msgid "Use individual instructions for this product."
+msgstr "Für dieses Produkt individuelle Hinweise verwenden."
+
+msgid "Use logo"
+msgstr "Logo verwenden"
+
+msgid "Use the bundle product price"
+msgstr "Preis des Bundle-Produkts verwenden"
+
+msgid "Use the classic WooCommerce checkout logic with a modern two-column ContactPanda presentation."
+msgstr "Die klassische WooCommerce-Kassalogik mit einer modernen zweispaltigen ContactPanda-Darstellung verwenden."
+
+msgid "Use the clear PandaWoo shop and account design."
+msgstr "Das übersichtliche PandaWoo-Design für Shop und Kundenkonto verwenden."
+
+msgid "Use the current product price"
+msgstr "Aktuellen Produktpreis verwenden"
+
+msgid "Use the provider template"
+msgstr "Vorlage des Anbieters verwenden"
+
+msgid "Use the published layout from the PandaWoo Shop builder."
+msgstr "Das veröffentlichte Layout aus dem PandaWoo Shop-Builder verwenden."
+
+msgid "Use the shortcode [pandawoo_product_search] anywhere. The form remains a normal WooCommerce product search when JavaScript is unavailable."
+msgstr "Verwenden Sie den Shortcode [pandawoo_product_search] an einer beliebigen Stelle. Ohne JavaScript bleibt das Formular eine normale WooCommerce-Produktsuche."
+
+msgid "Use the tax-rate import and legal settings of that plugin. WooCommerce remains authoritative for the actual calculation."
+msgstr "Verwenden Sie den Steuersatzimport und die rechtlichen Einstellungen dieses Plugins. WooCommerce bleibt für die tatsächliche Berechnung maßgeblich."
+
+msgid "Use these fields in PandaWoo editors, document templates, and shortcode-compatible WordPress content."
+msgstr "Diese Felder können in PandaWoo-Editoren, Dokumentvorlagen und WordPress-Inhalten mit Shortcode-Unterstützung verwendet werden."
+
+msgid "Use this handover for accounting systems without a direct PandaWoo connector. It does not submit tax returns and does not change orders."
+msgstr "Verwenden Sie diese Übergabe für Buchhaltungssysteme ohne direkte PandaWoo-Anbindung. Sie übermittelt keine Steuererklärungen und verändert keine Bestellungen."
+
+msgid "Used as a fixed value or as the minimum customer-entered amount."
+msgstr "Wird als fester Wert oder als Mindestwert für die Kundeneingabe verwendet."
+
+msgid "Used for every renewal when the individual price option is selected."
+msgstr "Wird für jede Verlängerung verwendet, wenn die individuelle Preisoption ausgewählt ist."
+
+msgid "Used for the sale notification and never displayed publicly."
+msgstr "Wird für die Verkaufsbenachrichtigung verwendet und niemals öffentlich angezeigt."
+
+msgid "Used only when orders without consent are allowed."
+msgstr "Wird nur verwendet, wenn Bestellungen ohne Zustimmung zulässig sind."
+
+msgid "User"
+msgstr "Benutzer"
+
+msgid "User roles"
+msgstr "Benutzerrollen"
+
+msgid "Uses the invoice date supplied by the invoice provider, not the order date. An unavailable invoice date requires review. Existing transfer links remain protected."
+msgstr "Maßgeblich ist das Rechnungsdatum des Rechnungsanbieters, nicht das Bestelldatum. Fehlt ein verlässliches Rechnungsdatum, ist eine Prüfung erforderlich. Bestehende Übertragungszuordnungen bleiben geschützt."
+
+msgid "VAT"
+msgstr "MwSt."
+
+msgid "Valid from"
+msgstr "Gültig ab"
+
+msgid "Valid until"
+msgstr "Gültig bis"
+
+msgid "Valid until:"
+msgstr "Gültig bis:"
+
+msgid "Validity after issue (days)"
+msgstr "Gültigkeit ab Ausstellung (Tage)"
+
+msgid "Value"
+msgstr "Wert"
+
+msgid "Value:"
+msgstr "Wert:"
+
+msgid "Variable product price display"
+msgstr "Preisanzeige für variable Produkte"
+
+msgid "Variations"
+msgstr "Varianten"
+
+msgid "Vertical"
+msgstr "Vertikal"
+
+msgid "Vertical focal point (%)"
+msgstr "Vertikaler Bildfokus (%)"
+
+msgid "View / Edit"
+msgstr "Ansehen / Bearbeiten"
+
+msgid "Views: %d"
+msgstr "Anzeigen: %d"
+
+msgid "Visibility"
+msgstr "Sichtbarkeit"
+
+msgid "Visible columns"
+msgstr "Sichtbare Spalten"
+
+msgid "Visible total rows"
+msgstr "Sichtbare Summenzeilen"
+
+msgid "Visuellen E-Mail-Designer öffnen"
+msgstr "Visuellen E-Mail-Designer öffnen"
+
+msgid "Vorschau mit WooCommerce-Bestellung"
+msgstr "Vorschau mit WooCommerce-Bestellung"
+
+msgid "Vorschauen versenden keine E-Mails und verändern keine Bestellung. Erst „PandaWoo-Gestaltung aktivieren“ und Speichern schalten die Gestaltung für die ausgewählten E-Mail-Arten ein. Vorhandene Kadence- und Theme-Einstellungen bleiben erhalten."
+msgstr "Vorschauen versenden keine E-Mails und verändern keine Bestellung. Erst „PandaWoo-Gestaltung aktivieren“ und Speichern schalten die Gestaltung für die ausgewählten E-Mail-Arten ein. Vorhandene Kadence- und Theme-Einstellungen bleiben erhalten."
+
+msgid "Voucher"
+msgstr "Gutschein"
+
+msgid "Voucher amount"
+msgstr "Gutscheinbetrag"
+
+msgid "Voucher code"
+msgstr "Gutscheincode"
+
+msgid "Voucher code:"
+msgstr "Gutscheincode:"
+
+msgid "Voucher expiry date"
+msgstr "Ablaufdatum des Gutscheins"
+
+msgid "Voucher message"
+msgstr "Gutscheinnachricht"
+
+msgid "Voucher recipient"
+msgstr "Beschenkte Person"
+
+msgid "Voucher reference"
+msgstr "Gutscheinreferenz"
+
+msgid "Voucher sender"
+msgstr "Schenkende Person"
+
+msgid "Voucher settings saved."
+msgstr "Gutscheineinstellungen gespeichert."
+
+msgid "Voucher type"
+msgstr "Gutscheinart"
+
+msgid "Voucher value"
+msgstr "Gutscheinwert"
+
+msgid "Waiting"
+msgstr "Wartend"
+
+msgid "Waiting for transfer"
+msgstr "Wartet auf Übertragung"
+
+msgid "Website"
+msgstr "Webseite"
+
+msgid "Website / URL"
+msgstr "Webseite / URL"
+
+msgid "Weekly"
+msgstr "Wöchentlich"
+
+msgid "Weight"
+msgstr "Gewicht"
+
+msgid "Weitere Codes zur manuellen Zuordnung"
+msgstr "Weitere Codes zur manuellen Zuordnung"
+
+msgid "Width"
+msgstr "Breite"
+
+msgid "Width (mm)"
+msgstr "Breite (mm)"
+
+msgid "Will be added"
+msgstr "Wird ergänzt"
+
+msgid "Will be replaced"
+msgstr "Wird ersetzt"
+
+msgid "With German Market, only the visual invoice-content template is replaced. German Market continues to own numbering and the complete invoice workflow."
+msgstr "Bei German Market wird nur die visuelle Vorlage des Rechnungsinhalts ersetzt. German Market behält Nummerierung und den vollständigen Rechnungsablauf."
+
+msgid "With the parent product"
+msgstr "Beim Hauptprodukt zusammenfassen"
+
+msgid "Without consent"
+msgstr "Ohne Zustimmung"
+
+msgid "Without customer record"
+msgstr "Ohne Kundenstammsatz"
+
+msgid "Without this request, the download becomes available after %d days."
+msgstr "Ohne diese Erklärung wird der Download nach %d Tagen verfügbar."
+
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+msgid "WooCommerce attribute"
+msgstr "WooCommerce-Attribut"
+
+msgid "WooCommerce continues to control the cart, prices, taxes, shipping, validation, payment methods, orders, and sessions. PandaWoo Pro only provides the optional presentation and navigation."
+msgstr "WooCommerce steuert weiterhin Warenkorb, Preise, Steuern, Versand, Prüfung, Zahlungsarten, Bestellungen und Sitzungen. PandaWoo Pro stellt nur die optionale Darstellung und Navigation bereit."
+
+msgid "WooCommerce creates the customer account only when the guest explicitly selects the account option."
+msgstr "WooCommerce erstellt das Kundenkonto nur, wenn der Gast die Kontooption ausdrücklich auswählt."
+
+msgid "WooCommerce email design"
+msgstr "WooCommerce-E-Mail-Design"
+
+msgid "WooCommerce invoice %s"
+msgstr "WooCommerce-Rechnung %s"
+
+msgid "WooCommerce order #%s"
+msgstr "WooCommerce-Bestellung Nr. %s"
+
+msgid "WooCommerce orders and the selected payment gateway remain authoritative. Cancellation always takes effect at the end of the paid period."
+msgstr "WooCommerce-Bestellungen und das ausgewählte Zahlungs-Gateway bleiben maßgeblich. Eine Kündigung wird immer zum Ende der bezahlten Periode wirksam."
+
+msgid "WooCommerce payment for order #%s"
+msgstr "WooCommerce-Zahlung für Bestellung Nr. %s"
+
+msgid "WooCommerce payment method"
+msgstr "WooCommerce-Zahlungsart"
+
+msgid "WooCommerce product price"
+msgstr "WooCommerce-Produktpreis"
+
+msgid "WooCommerce remains authoritative for price, tax, stock, shipping, variations, linked products, checkout, payment, and orders. PandaWoo settings are grouped by purpose in the tabs on the left."
+msgstr "WooCommerce bleibt für Preis, Steuer, Bestand, Versand, Varianten, verknüpfte Produkte, Kassa, Zahlung und Bestellungen maßgeblich. Die PandaWoo-Einstellungen sind nach Zweck in den Reitern links gegliedert."
+
+msgid "WooCommerce remains authoritative for the product tax. The legal classification as a single-purpose or multi-purpose voucher must be decided for the individual offer and accounting setup."
+msgstr "WooCommerce bleibt für die Produktsteuer maßgeblich. Die rechtliche Einstufung als Einzweck- oder Mehrzweckgutschein muss für das jeweilige Angebot und die Buchhaltung entschieden werden."
+
+msgid "WooCommerce remains the authoritative source for products, orders, taxes, payments, and customers."
+msgstr "WooCommerce bleibt die maßgebliche Quelle für Produkte, Bestellungen, Steuern, Zahlungen und Kunden."
+
+msgid "WooCommerce standard"
+msgstr "WooCommerce-Standard"
+
+msgid "WooCommerce standard cart"
+msgstr "WooCommerce-Standardwarenkorb"
+
+msgid "WooCommerce standard checkout"
+msgstr "WooCommerce-Standardkassa"
+
+msgid "WooCommerce tax class"
+msgstr "WooCommerce-Steuerklasse"
+
+msgid "WooCommerce tax rate"
+msgstr "WooCommerce-Steuersatz"
+
+msgid "WooCommerce-E-Mail-Designer"
+msgstr "WooCommerce-E-Mail-Designer"
+
+msgid "WordPress shortcode"
+msgstr "WordPress-Shortcode"
+
+msgid "Workflow"
+msgstr "Ablauf"
+
+msgid "Worksheet"
+msgstr "Tabellenblatt"
+
+msgid "Wunschpreis"
+msgstr "Wunschpreis"
+
+msgid "Yearly"
+msgstr "Jährlich"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "You are not allowed to access this page."
+msgstr "Sie sind nicht berechtigt, diese Seite aufzurufen."
+
+msgid "You are not allowed to create people in ContactPanda."
+msgstr "Du bist nicht berechtigt, Personen in ContactPanda zu erstellen."
+
+msgid "You are not allowed to edit contacts."
+msgstr "Du bist nicht berechtigt, Kontakte zu bearbeiten."
+
+msgid "You are not allowed to manage these settings."
+msgstr "Du bist nicht berechtigt, diese Einstellungen zu verwalten."
+
+msgid "You are not allowed to search contacts."
+msgstr "Du bist nicht berechtigt, Kontakte zu durchsuchen."
+
+msgid "You are not allowed to view contacts."
+msgstr "Du bist nicht berechtigt, Kontakte anzuzeigen."
+
+msgid "You do not have permission to change subscriptions."
+msgstr "Sie haben keine Berechtigung, Abonnements zu ändern."
+
+msgid "You do not have permission to edit this layout."
+msgstr "Sie haben keine Berechtigung, dieses Layout zu bearbeiten."
+
+msgid "You do not have permission to view this page."
+msgstr "Sie haben keine Berechtigung, diese Seite anzuzeigen."
+
+msgid "You do not have permission."
+msgstr "Sie haben keine Berechtigung."
+
+msgid "You save"
+msgstr "Sie sparen"
+
+msgid "You save %1$s (%2$d%%)"
+msgstr "Sie sparen %1$s (%2$d%%)"
+
+msgid "Your amount"
+msgstr "Dein Betrag"
+
+msgid "Your donated product <strong>{{ product.name }}</strong> was sold."
+msgstr "Dein gespendetes Produkt <strong>{{ product.name }}</strong> wurde verkauft."
+
+msgid "Your donation was sold — order {{ order.number }}"
+msgstr "Deine Spende wurde verkauft – Bestellung {{ order.number }}"
+
+msgid "Your gift voucher"
+msgstr "Dein Gutschein"
+
+msgid "Your gift vouchers"
+msgstr "Deine Gutscheine"
+
+msgid "Zero means no automatic expiry."
+msgstr "Null bedeutet kein automatisches Ablaufdatum."
+
+msgid "Zoom in"
+msgstr "Vergrößern"
+
+msgid "Zoom out"
+msgstr "Verkleinern"
+
+msgid "Zurück zu WooCommerce-E-Mails"
+msgstr "Zurück zu WooCommerce-E-Mails"
+
+msgid "annually"
+msgstr "jährlich"
+
+msgid "elements"
+msgstr "Elemente"
+
+msgid "every %1$d %2$s"
+msgstr "alle %1$d %2$s"
+
+msgid "incl. VAT"
+msgstr "inkl. MwSt."
+
+msgid "month"
+msgstr "Monat"
+
+msgid "of"
+msgstr "von"
+
+msgid "products"
+msgstr "Produkte"
+
+msgid "required"
+msgstr "erforderlich"
+
+msgid "selected"
+msgstr "ausgewählt"
+
+msgid "sevdesk"
+msgstr "sevdesk"
+
+msgid "sevdesk is not offered as a country-specific destination for this company country."
+msgstr "sevdesk wird für dieses Unternehmensland nicht als länderspezifisches Ziel angeboten."
+
+msgid "sevdesk is the relevant direct destination. EU VAT remains a separate WooCommerce responsibility."
+msgstr "sevdesk ist das relevante direkte Ziel. Die EU-Mehrwertsteuer bleibt eine eigenständige WooCommerce-Aufgabe."
+
+msgid "the active Name Your Price plugin"
+msgstr "das aktive Wunschpreis-Plugin"
+
+msgid "year"
+msgstr "Jahr"
+
+msgid "Überweisung"
+msgstr "Überweisung"
+
+msgid "Order import and export"
+msgstr "Bestellimport und -export"
+
+msgid "Product import and export"
+msgstr "Produktimport und -export"
+
+msgid "An active PandaWoo Pro license is required."
+msgstr "Eine aktive PandaWoo-Pro-Lizenz ist erforderlich."
+
+msgid "An active PandaWoo Flow license is required."
+msgstr "Eine aktive PandaWoo-Flow-Lizenz ist erforderlich."
+
+msgid "The current license does not allow imports."
+msgstr "Die aktuelle Lizenz erlaubt keinen Import."
+
+msgid "Export order references, line items and totals for a date range. Customer details are omitted."
+msgstr "Bestellreferenzen, Positionen und Summen für einen Zeitraum exportieren. Kundendaten bleiben beim Shop."
+
+msgid "Download CSV"
+msgstr "CSV herunterladen"
+
+msgid "Created: %1$d. Skipped: %2$d. Failed: %3$d."
+msgstr "Erstellt: %1$d. Übersprungen: %2$d. Fehlgeschlagen: %3$d."
+
+msgid "The preview expired. Upload the CSV again."
+msgstr "Die Vorschau ist abgelaufen. Lade die CSV-Datei erneut hoch."
+
+msgid "Import creates new unpaid guest orders from existing product SKUs. The CSV requires one row per item and up to 1000 rows."
+msgstr "Der Import legt neue unbezahlte Gastbestellungen anhand vorhandener Artikelnummern an. Die CSV-Datei enthält eine Zeile pro Position und höchstens 1.000 Zeilen."
+
+msgid "Line totals are net totals. Billing details, taxes, shipping, refunds and payment status are not imported."
+msgstr "Die Positionssummen sind Nettobeträge. Der Import übernimmt ausschließlich die Positionen und ihre Beträge."
+
+msgid "CSV file"
+msgstr "CSV-Datei"
+
+msgid "Preview import"
+msgstr "Importvorschau öffnen"
+
+msgid "Create the orders shown above as unpaid orders."
+msgstr "Die oben gezeigten Bestellungen als unbezahlte Gastbestellungen anlegen."
+
+msgid "Confirm import"
+msgstr "Import bestätigen"
+
+msgid "Choose another file"
+msgstr "Andere Datei auswählen"
+
+msgid "Upload a CSV file up to 1 MB."
+msgstr "Lade eine CSV-Datei mit maximal 1 MB hoch."
+
+msgid "The file could not be opened."
+msgstr "Die Datei konnte nicht geöffnet werden."
+
+msgid "The CSV headers are invalid. Use the five required columns."
+msgstr "Die Kopfzeile ist ungültig. Verwende die fünf Pflichtspalten."
+
+msgid "The CSV exceeds 1000 data rows."
+msgstr "Die CSV-Datei enthält mehr als 1.000 Datenzeilen."
+
+msgid "The CSV contains no order items."
+msgstr "Die CSV-Datei enthält keine Bestellpositionen."
+
+msgid "CSV line %d has an invalid value, an unknown or unsupported SKU, or inconsistent currency."
+msgstr "CSV-Zeile %d enthält einen ungültigen Wert, eine unbekannte oder nicht unterstützte Artikelnummer oder eine abweichende Währung."
+
+msgid "Choose a valid date range."
+msgstr "Wähle einen gültigen Zeitraum."
+
+msgid "PandaWoo cart"
+msgstr "PandaWoo-Warenkorb"
+
+msgid "PandaWoo checkout"
+msgstr "PandaWoo-Kassa"
+
+msgid "PandaWoo checkout flow"
+msgstr "Ablauf der PandaWoo-Kassa"
+
+msgid "PandaWoo takes over the cart layout and uses WooCommerce for products, shipping and totals."
+msgstr "PandaWoo übernimmt die Warenkorb-Darstellung. WooCommerce verwaltet Produkte, Versand und Summen."
+
+msgid "PandaWoo takes over the checkout layout. WooCommerce and the enabled payment methods process the order."
+msgstr "PandaWoo übernimmt die Darstellung der Kassa. WooCommerce und die aktiven Zahlungsarten wickeln die Bestellung ab."
+
+msgid "WooCommerce continues to control the cart, prices, taxes, shipping, validation, payment methods, orders, and sessions. PandaWoo provides the selected cart and checkout layouts."
+msgstr "WooCommerce verwaltet Warenkorb, Preise, Steuern, Versand, Prüfung, Zahlungsarten, Bestellungen und Sitzungen. PandaWoo stellt die gewählte Darstellung bereit."

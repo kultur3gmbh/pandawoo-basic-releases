@@ -1,0 +1,8 @@
+{
+  "slug": "pandawoo-basic",
+  "version": "0.5.2",
+  "requires": "6.5",
+  "requires_php": "7.4",
+  "tested": "7.1",
+  "sha256": "566ca5b0312e466a18df3034e3154b5bb3ec1013040abc4da96bd32e88f7d37f"
+}

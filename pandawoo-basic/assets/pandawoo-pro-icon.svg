@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">PandaWoo Pro</title>
+  <rect width="256" height="256" rx="48" fill="#ffcf22"/>
+  <circle cx="78" cy="78" r="42" fill="#171717"/>
+  <circle cx="178" cy="78" r="42" fill="#171717"/>
+  <circle cx="128" cy="130" r="88" fill="#fff" stroke="#171717" stroke-width="12"/>
+  <ellipse cx="91" cy="120" rx="24" ry="31" fill="#171717"/>
+  <ellipse cx="165" cy="120" rx="24" ry="31" fill="#171717"/>
+  <circle cx="94" cy="116" r="7" fill="#fff"/>
+  <circle cx="162" cy="116" r="7" fill="#fff"/>
+  <path d="M116 151h24l-12 13z" fill="#171717"/>
+  <path d="M104 169c13 15 35 15 48 0" fill="none" stroke="#171717" stroke-width="8" stroke-linecap="round"/>
+  <path d="M65 196h126l-12 36H77z" fill="#171717"/>
+  <text x="128" y="221" fill="#ffcf22" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700">WOO</text>
+</svg>

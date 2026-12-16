@@ -1,0 +1,23 @@
+.pandawoo-basic-settings { margin-inline-end: 20px; }
+.pandawoo-basic-card {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	margin-block: 1rem;
+	padding: clamp(1rem, 2vw, 1.5rem);
+}
+.pandawoo-basic-card h2 { margin-block-start: 0; }
+.pandawoo-basic-card fieldset { margin-block: 1rem 0; }
+.pandawoo-basic-card legend { font-weight: 600; margin-block-end: .5rem; }
+.pandawoo-basic-setting-grid {
+	display: grid;
+	gap: 1rem;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+	margin-block-start: 1rem;
+}
+.pandawoo-basic-setting-grid > label > span { display: block; margin-block-end: .35rem; }
+.pandawoo-basic-setting-grid :is(input:not([type=checkbox]), select) { width: 100%; max-width: none; }
+.pandawoo-basic-checks { display: flex; flex-wrap: wrap; gap: .7rem 1.25rem; }
+.pwb-switch-setting { display: inline-flex; gap: .55rem; align-items: center; }
+.pwb-switch-setting [hidden] { display: none; }
+.pandawoo-basic-settings [hidden] { display: none !important; }

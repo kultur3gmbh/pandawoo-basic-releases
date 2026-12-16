@@ -1,0 +1,34 @@
+.pwb-search-editor {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(18rem, 26rem);
+	gap: 1rem;
+	align-items: start;
+	margin-top: 1rem;
+}
+.pwb-preview-card {
+	min-width: 0;
+	padding: 1rem;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	background: #fff;
+}
+.pwb-preview-card > h2 { margin-top: 0; }
+.pwb-search-controls { min-width: 0; }
+.pwb-search-controls .panda-editor-tabs > button { padding-inline: .5rem; }
+.pwb-search-controls [data-panda-editor-panel] { margin-top: .5rem; }
+.pwb-search-controls .pandawoo-basic-setting-grid { grid-template-columns: minmax(0, 1fr); }
+.pwb-search-controls code { overflow-wrap: anywhere; }
+.pwb-palette-filter, .pwb-preview-filter-tools { display: flex; align-items: center; gap: .35rem; }
+.pwb-preview-filter-tools { justify-content: flex-end; margin-bottom: .3rem; }
+.pwb-preview-filter-tools .button { min-height: 24px; line-height: 22px; padding: 0 .45rem; }
+.pwb-search-editor [data-pwb-drag] { cursor: grab; touch-action: none; }
+.pwb-search-editor [data-pwb-drag]:active { cursor: grabbing; }
+.pwb-preview-filter { min-width: 0; }
+.pwb-preview-filter [data-preview-filter-view] { min-width: 0; }
+.pwb-drop-before { box-shadow: -3px 0 #5c5c5c; }
+.pwb-drop-after { box-shadow: 3px 0 #5c5c5c; }
+.pwb-drop-area { outline: 2px dashed #5c5c5c; outline-offset: 3px; }
+
+@media (max-width: 1060px) {
+	.pwb-search-editor { grid-template-columns: minmax(0, 1fr); }
+}
