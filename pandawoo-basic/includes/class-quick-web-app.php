@@ -198,7 +198,7 @@ final class Quick_Web_App {
 		}
 		$config = array( 'endpoints' => $endpoints, 'deviceNonce' => $session['csrf'], 'serviceWorkerUrl' => self::action_url( self::WORKER ), 'serviceWorkerScope' => self::scope(),
 			'currency' => html_entity_decode( get_woocommerce_currency_symbol(), ENT_QUOTES, 'UTF-8' ), 'i18n' => require __DIR__ . '/web-app-text.php' );
-		echo '<script>window.PANDAWOO_QUICK=' . wp_json_encode( $config, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT ) . ';</script><script src="' . esc_url( self::asset( 'app.js' ) ) . '" defer></script></body></html>';
+		echo '<script>window.PANDAWOO_QUICK=' . wp_json_encode( $config, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT ) . ';</script><script src="' . esc_url( self::asset( 'panda-rich-text.js' ) ) . '" defer></script><script src="' . esc_url( self::asset( 'app.js' ) ) . '" defer></script></body></html>';
 		exit;
 	}
 

@@ -1,7 +1,10 @@
 === PandaWoo Basic ===
-Stable tag: 0.5.2
+Stable tag: 0.5.3
 
 == Changelog ==
+
+= 0.5.3 – 2026-12-17 =
+* Zentraler Texteditor für PandaWoo und mobile Produktbeschreibungen mit HTML-Ansicht, kompakten Werkzeugen und geschützten Platzhaltern.
 
 = 0.5.2 – 2026-12-16 =
 * PandaWoo controls navigation in its Avada checkout and provides shared rich text controls for Flow and Pro.

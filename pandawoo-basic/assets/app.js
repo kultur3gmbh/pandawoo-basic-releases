@@ -34,6 +34,16 @@
 	var deleteButton = root.querySelector('.pwq-delete-product');
 	var richEditor = root.querySelector('.pwq-rich-editor');
 	var richToolbar = root.querySelector('.pwq-rich-toolbar');
+	var productEditor;
+	if (richEditor && richToolbar && window.PandaRichText) {
+		richToolbar.replaceChildren();
+		richToolbar.className='pwq-product-text';
+		productEditor=PandaRichText.mount(richToolbar,'',function(html){
+			if(form.elements.preserve_description.value!=='1')form.elements.description.value=html;
+		});
+		richEditor.hidden=true;
+		richEditor.style.display='none';
+	}
 	var builderWarning = root.querySelector('.pwq-builder-warning');
 	var page = 1;
 	var pages = 1;
@@ -150,8 +160,10 @@
 		form.elements.preserve_description.value = '0';
 		form.elements.description.value = '';
 		richEditor.innerHTML = '';
+		productEditor?.set('');productEditor?.reset();
 		richEditor.contentEditable = 'true';
 		richToolbar.hidden = false;
+		if(productEditor){richEditor.style.display='none';richEditor.hidden=true;}
 		builderWarning.hidden = true;
 		message.textContent = '';
 		categorySearch.value = '';
@@ -176,7 +188,12 @@
 			form.elements.regular_price.value = product.price;
 			form.elements.short_description.value = product.shortDescription;
 			form.elements.description.value = product.description;
-			richEditor.innerHTML = product.description || '';
+			if(productEditor){
+				productEditor.set(product.description || '');
+				richEditor.style.display=product.descriptionProtected?'block':'none';
+				richEditor.hidden=!product.descriptionProtected;
+				richEditor.textContent=product.descriptionProtected?(product.description||''):'';
+			}else richEditor.innerHTML = product.description || '';
 			form.elements.preserve_description.value = product.descriptionProtected ? '1' : '0';
 			richEditor.contentEditable = product.descriptionProtected ? 'false' : 'true';
 			richToolbar.hidden = !!product.descriptionProtected;
@@ -376,7 +393,7 @@
 
 	function submitForm(event) {
 		event.preventDefault();
-		if (form.elements.preserve_description.value !== '1') form.elements.description.value = richEditor.innerHTML;
+		if (form.elements.preserve_description.value !== '1') form.elements.description.value = productEditor ? productEditor.read() : richEditor.innerHTML;
 		if (!form.reportValidity()) return;
 		if (!photos.length) { message.textContent = config.i18n.photoRequired; return; }
 		var button = form.querySelector('button[type="submit"]');
@@ -401,8 +418,8 @@
 	}
 
 	newButton.addEventListener('click', openNew);
-	richToolbar.addEventListener('click', function (event) { var button = event.target.closest('[data-rich-command]'); if (!button) return; var command = button.dataset.richCommand; var value = null; if (command === 'createLink') { value = window.prompt('URL'); if (!value) return; } richEditor.focus(); document.execCommand(command, false, value); form.elements.description.value = richEditor.innerHTML; });
-	richEditor.addEventListener('input', function () { if (form.elements.preserve_description.value !== '1') form.elements.description.value = richEditor.innerHTML; });
+	richToolbar.addEventListener('click', function (event) { var button = event.target.closest('[data-rich-command]'); if (!button) return; var command = button.dataset.richCommand; var value = null; if (command === 'createLink') { value = window.prompt('URL'); if (!value) return; } richEditor.focus(); document.execCommand(command, false, value); form.elements.description.value = productEditor ? productEditor.read() : richEditor.innerHTML; });
+	richEditor.addEventListener('input', function () { if (form.elements.preserve_description.value !== '1') form.elements.description.value = productEditor ? productEditor.read() : richEditor.innerHTML; });
 	if (disconnectButton) {
 		disconnectButton.addEventListener('click', function () {
 			if (!window.confirm(config.i18n.confirmDisconnect)) return;

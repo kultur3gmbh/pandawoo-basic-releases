@@ -353,6 +353,14 @@ final class PandaWoo_Pro {
 			wp_enqueue_style( 'pandawoo-pro-layout-editor', \PandaWoo\Basic\Editions::asset( 'pandawoo-pro-layout-editor.css' ), array( 'pandawoo-pro-admin' ), $layout_version );
 			wp_enqueue_style( 'pandawoo-pro-editor-workspaces', \PandaWoo\Basic\Editions::asset( 'pandawoo-pro-editor-workspaces.css' ), array( 'pandawoo-pro-layout-editor' ), PANDAWOO_SHARED_ASSET_VERSION );
 			wp_enqueue_script( 'panda-rich-text', PANDAWOO_SHARED_URL . 'assets/panda-rich-text.js', array( 'jquery' ), PANDAWOO_BASIC_VERSION, true );
+			if ( function_exists( 'wp_get_global_settings' ) ) {
+				$panda_fonts = wp_get_global_settings( array( 'typography', 'fontFamilies', 'theme' ) );
+				$panda_names = array();
+				foreach ( (array) $panda_fonts as $panda_font ) {
+					if ( ! empty( $panda_font['fontFamily'] ) ) $panda_names[] = trim( explode( ',', $panda_font['fontFamily'] )[0], " \"'" );
+				}
+				wp_add_inline_script( 'panda-rich-text', 'window.PandaEditorFonts=' . wp_json_encode( $panda_names, JSON_HEX_TAG | JSON_HEX_AMP ) . ';', 'before' );
+			}
 			wp_enqueue_script( 'pandawoo-pro-layout-editor', \PandaWoo\Basic\Editions::asset( 'pandawoo-pro-layout-editor.js' ), array( 'panda-rich-text', 'jquery', 'editor', 'pandawoo-admin-controls', 'panda-editor-ui' ), $layout_version, true );
 		}
 	}

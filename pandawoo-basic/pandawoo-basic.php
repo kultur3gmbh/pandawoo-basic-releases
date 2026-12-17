@@ -2,7 +2,7 @@
 /**
  * Plugin Name: PandaWoo Basic
  * Description: Shared PandaWoo administration and mobile WooCommerce product capture.
- * Version: 0.5.2
+ * Version: 0.5.3
  * Requires at least: 6.5
  * Requires PHP: 7.4
  * Update URI: https://github.com/kultur3gmbh/pandawoo-basic-releases
@@ -15,7 +15,7 @@ namespace PandaWoo\Basic;
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'PANDAWOO_BASIC_VERSION', '0.5.2' );
+define( 'PANDAWOO_BASIC_VERSION', '0.5.3' );
 
 if ( ! class_exists( '\Panda_Public_Updater', false ) ) {
 	require_once __DIR__ . '/includes/class-panda-public-updater.php';
