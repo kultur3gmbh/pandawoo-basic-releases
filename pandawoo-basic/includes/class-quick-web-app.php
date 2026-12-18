@@ -68,7 +68,7 @@ final class Quick_Web_App {
 			wp_die( esc_html__( 'You do not have permission to access PandaWoo.', 'pandawoo-basic' ), '', array( 'response' => 403 ) );
 		}
 		echo '<div class="wrap"><h1>PandaWoo</h1><p><a class="button" href="' . esc_url( Shop_Settings::url( 'mobile' ) ) . '">' . esc_html__( 'Mobile connection', 'pandawoo-basic' ) . '</a></p>';
-		echo '<section class="card"><h2>' . esc_html__( 'New in this version', 'pandawoo-basic' ) . ' ' . esc_html( PANDAWOO_BASIC_VERSION ) . '</h2><ul class="ul-disc"><li>' . esc_html__( 'PandaWoo controls navigation in its Avada checkout and provides shared rich text controls for Flow and Pro.', 'pandawoo-basic' ) . '</li></ul><p><a href="' . esc_url( 'https://pandacosmo.com/pandawoo-basic-changelog/#version-' . PANDAWOO_BASIC_VERSION ) . '">' . esc_html__( 'View changelog', 'pandawoo-basic' ) . '</a></p></section>';
+		echo '<section class="card"><h2>' . esc_html__( 'New in this version', 'pandawoo-basic' ) . ' ' . esc_html( PANDAWOO_BASIC_VERSION ) . '</h2><ul class="ul-disc"><li>' . esc_html( 0 === strpos( determine_locale(), 'de' ) ? 'Die gemeinsame Feldauswahl unterstützt WooCommerce, ACF und öffentliche Meta-Keys für Bestellungen, Kunden, Positionen, Produkte und Varianten. Felder lassen sich mit Text kombinieren.' : __( 'The shared field picker combines WooCommerce, ACF and public order, customer, line item, product and variation metadata with text.', 'pandawoo-basic' ) ) . '</li></ul><p><a href="' . esc_url( 'https://pandacosmo.com/pandawoo-basic-changelog/#version-' . PANDAWOO_BASIC_VERSION ) . '">' . esc_html__( 'View changelog', 'pandawoo-basic' ) . '</a></p></section>';
 		do_action( 'pandawoo_basic_overview' );
 		echo '</div>';
 	}

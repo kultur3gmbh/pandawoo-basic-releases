@@ -1,7 +1,10 @@
 === PandaWoo Basic ===
-Stable tag: 0.5.3
+Stable tag: 0.5.4
 
 == Changelog ==
+
+= 0.5.4 – 2026-12-19 =
+* Die gemeinsame Feldauswahl unterstützt WooCommerce, ACF und öffentliche Meta-Keys für Bestellungen, Kunden, Positionen, Produkte und Varianten. Felder lassen sich mit Text kombinieren.
 
 = 0.5.3 – 2026-12-17 =
 * Zentraler Texteditor für PandaWoo und mobile Produktbeschreibungen mit HTML-Ansicht, kompakten Werkzeugen und geschützten Platzhaltern.

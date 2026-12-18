@@ -17,7 +17,7 @@ for name,(digest,files) in json.loads(Path('release-files.json').read_text())[ta
                 if 'wordpress-org' in name:
                     if src.name=='pandawoo-quick.php':data=data.split(b'// Included only')[0]
                     if src.name=='panda-seasons-free.php':data=re.sub(rb'// Included only.*?(?=/\*\* Load the editor)',b'',data,flags=re.S)
-                item=zipfile.ZipInfo(f,(2026,12,17,10,0,0))
+                item=zipfile.ZipInfo(f,(2026,12,19,10,0,0))
                 item.external_attr=0o100644 << 16
                 archive.writestr(item,data,compress_type=zipfile.ZIP_DEFLATED,compresslevel=9)
     if hashlib.sha256(path.read_bytes()).hexdigest()!=digest:raise ValueError(name)

@@ -1,7 +1,7 @@
 {
-  "v0.5.3": {
-    "pandawoo-basic-0.5.3.zip": [
-      "ddefffabed285cad72ea9a3205ac0d83725697dd10170b95933f5bd0062f1218",
+  "v0.5.4": {
+    "pandawoo-basic-0.5.4.zip": [
+      "57d45deb021f16d4b77d795de66368a01cc7de370cb556b02338e70ecf6e877c",
       [
         "pandawoo-basic/assets/app.css",
         "pandawoo-basic/assets/app.js",
@@ -44,6 +44,7 @@
         "pandawoo-basic/includes/class-mobile-api.php",
         "pandawoo-basic/includes/class-mobile-products.php",
         "pandawoo-basic/includes/class-panda-public-updater.php",
+        "pandawoo-basic/includes/class-pandawoo-fields.php",
         "pandawoo-basic/includes/class-pandawoo-pro-product-archive.php",
         "pandawoo-basic/includes/class-product-search-query.php",
         "pandawoo-basic/includes/class-product-search-settings.php",
@@ -96,11 +97,11 @@
       ]
     ],
     "pandawoo-basic-update.json": [
-      "fc4ac96b855e3913a43098b8073b142ed0cadd6e04e96b825d934442977c3a27",
+      "2b6015ed2b120b649173643ce8785bb679caed135a1534c82c68c61d91f3d071",
       []
     ],
     "pandawoo-basic.zip": [
-      "ddefffabed285cad72ea9a3205ac0d83725697dd10170b95933f5bd0062f1218",
+      "57d45deb021f16d4b77d795de66368a01cc7de370cb556b02338e70ecf6e877c",
       [
         "pandawoo-basic/assets/app.css",
         "pandawoo-basic/assets/app.js",
@@ -143,6 +144,7 @@
         "pandawoo-basic/includes/class-mobile-api.php",
         "pandawoo-basic/includes/class-mobile-products.php",
         "pandawoo-basic/includes/class-panda-public-updater.php",
+        "pandawoo-basic/includes/class-pandawoo-fields.php",
         "pandawoo-basic/includes/class-pandawoo-pro-product-archive.php",
         "pandawoo-basic/includes/class-product-search-query.php",
         "pandawoo-basic/includes/class-product-search-settings.php",

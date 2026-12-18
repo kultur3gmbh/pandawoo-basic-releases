@@ -2,7 +2,7 @@
 /**
  * Plugin Name: PandaWoo Basic
  * Description: Shared PandaWoo administration and mobile WooCommerce product capture.
- * Version: 0.5.3
+ * Version: 0.5.4
  * Requires at least: 6.5
  * Requires PHP: 7.4
  * Update URI: https://github.com/kultur3gmbh/pandawoo-basic-releases
@@ -15,7 +15,7 @@ namespace PandaWoo\Basic;
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'PANDAWOO_BASIC_VERSION', '0.5.3' );
+define( 'PANDAWOO_BASIC_VERSION', '0.5.4' );
 
 if ( ! class_exists( '\Panda_Public_Updater', false ) ) {
 	require_once __DIR__ . '/includes/class-panda-public-updater.php';
@@ -33,11 +33,12 @@ add_filter( 'plugins_api', static function ( $info, $action, $args ) {
 		return $info;
 	}
 	$url = 'https://pandacosmo.com/pandawoo-basic-changelog/#version-' . rawurlencode( $info->version );
-	$note = PANDAWOO_BASIC_VERSION === $info->version ? '<p>' . esc_html__( 'PandaWoo controls navigation in its Avada checkout and provides shared rich text controls for Flow and Pro.', 'pandawoo-basic' ) . '</p>' : '';
+	$note = PANDAWOO_BASIC_VERSION === $info->version ? '<p>' . esc_html( 0 === strpos( determine_locale(), 'de' ) ? 'Die gemeinsame Feldauswahl unterstützt WooCommerce, ACF und öffentliche Meta-Keys für Bestellungen, Kunden, Positionen, Produkte und Varianten. Felder lassen sich mit Text kombinieren.' : __( 'The shared field picker combines WooCommerce, ACF and public order, customer, line item, product and variation metadata with text.', 'pandawoo-basic' ) ) . '</p>' : '';
 	$info->sections['changelog'] = $note . '<p><a href="' . esc_url( $url ) . '">' . esc_html__( 'View changelog', 'pandawoo-basic' ) . '</a></p>';
 	return $info;
 }, 30, 3 );
 
+require_once __DIR__ . '/includes/class-pandawoo-fields.php';
 require_once __DIR__ . '/includes/class-mobile-access.php';
 require_once __DIR__ . '/includes/class-mobile-products.php';
 require_once __DIR__ . '/includes/class-mobile-api.php';

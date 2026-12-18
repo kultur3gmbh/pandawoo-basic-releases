@@ -25,7 +25,7 @@
 	document.head.append(css);
 	const selector = '[data-panda-code]';
 	const pattern =
-		/\{\{[^{}\n]+\}\}|\{[a-zA-Z_][\w.:-]*(?:\|[^{}\n]*)?\}|\[\/?[a-zA-Z_][\w:-]*(?:\s+(?:"[^"]*"|'[^']*'|[^\]"'])*)?\/?\]/g;
+		/\{\{[^{}\n]+\}\}|\{(?:order_meta|item_meta|product_meta|variation_meta|user_meta):[^{}\r\n]{1,255}\}|\{[a-zA-Z_][\w.:-]*(?:\|[^{}\n]*)?\}|\[\/?[a-zA-Z_][\w:-]*(?:\s+(?:"[^"]*"|'[^']*'|[^\]"'])*)?\/?\]/g;
 	function token(code) {
 		const chip = node('span', code);
 		chip.dataset.pandaCode = code;
@@ -80,7 +80,8 @@
 			if (value === html) return;
 			value = html || '';
 			const template = node('template');
-			template.innerHTML = value;
+			if(options.plain) template.content.append(document.createTextNode(value));
+			else template.innerHTML = value;
 			template.content
 				.querySelectorAll('script,style,iframe,object,embed,svg,math,base,link,meta')
 				.forEach((el) => el.remove());
@@ -121,9 +122,17 @@
 			select(saved);
 			return saved.cloneRange();
 		}
+		function readArea(){
+			if(!options.plain)return serialize(area);
+			const copy=area.cloneNode(true);
+			copy.querySelectorAll(selector).forEach(chip=>chip.replaceWith(document.createTextNode(chip.dataset.pandaCode)));
+			copy.querySelectorAll('br').forEach(br=>br.replaceWith('\n'));
+			copy.querySelectorAll('div,p').forEach(block=>block.prepend('\n'));
+			return copy.textContent;
+		}
 		function sync() {
 			remember();
-			labelTokens();value = serialize(area);
+			labelTokens();value = readArea();
 			change(value);
 		}
 		function insert(code) {
@@ -357,7 +366,7 @@
 		visual.setAttribute('aria-pressed','true');
 		source.oninput=()=>{
 			set(source.value);
-			value=serialize(area);
+			value=readArea();
 			change(value);
 		};
 		function menu(target,label,values,apply){
@@ -436,25 +445,55 @@
 		more.style.marginRight='auto';
 		source.style.cssText='width:100%;box-sizing:border-box;min-height:180px;font:14px/1.5 monospace';
 		function catalog(items){
+			const fields=options.wooFields && window.PandaWooFields;
+			if(fields) items=items.concat(fields.items);
 			pool.hidden=!items.length;
 			pool.replaceChildren(node('summary','Shortcodes einfügen'));
 			const filters=node('div'),search=node('input'),group=node('select'),list=node('div');
 			group.setAttribute('aria-label','Kategorie');group.add(new Option('Alle Kategorien',''));
 			search.type='search';search.placeholder='Shortcodes suchen';search.setAttribute('aria-label',search.placeholder);
 			filters.style.cssText=list.style.cssText=toolbar;
+			if(fields)list.style.cssText+=';max-height:240px;overflow:auto;align-content:flex-start';
 			filters.append(group,search);pool.append(filters,list,node('small','Zum Einfügen anklicken oder an die Textposition ziehen.'));
+			if(fields){
+				const manual=node('div'),type=node('select'),key=node('input');
+				manual.style.cssText=toolbar;
+				type.setAttribute('aria-label','Quelle des Meta-Keys');
+				for(const [id,title] of Object.entries(fields.sources))type.add(new Option(title,id));
+				key.placeholder='Meta-Key';key.setAttribute('aria-label','Meta-Key');key.maxLength=255;
+				manual.append(type,key);
+				const add=()=>{
+					const name=key.value.trim();
+					const flat=name.toLowerCase().replace(/[^a-z0-9]/g,'');
+					if(!/^[\p{L}\p{N}_.:\/ -]+$/u.test(name)||/password|passwd|passwort|secret|token|key|nonce|auth|credential|session|cookie|salt|hash|license|licence|lizenz|payment|stripe|paypal|card|credit|cvv|cvc|iban|bank|capabilities|transaction|private|security|webhook/.test(flat)||(/^(?:_|wp_)/.test(name)&&!(type.value==='order_meta'&&/^_wc_(?:billing|shipping|other)\//.test(name)))){
+						key.setCustomValidity('Öffentlichen, nicht sensiblen Meta-Key angeben.');key.reportValidity();return;
+					}
+					const code='{'+type.value+':'+name+'}';
+					labels.set(code,fields.sources[type.value]+' · '+name);insert(code);key.value='';
+				};
+				key.oninput=()=>key.setCustomValidity('');
+				key.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();add()}};
+				button(manual,'Meta-Key einfügen',add);pool.append(manual);
+				pool.append(node('small','Nur für die Ausgabe freigegebene Daten verwenden. Mehrere Positionen werden mit Komma verbunden.'));
+			}
 			for(const item of items){
 				if(!item.code)continue;
 				const label=item.label||item.code, category=item.category||item.code.replace(/^[{[\s]+/,'').split(/[._:\s}\]]/)[0];
 				labels.set(item.code,label);
 				if(!Array.from(group.options).some(o=>o.value===category))group.add(new Option(category,category));
 				const chip=button(list,label,()=>insert(item.code));
+				if(fields)chip.style.cssText='max-width:100%;white-space:normal;overflow-wrap:anywhere;height:auto';
 				chip.draggable=true;chip.title=item.code;chip.dataset.group=category;
 				if(item.attr)chip.dataset[item.attr]=item.code;
 				chip.ondragstart=e=>{e.dataTransfer.setData('application/x-panda-token',item.code);e.dataTransfer.setData('text/plain',item.code)};
 			}
 			group.onchange=search.oninput=()=>{for(const chip of list.children)chip.hidden=!!(group.value&&chip.dataset.group!==group.value)||!(chip.title+' '+chip.textContent).toLowerCase().includes(search.value.toLowerCase())};
 			labelTokens();
+		}
+		if(options.plain){
+			bar.remove();extra.remove();more.remove();area.style.whiteSpace='pre-wrap';
+			html.textContent='Vorlagencode';html.setAttribute('aria-label','Vorlagencode');
+			area.addEventListener('beforeinput',e=>{if(e.inputType.startsWith('format'))e.preventDefault()});
 		}
 		catalog(options.items||[]);
 		set(initial);
@@ -496,4 +535,20 @@
 			});
 		});
 	window.PandaRichText = { mount, serialize, protect };
+	document.querySelectorAll('[data-pw-mapping]').forEach(row=>{
+		const select=row.previousElementSibling.querySelector('select'),field=row.querySelector('textarea');
+		const host=node('div');
+		field.after(host);
+		let control;
+		function toggle(){
+			const template=select.value==='template';
+			row.hidden=!template && select.value!=='fixed';
+			field.hidden=template;host.hidden=!template;
+			if(template){
+				if(!control)control=mount(host,field.value,v=>{field.value=v},{wooFields:true,plain:true,label:field.getAttribute('aria-label')});
+				else control.set(field.value);
+			}
+		}
+		select.addEventListener('change',toggle);toggle();
+	});
 })();
