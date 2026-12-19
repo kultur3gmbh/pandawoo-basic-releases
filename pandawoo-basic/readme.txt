@@ -1,7 +1,10 @@
 === PandaWoo Basic ===
-Stable tag: 0.5.4
+Stable tag: 0.5.5
 
 == Changelog ==
+
+= 0.5.5 – 2026-12-19 =
+* Verständliche Feldnamen in der Produktauswahl, im Warenkorb und in Bestellpositionen. Der Texteditor erhält einen Radiergummi und PandaWoo Basic ein eigenes Einkaufskorb-Symbol.
 
 = 0.5.4 – 2026-12-19 =
 * Die gemeinsame Feldauswahl unterstützt WooCommerce, ACF und öffentliche Meta-Keys für Bestellungen, Kunden, Positionen, Produkte und Varianten. Felder lassen sich mit Text kombinieren.

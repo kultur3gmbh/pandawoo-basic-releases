@@ -404,3 +404,42 @@ msgstr "Zum Changelog"
 
 msgid "WordPress now checks the public PandaWoo Basic release feed and verifies the update package before installation."
 msgstr "WordPress prüft neue Basic-Versionen über den öffentlichen PandaWoo-Basic-Kanal und kontrolliert vor der Installation die Prüfsumme des Pakets."
+
+msgid "WooCommerce price"
+msgstr "WooCommerce-Preis"
+
+msgid "Suggested price"
+msgstr "Empfohlener Preis"
+
+msgid "Provider – name"
+msgstr "Anbieter – Name"
+
+msgid "Provider – company"
+msgstr "Anbieter – Unternehmen"
+
+msgid "Provider – website"
+msgstr "Anbieter – Website"
+
+msgid "Provider – description"
+msgstr "Anbieter – Beschreibung"
+
+msgid "Provider – product value"
+msgstr "Anbieter – Warenwert"
+
+msgid "Provider – handover"
+msgstr "Anbieter – Übergabe"
+
+msgid "Product badges"
+msgstr "Produktkennzeichnungen"
+
+msgid "Chosen amount"
+msgstr "Gewählter Betrag"
+
+msgid "Selected products"
+msgstr "Ausgewählte Produkte"
+
+msgid "Bundle parent product"
+msgstr "Übergeordnetes Paketprodukt"
+
+msgid "Readable product, cart and order item labels, a text editor eraser and a shopping basket icon for PandaWoo Basic."
+msgstr "Verständliche Feldnamen in der Produktauswahl, im Warenkorb und in Bestellpositionen. Der Texteditor erhält einen Radiergummi und PandaWoo Basic ein eigenes Einkaufskorb-Symbol."

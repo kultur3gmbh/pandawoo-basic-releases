@@ -17,6 +17,55 @@ final class PandaWoo_Fields {
 		'address_2'=>'Adresszusatz', 'postcode'=>'PLZ', 'city'=>'Ort', 'state'=>'Bundesland', 'country'=>'Land', 'phone'=>'Telefon' );
 	const PATTERN = '~\{(wc|order_meta|item_meta|product_meta|variation_meta|user_meta):([^{}\r\n]{1,255})\}~u';
 
+	/** Resolve display names without changing stored keys, values or visibility. */
+	public static function display_label( $key, $label = '' ) {
+		if ( ! is_string( $key ) || '' === $key ) return $label;
+		if ( '' !== trim( (string) $label ) && $label !== $key ) return $label;
+		$plain = ltrim( $key, '_' );
+		if ( 0 !== strpos( $plain, 'pandawoo_' ) ) return $label ?: $key;
+		$names = array(
+			'pandawoo_product_woocommerce_price' => __( 'WooCommerce price', 'pandawoo-basic' ),
+			'pandawoo_name_price_minimum' => __( 'Minimum price', 'pandawoo-basic' ),
+			'pandawoo_name_price_suggested' => __( 'Suggested price', 'pandawoo-basic' ),
+			'pandawoo_name_price_maximum' => __( 'Maximum price', 'pandawoo-basic' ),
+			'pandawoo_provider_name' => __( 'Provider – name', 'pandawoo-basic' ),
+			'pandawoo_provider_company' => __( 'Provider – company', 'pandawoo-basic' ),
+			'pandawoo_provider_website' => __( 'Provider – website', 'pandawoo-basic' ),
+			'pandawoo_provider_biography' => __( 'Provider – description', 'pandawoo-basic' ),
+			'pandawoo_provider_value' => __( 'Provider – product value', 'pandawoo-basic' ),
+			'pandawoo_provider_handover' => __( 'Provider – handover', 'pandawoo-basic' ),
+			'pandawoo_product_badges' => __( 'Product badges', 'pandawoo-basic' ),
+			'pandawoo_customer_price' => __( 'Chosen amount', 'pandawoo-basic' ),
+			'pandawoo_selected_products' => __( 'Selected products', 'pandawoo-basic' ),
+			'pandawoo_bundle_parent_product' => __( 'Bundle parent product', 'pandawoo-basic' ),
+		);
+		$name = $names[ $plain ] ?? ucwords( str_replace( array( '_', '-' ), ' ', substr( $plain, 9 ) ) );
+		return wp_strip_all_tags( apply_filters( 'pandawoo_field_label', $name, $key ) );
+	}
+
+	public static function register_labels( $args, $defaults, $type, $key ) {
+		if ( 'post' === $type && 'product' === ( $args['object_subtype'] ?? '' ) && 0 === strpos( $key, 'pandawoo_' ) ) {
+			$args['label'] = self::display_label( $key, $args['label'] ?? '' );
+		}
+		return $args;
+	}
+
+	public static function order_label( $label, $meta ) {
+		$key = $meta->key ?? '';
+		if ( ! is_string( $key ) || $label !== $key ) return $label;
+		$registered = get_registered_meta_keys( 'post', 'product' );
+		return self::display_label( $key, $registered[ $key ]['label'] ?? $label );
+	}
+
+	public static function cart_labels( $rows ) {
+		foreach ( $rows as &$row ) {
+			if ( isset( $row['key'] ) && is_string( $row['key'] ) ) {
+				$row['key'] = self::order_label( $row['key'], (object) $row );
+			}
+		}
+		return $rows;
+	}
+
 	private static function standard() {
 		$fields = self::ORDER + array( 'billing_email'=>'Rechnung · E-Mail', 'item_name'=>'Artikel', 'item_quantity'=>'Menge', 'item_sku'=>'Artikelnummer' );
 		foreach ( array( 'billing'=>'Rechnung', 'shipping'=>'Lieferung' ) as $prefix=>$label ) {
@@ -105,7 +154,7 @@ final class PandaWoo_Fields {
 			$keys = apply_filters( 'pandawoo_field_catalog', $keys, $source );
 			ksort( $keys );
 			foreach ( $keys as $key=>$label ) {
-				if ( self::allowed( $source, $key ) ) $catalog[] = array( 'code'=>'{'.$source.':'.$key.'}', 'label'=>$category.' · '.$label, 'category'=>$category );
+				if ( self::allowed( $source, $key ) ) $catalog[] = array( 'code'=>'{'.$source.':'.$key.'}', 'label'=>$category.' · '.self::display_label( $key, $label ), 'category'=>$category );
 			}
 		}
 		wp_enqueue_script( 'panda-rich-text', PANDAWOO_SHARED_URL.'assets/panda-rich-text.js', array(), PANDAWOO_BASIC_VERSION, true );

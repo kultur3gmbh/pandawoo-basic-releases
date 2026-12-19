@@ -2,7 +2,7 @@
 /**
  * Plugin Name: PandaWoo Basic
  * Description: Shared PandaWoo administration and mobile WooCommerce product capture.
- * Version: 0.5.4
+ * Version: 0.5.5
  * Requires at least: 6.5
  * Requires PHP: 7.4
  * Update URI: https://github.com/kultur3gmbh/pandawoo-basic-releases
@@ -14,8 +14,16 @@
 namespace PandaWoo\Basic;
 
 defined( 'ABSPATH' ) || exit;
+// Display the local product artwork on the Plugins screen, including offline installs.
+add_filter( 'plugin_row_meta', static function ( $links, $file ) {
+	if ( plugin_basename( __FILE__ ) === $file ) {
+		array_unshift( $links, '<img alt="" width="34" height="34" style="vertical-align:middle" src="' . esc_url( plugins_url( 'assets/pandawoo-basic-icon.svg', __FILE__ ) ) . '">' );
+	}
+	return $links;
+}, 10, 2 );
 
-define( 'PANDAWOO_BASIC_VERSION', '0.5.4' );
+
+define( 'PANDAWOO_BASIC_VERSION', '0.5.5' );
 
 if ( ! class_exists( '\Panda_Public_Updater', false ) ) {
 	require_once __DIR__ . '/includes/class-panda-public-updater.php';
@@ -33,12 +41,16 @@ add_filter( 'plugins_api', static function ( $info, $action, $args ) {
 		return $info;
 	}
 	$url = 'https://pandacosmo.com/pandawoo-basic-changelog/#version-' . rawurlencode( $info->version );
-	$note = PANDAWOO_BASIC_VERSION === $info->version ? '<p>' . esc_html( 0 === strpos( determine_locale(), 'de' ) ? 'Die gemeinsame Feldauswahl unterstützt WooCommerce, ACF und öffentliche Meta-Keys für Bestellungen, Kunden, Positionen, Produkte und Varianten. Felder lassen sich mit Text kombinieren.' : __( 'The shared field picker combines WooCommerce, ACF and public order, customer, line item, product and variation metadata with text.', 'pandawoo-basic' ) ) . '</p>' : '';
+	$note = PANDAWOO_BASIC_VERSION === $info->version ? '<p>' . esc_html( 0 === strpos( determine_locale(), 'de' ) ? 'Verständliche Feldnamen in der Produktauswahl, im Warenkorb und in Bestellpositionen. Der Texteditor erhält einen Radiergummi und PandaWoo Basic ein eigenes Einkaufskorb-Symbol.' : __( 'Readable product, cart and order item labels, a text editor eraser and a shopping basket icon for PandaWoo Basic.', 'pandawoo-basic' ) ) . '</p>' : '';
+	$info->icons = array( 'svg' => plugins_url( 'assets/pandawoo-basic-icon.svg', __FILE__ ) );
 	$info->sections['changelog'] = $note . '<p><a href="' . esc_url( $url ) . '">' . esc_html__( 'View changelog', 'pandawoo-basic' ) . '</a></p>';
 	return $info;
 }, 30, 3 );
 
 require_once __DIR__ . '/includes/class-pandawoo-fields.php';
+add_filter( 'register_meta_args', array( '\PandaWoo_Fields', 'register_labels' ), 20, 4 );
+add_filter( 'woocommerce_order_item_display_meta_key', array( '\PandaWoo_Fields', 'order_label' ), 90, 2 );
+add_filter( 'woocommerce_get_item_data', array( '\PandaWoo_Fields', 'cart_labels' ), 90 );
 require_once __DIR__ . '/includes/class-mobile-access.php';
 require_once __DIR__ . '/includes/class-mobile-products.php';
 require_once __DIR__ . '/includes/class-mobile-api.php';
@@ -73,3 +85,13 @@ add_action( 'plugins_loaded', static function () {
 	Product_Search_Query::register();
 	Product_Search::register( __FILE__ );
 }, 60 );
+
+add_filter( 'pre_set_site_transient_update_plugins', static function ( $updates ) {
+	$file = plugin_basename( __FILE__ );
+	foreach ( array( 'response', 'no_update' ) as $status ) {
+		if ( isset( $updates->{$status}[ $file ] ) && is_object( $updates->{$status}[ $file ] ) ) {
+			$updates->{$status}[ $file ]->icons = array( 'svg' => plugins_url( 'assets/pandawoo-basic-icon.svg', __FILE__ ) );
+		}
+	}
+	return $updates;
+}, 99 );

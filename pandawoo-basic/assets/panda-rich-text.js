@@ -315,7 +315,96 @@
 				sync();
 			}
 		}
+		// Retain structure and atomic placeholders, never pasted styling or hidden code.
+		function cleanFragment(fragment) {
+			const clean = document.createDocumentFragment();
+			function walk(parent, input) {
+				for (const child of input.childNodes) {
+					if (child.nodeType === Node.TEXT_NODE) {
+						parent.append(document.createTextNode(child.data));
+						continue;
+					}
+					if (child.nodeType !== Node.ELEMENT_NODE) continue;
+					if (child.matches(selector)) {
+						parent.append(token(child.dataset.pandaCode));
+						continue;
+					}
+					if (child.matches('script,style,meta,link,iframe,object,embed,template,[hidden]') ||
+						child.style.display === 'none' || child.style.visibility === 'hidden') continue;
+					const tag = child.localName;
+					if (tag === 'br') parent.append(node('br'));
+					else if (/^(p|div|h[1-6]|li|blockquote|section|tr|pre|address)$/.test(tag)) {
+						const paragraph = node(/^(p|h[1-6]|pre|address)$/.test(tag) ? 'p' : 'div');
+						walk(paragraph, child);
+						if (!paragraph.childNodes.length) paragraph.append(node('br'));
+						parent.append(paragraph);
+					} else {
+						if (/^t[hd]$/.test(tag) && child.previousElementSibling) parent.append(' ');
+						walk(parent, child);
+					}
+				}
+			}
+			walk(clean, fragment);
+			return clean;
+		}
+		function eraseFormatting() {
+			if (!source.hidden) return;
+			remember();
+			const range = restore();
+			if (range.collapsed) range.selectNodeContents(area);
+			const whole = document.createRange();
+			whole.selectNodeContents(area);
+			const cleaned = cleanFragment(range.cloneContents());
+			const output = node('div');
+			// Split inline ancestors so an enclosing link or font cannot reapply its style.
+			const before = whole.cloneRange(), after = whole.cloneRange();
+			before.setEnd(range.startContainer, range.startOffset);
+			after.setStart(range.endContainer, range.endOffset);
+			const prefix = before.cloneContents(), suffix = after.cloneContents();
+			const hasText = part => part.textContent.length || part.querySelector('br,img,hr');
+			const start = range.startContainer.nodeType === 1 ? range.startContainer : range.startContainer.parentElement;
+			const line = start.closest('p,div,li,blockquote,h1,h2,h3,h4,h5,h6,td,th');
+			if (line && line !== area && area.contains(line) && line.contains(range.endContainer)) {
+				const left = document.createRange(), right = document.createRange();
+				left.selectNodeContents(line);
+				right.selectNodeContents(line);
+				left.setEnd(range.startContainer, range.startOffset);
+				right.setStart(range.endContainer, range.endOffset);
+				const a = left.cloneContents(), z = right.cloneContents();
+				const copy = area.cloneNode(true);
+				const index = Array.from(area.querySelectorAll('*')).indexOf(line);
+				const target = copy.querySelectorAll('*')[index];
+				target.replaceChildren();
+				const appendSide = side => {
+					for (const item of Array.from(side.querySelectorAll('b,i,strong,em,span,a,font,u')).reverse()) {
+						if (!hasText(item)) item.remove();
+					}
+					if (!hasText(side)) return;
+					const wrapper = node('span');
+					wrapper.style.cssText = line.style.cssText;
+					wrapper.className = line.className;
+					if (line.style.cssText || line.className) {
+						wrapper.append(side);
+						target.append(wrapper);
+					} else target.append(side);
+				};
+				appendSide(a);
+				target.append(cleaned);
+				appendSide(z);
+				target.removeAttribute('style');
+				target.removeAttribute('class');
+				output.append(...copy.childNodes);
+			} else {
+				if (hasText(prefix)) output.append(prefix);
+				output.append(cleaned);
+				if (hasText(suffix)) output.append(suffix);
+			}
+			select(whole);
+			document.execCommand('insertHTML', false, output.innerHTML || '<br>');
+			sync();
+		}
 		function command(key, val) {
+			if (key === 'removeFormat') return eraseFormatting();
 			restore();
 			document.execCommand(key, false, val);
 			sync();
@@ -399,7 +488,8 @@
 		color.type='color';color.title='Textfarbe';color.setAttribute('aria-label','Textfarbe');
 		color.onchange=()=>style('color',color.value);
 		holder.append(color);bar.append(holder);window.ContactPandaAdminUI?.enhanceColorPicker?.(color);
-		button(bar,'Formatierung entfernen',()=>command('removeFormat'),'M5 4h15M13 4 8 20M4 20h7M15 15l6 6m0-6-6 6');
+		button(bar,'Formatierung und Codes bereinigen',eraseFormatting,'M4 16 14 4q1-1 2 0l5 4q1 1 0 2L11 21H8l-4-4q-1-1 0-2M9 10l8 7M10 21h11');
+		button(bar,'Zeichenformatierung entfernen',()=>{restore();document.execCommand('removeFormat');sync()},'M5 4h15M13 4 8 20M4 20h7M15 15l6 6m0-6-6 6');
 		const menus=node('div'),row=node('div');
 		extra.append(menus,row);
 		const tools={

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" role="img">
+<title>PandaWoo Basic</title>
+<g fill="#090505" stroke="#090505" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="395" cy="927" rx="80" ry="64" fill="white"/>
+<path d="M398 1108C330 954 383 652 445 605H810Q960 789 838 1108C962 1137 926 1222 744 1187Q700 1182 648 1050H600Q493 1197 438 1191C262 1213 282 1134 398 1108Z"/>
+<ellipse cx="630" cy="874" rx="235" ry="181" fill="white"/>
+<g transform="translate(15 23) rotate(-11 620 400)">
+<circle cx="388" cy="178" r="118"/><circle cx="858" cy="178" r="118"/>
+<path fill="white" stroke-width="20" d="M295 394C299 266 431 117 627 117S950 284 938 426C925 551 789 632 622 632S283 560 295 394Z"/>
+<ellipse cx="459" cy="374" rx="88" ry="120" transform="rotate(39 459 374)"/>
+<ellipse cx="777" cy="374" rx="88" ry="120" transform="rotate(-39 777 374)"/>
+<path fill="none" stroke="white" stroke-width="19" d="M485 396Q512 345 548 395M688 395Q719 342 751 395"/>
+<ellipse cx="618" cy="429" rx="28" ry="13"/>
+<path d="M554 467C558 488 613 498 618 447C621 496 673 488 682 466Q663 488 658 505Q617 581 576 505Z"/>
+<path fill="white" stroke="none" d="M584 507Q616 483 651 507Q617 563 584 507Z"/></g><path fill="#ffd000" d="M413 722H841L789 909Q778 945 739 945H510Q470 945 460 909Z"/>
+<rect fill="#ffd000" x="422" y="682" width="411" height="68" rx="33"/>
+<path fill="none" stroke-width="38" stroke-linecap="butt" d="M502 716C523 552 729 552 755 716"/>
+<path fill="none" stroke-width="39" d="M520 803l8 82m66-82v82m68-82-2 82m73-82-7 82"/>
+<path d="M405 638Q224 778 346 848C473 893 510 708 405 718ZM847 638Q1028 778 906 848C779 893 742 708 847 718Z"/>
+<path stroke="white" fill="none" stroke-width="8" d="M321 751Q365 694 411 710M932 751Q887 694 841 710"/></g></svg>
